@@ -1,0 +1,92 @@
+{
+  "schema": "voicestudio-shared-voice-catalog/v1",
+  "status": "private_repository_preparation_with_two_accepted_voices",
+  "voices": [
+    {
+      "id": "8fa0d721",
+      "name": "Lucy",
+      "language": "en",
+      "gender": "female",
+      "version": 1,
+      "status": "accepted",
+      "path": "voix/Lucy_v1",
+      "settings": "voix/Lucy_v1/reglages_valides.json"
+    },
+    {
+      "id": "f121b871",
+      "name": "John",
+      "provisional_name": false,
+      "language": "en",
+      "gender": "male",
+      "version": 1,
+      "status": "accepted",
+      "path": "voix/John_v1",
+      "settings": "voix/John_v1/reglages_valides.json",
+      "audition": "voix/John_v1/essai/John_une_minute.mp3"
+    }
+  ],
+  "pending": [
+    {
+      "language": "fr",
+      "gender": "male",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "fr",
+      "gender": "female",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "es",
+      "gender": "male",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "es",
+      "gender": "female",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "de",
+      "gender": "male",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "de",
+      "gender": "female",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "it",
+      "gender": "male",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "it",
+      "gender": "female",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "ja",
+      "gender": "male",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "ja",
+      "gender": "female",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "zh",
+      "gender": "male",
+      "status": "awaiting_user_samples"
+    },
+    {
+      "language": "zh",
+      "gender": "female",
+      "status": "awaiting_user_samples"
+    }
+  ],
+  "previous_stock_voice_selection": "set_aside_by_user; do not import automatically",
+  "private_profiles": "do not import personal profiles or personal application data into this catalog"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "index": 1,
+    "style": "curieux",
+    "text": "I've been wondering about something. Why can a piano and a violin play exactly the same note, yet sound so different? What am I actually hearing?",
+    "file": "reference_validee/segments_bruts/01_curieux.wav",
+    "seed": 20261204,
+    "duration_s": 11.36,
+    "elapsed_s": 27.99,
+    "sha256": "dcf158bf894934311617ebf141eee81c0cd14b361586a29dec7907ec2e2e9cd9"
+  },
+  {
+    "index": 2,
+    "style": "reflexion",
+    "text": "Let me think. The main pitch must be only part of the story. Perhaps each instrument adds quieter vibrations, and those extra waves change the character of the sound.",
+    "file": "reference_validee/segments_bruts/02_reflexion.wav",
+    "seed": 20261205,
+    "duration_s": 12.64,
+    "elapsed_s": 14.09,
+    "sha256": "a3fe887bc15622e476701363cccc519267049a7a73a8d0f10de9ed67dd6180bb"
+  },
+  {
+    "index": 3,
+    "style": "satisfaction",
+    "text": "Ah, that makes sense. The mixture of waves gives each instrument its own voice. I can almost picture the pattern now.",
+    "file": "reference_validee/segments_bruts/03_satisfaction.wav",
+    "seed": 20261206,
+    "duration_s": 7.04,
+    "elapsed_s": 8.88,
+    "sha256": "22ab86c0e9bec88863267ab2162f09a6c1cb7b05e3cc2901c05d5e6e4bbb9366"
+  },
+  {
+    "index": 4,
+    "style": "curieux",
+    "text": "But here's another question. If simple waves can make a complicated sound, could we work backwards and discover which waves are hidden inside it?",
+    "file": "reference_validee/segments_bruts/04_curieux.wav",
+    "seed": 20261207,
+    "duration_s": 9.76,
+    "elapsed_s": 14.81,
+    "sha256": "38661f8170b1adaf6c706a62ece62536413330e20b9132a884e9a329a7a90a38"
+  },
+  {
+    "index": 5,
+    "style": "reflexion",
+    "text": "I suppose we could compare the sound with different regular patterns, one at a time. Some would match strongly, while others would contribute very little, or nothing at all.",
+    "file": "reference_validee/segments_bruts/05_reflexion.wav",
+    "seed": 20261208,
+    "duration_s": 11.12,
+    "elapsed_s": 25.47,
+    "sha256": "a3d951f628947d167b3dfb5cd64a5ecb57d4ec3ac7c04fe526d4b9fe342093cc"
+  },
+  {
+    "index": 6,
+    "style": "satisfaction",
+    "text": "Yes, now the idea feels much clearer. We're taking a complex signal and finding its ingredients. That's a surprisingly useful connection between music, mathematics, and what we hear.",
+    "file": "reference_validee/segments_bruts/06_satisfaction.wav",
+    "seed": 20261209,
+    "duration_s": 11.08,
+    "elapsed_s": 21.14,
+    "sha256": "3f0ad808efa02b88b261960aa28bf9fecf17bf9a861b6444d328a9d5b3de63f5"
+  }
+]

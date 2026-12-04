@@ -1,0 +1,17 @@
+{
+  "id": "8fa0d721",
+  "name": "Lucy",
+  "kind": "clone",
+  "language": "English",
+  "ref_audio_path": "8fa0d721.wav",
+  "ref_text": "",
+  "instruct": "",
+  "seed": 20261204,
+  "is_locked": 0,
+  "locked_audio_path": "",
+  "description": "English female voice. Default neutral reference; seven additional expressive references retained separately.",
+  "verified_own_voice": 0,
+  "consent_text": "",
+  "consent_audio_path": "",
+  "consent_recorded_at": null
+}

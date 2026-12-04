@@ -1,0 +1,161 @@
+{
+  "voice": "John",
+  "language": "en",
+  "duration_s": 59.29,
+  "style_order": [
+    "curieux",
+    "reflexion",
+    "satisfaction",
+    "curieux",
+    "reflexion",
+    "satisfaction"
+  ],
+  "timeline": [
+    {
+      "index": 1,
+      "style": "curieux",
+      "text": "I've been wondering about something. Why can a piano and a violin play exactly the same note, yet sound so different? What am I actually hearing?",
+      "start_s": 0.0,
+      "end_s": 8.4,
+      "pause_after_s": 0.22,
+      "gain_db": 3.59,
+      "measured_input_lufs": "-23.59",
+      "source_trim_start_s": 0.2,
+      "source_trim_end_s": 8.6
+    },
+    {
+      "index": 2,
+      "style": "reflexion",
+      "text": "Let me think. The main pitch must be only part of the story. Perhaps each instrument adds quieter vibrations, and those extra waves change the character of the sound.",
+      "start_s": 8.62,
+      "end_s": 19.0,
+      "pause_after_s": 0.18,
+      "gain_db": 2.28,
+      "measured_input_lufs": "-23.75",
+      "source_trim_start_s": 0.04,
+      "source_trim_end_s": 10.42
+    },
+    {
+      "index": 3,
+      "style": "satisfaction",
+      "text": "Ah, that makes sense. The mixture of waves gives each instrument its own voice. I can almost picture the pattern now.",
+      "start_s": 19.18,
+      "end_s": 26.09,
+      "pause_after_s": 0.24,
+      "gain_db": 1.0,
+      "measured_input_lufs": "-23.64",
+      "source_trim_start_s": 0.0,
+      "source_trim_end_s": 6.91
+    },
+    {
+      "index": 4,
+      "style": "curieux",
+      "text": "But here's another question. If simple waves can make a complicated sound, could we work backwards and discover which waves are hidden inside it?",
+      "start_s": 26.33,
+      "end_s": 34.72,
+      "pause_after_s": 0.22,
+      "gain_db": 4.22,
+      "measured_input_lufs": "-24.49",
+      "source_trim_start_s": 0.21,
+      "source_trim_end_s": 8.6
+    },
+    {
+      "index": 5,
+      "style": "reflexion",
+      "text": "I suppose we could compare the sound with different regular patterns, one at a time. Some would match strongly, while others would contribute very little, or nothing at all.",
+      "start_s": 34.94,
+      "end_s": 44.0,
+      "pause_after_s": 0.18,
+      "gain_db": 3.08,
+      "measured_input_lufs": "-24.74",
+      "source_trim_start_s": 0.0,
+      "source_trim_end_s": 9.06
+    },
+    {
+      "index": 6,
+      "style": "satisfaction",
+      "text": "Yes, now the idea feels much clearer. We're taking a complex signal and finding its ingredients. That's a surprisingly useful connection between music, mathematics, and what we hear. And now I can explain why the same note can have such different personalities.",
+      "start_s": 44.18,
+      "end_s": 59.29,
+      "pause_after_s": 0,
+      "gain_db": -0.73,
+      "measured_input_lufs": "-24.45",
+      "source_trim_start_s": 0.0,
+      "source_trim_end_s": 15.11
+    }
+  ],
+  "mp3_sha256": "711214cfaaa9f411c1217f8481f02f9033c8678520584493ba9df6a9d52797d1",
+  "final_loudness_measurement": {
+    "input_i": "-22.42",
+    "input_tp": "-1.95",
+    "input_lra": "5.80",
+    "input_thresh": "-32.89",
+    "output_i": "-21.14",
+    "output_tp": "-1.50",
+    "output_lra": "4.20",
+    "output_thresh": "-31.62",
+    "normalization_type": "dynamic",
+    "target_offset": "1.14"
+  },
+  "tempo_change": false,
+  "ambience_added": false,
+  "denoising": false,
+  "edge_fades_ms": 4,
+  "protected_data": {
+    "unchanged": true,
+    "checked_files": 88,
+    "scope": "personal installation, Lucy validated snapshot, eight input files, new male reference/profile files"
+  },
+  "note": "Gain alignment, edge silence trimming and short pauses support clean joins. Naturalness of expression changes remains a listening judgement.",
+  "speech_content_check": [
+    {
+      "index": 1,
+      "style": "curieux",
+      "expected": "I've been wondering about something. Why can a piano and a violin play exactly the same note, yet sound so different? What am I actually hearing?",
+      "recognised": "I've been wondering about something. Why can a piano and a violin play exactly the same note, yet sound so different? What am I actually hearing?",
+      "word_similarity": 1.0,
+      "review_required": false
+    },
+    {
+      "index": 2,
+      "style": "reflexion",
+      "expected": "Let me think. The main pitch must be only part of the story. Perhaps each instrument adds quieter vibrations, and those extra waves change the character of the sound.",
+      "recognised": "Let me think, the main pitch must be only part of the story, perhaps each instrument adds quieter vibrations and those extra waves change the character of the sound.",
+      "word_similarity": 1.0,
+      "review_required": false
+    },
+    {
+      "index": 3,
+      "style": "satisfaction",
+      "expected": "Ah, that makes sense. The mixture of waves gives each instrument its own voice. I can almost picture the pattern now.",
+      "recognised": "Ah, that makes sense. The mixture of waves gives each instrument its own voice. I can almost picture the pattern now.",
+      "word_similarity": 1.0,
+      "review_required": false
+    },
+    {
+      "index": 4,
+      "style": "curieux",
+      "expected": "But here's another question. If simple waves can make a complicated sound, could we work backwards and discover which waves are hidden inside it?",
+      "recognised": "But here's another question. If simple waves can make a complicated sound, could we work backwards and discover which waves are hidden inside it?",
+      "word_similarity": 1.0,
+      "review_required": false
+    },
+    {
+      "index": 5,
+      "style": "reflexion",
+      "expected": "I suppose we could compare the sound with different regular patterns, one at a time. Some would match strongly, while others would contribute very little, or nothing at all.",
+      "recognised": "I suppose we could compare the sound with different regular patterns, one at a time. Some would match strongly, while others would contribute very little, or nothing at all.",
+      "word_similarity": 1.0,
+      "review_required": false
+    },
+    {
+      "index": 6,
+      "style": "satisfaction",
+      "expected": "Yes, now the idea feels much clearer. We're taking a complex signal and finding its ingredients. That's a surprisingly useful connection between music, mathematics, and what we hear. And now I can explain why the same note can have such different personalities.",
+      "recognised": "Yes, now the idea feels much clearer. We're taking a complex signal and finding its ingredients. That's a surprisingly useful connection between music, mathematics and what we hear. And now I can explain why the same note can have such different personalities.",
+      "word_similarity": 1.0,
+      "review_required": false
+    }
+  ],
+  "validation_status": "accepted_by_user"
+}

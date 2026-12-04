@@ -1,0 +1,20 @@
+# Local configuration, credentials and runtime data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.db
+*.sqlite*
+__pycache__/
+*.pyc
+.venv/
+venv/
+models/
+models-cache/
+hf-cache/
+local-data/
+node_modules/
+.DS_Store
+Thumbs.db

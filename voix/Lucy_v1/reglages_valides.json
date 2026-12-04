@@ -1,0 +1,71 @@
+{
+  "schema": "voicestudio-shared-voice-validation/v1",
+  "voice": "Lucy",
+  "version": 1,
+  "profile_id": "8fa0d721",
+  "language": "en",
+  "gender": "female",
+  "status": "accepted_for_future_shared_instance",
+  "user_approval": "Cette version me convient. Conserve Lucy et ses réglages pour la future version partagée de VoiceStudio, sans modifier mon installation actuelle.",
+  "approved_reference": "une_minute/Lucy_une_minute.mp3",
+  "approved_reference_sha256": "e7e26bdb59b18ddc901a1c6e15ade96254ef2e7698f8e48153973c07081612c7",
+  "approved_duration_s": 61.2,
+  "approved_expressive_styles": [
+    "curieux",
+    "reflexion",
+    "satisfaction"
+  ],
+  "other_references_preserved": [
+    "neutre",
+    "surprise",
+    "confusion",
+    "correction",
+    "amusement"
+  ],
+  "default_style_unchanged": "neutre",
+  "references_total": 8,
+  "generation": {
+    "exaggeration": 0.4,
+    "cfg_weight": 0.35,
+    "temperature": 0.65,
+    "seed": 20261204,
+    "language_id": "en",
+    "model": "ChatterboxMultilingualTTS",
+    "t3_model": "v3",
+    "repetition_penalty": 1.2,
+    "min_p": 0.05,
+    "top_p": 1.0
+  },
+  "rendering": {
+    "reference_selection": "Select the matching reference for each utterance; one Lucy identity, not separate speakers.",
+    "seed_policy_for_accepted_passage": "base seed 20261204 plus zero-based segment index; exact per-segment seeds retained in reference_validee/plan.json",
+    "sample_rate_hz": 24000,
+    "gain": "Constant gain per segment: min(-20 - measured_integrated_LUFS, -1.5 - measured_true_peak_dBTP).",
+    "silence_trim": {
+      "frame_ms": 10,
+      "rms_threshold": 0.00316,
+      "keep_margin_ms": 60
+    },
+    "edge_fade_ms": 4,
+    "pause_after_seconds_by_transition": {
+      "curieux->reflexion": 0.22,
+      "reflexion->satisfaction": 0.18,
+      "satisfaction->curieux": 0.24,
+      "last_segment": 0
+    },
+    "tempo_change": false,
+    "ambience_added": false,
+    "denoising": false,
+    "export": {
+      "format": "mp3",
+      "bitrate_kbps": 192,
+      "channels": 1,
+      "sample_rate_hz": 24000,
+      "filename": "same basename as input text; extension .mp3; never overwrite a previous export"
+    },
+    "note": "Gain values and trim boundaries in the approved timeline apply to that passage only. Recalculate them for new text; do not apply the six fixed gains blindly."
+  },
+  "installation": "No import or modification of the current personal VoiceStudio instance; this is a standalone retained package.",
+  "future_integration": "Preserve engine and parameters; implement explicit per-utterance expressive-reference selection in the future shared instance. The current native profile format alone stores only the default reference.",
+  "public_publication_performed": false
+}

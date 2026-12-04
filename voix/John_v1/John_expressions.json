@@ -1,0 +1,132 @@
+{
+  "schema": "voicestudio-portable-reference-library/v1",
+  "name": "John",
+  "provisional_name": false,
+  "profile_file": "profil_John.json",
+  "language_id": "en",
+  "gender": "male",
+  "status": "accepted_for_future_shared_instance",
+  "engine": "chatterbox-local",
+  "model_family": "ChatterboxMultilingualTTS",
+  "model_variant": "v3",
+  "default_style": "neutre",
+  "generation": {
+    "exaggeration": 0.4,
+    "cfg_weight": 0.35,
+    "temperature": 0.65,
+    "seed": 20261204
+  },
+  "styles": [
+    {
+      "style": "neutre",
+      "reference": "references/John_neutre.wav",
+      "source_file": "h_eng_neutre.wav",
+      "source_sha256": "cc93a21319fffea1c885a112cf1d1e0a52fc531dd583083b50d3e880440aed66",
+      "reference_sha256": "f8826cc494a1f33548247df1c23c08b399d4bf6d8f06f3829f0eec7d19b3991d",
+      "source_duration_s": 13.6,
+      "reference_duration_s": 13.52,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "gain_db": 0.09,
+      "trim_start_s": 0.0
+    },
+    {
+      "style": "curieux",
+      "reference": "references/John_curieux.wav",
+      "source_file": "h_eng_curieux.wav",
+      "source_sha256": "071794dc77662d36d9a8d68acec7dc63093cea8d4c195bafb094e592941f6d4d",
+      "reference_sha256": "f0d628d9a654d30cc6546c1c6981114ff9f81319f2b0802b672332ab39b353c6",
+      "source_duration_s": 9.84,
+      "reference_duration_s": 9.8,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "gain_db": -0.88,
+      "trim_start_s": 0.0
+    },
+    {
+      "style": "reflexion",
+      "reference": "references/John_reflexion.wav",
+      "source_file": "h_eng_reflexion.wav",
+      "source_sha256": "34a28ec3eeeb60b5014fd23a6fa77af00f2143f8af3104ca46ab2b11e3a05b74",
+      "reference_sha256": "854177a7b76aa3e9bc212e329074af1e565bd33b277499bd9d2a5daba6489880",
+      "source_duration_s": 11.68,
+      "reference_duration_s": 11.68,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "gain_db": 0.359,
+      "trim_start_s": 0.0
+    },
+    {
+      "style": "surprise",
+      "reference": "references/John_surprise.wav",
+      "source_file": "h_eng_surprise.wav",
+      "source_sha256": "968e7d9736f512dd2aeac886e0813c34b91f5818867017e708e4c2617c705ccc",
+      "reference_sha256": "d4510655923dca6d88d59cf3b76a124f6a2d230462eac8cbfec084303f3b5b86",
+      "source_duration_s": 10.4,
+      "reference_duration_s": 10.38,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "gain_db": -1.483,
+      "trim_start_s": 0.0
+    },
+    {
+      "style": "confusion",
+      "reference": "references/John_confusion.wav",
+      "source_file": "h_eng_confusion.wav",
+      "source_sha256": "ea88565c2d0c8055f597ac54be4a8af2a166955256ddcc8793238d3c9ea0c579",
+      "reference_sha256": "45bd3b0e316991abad7410760be868eebe7a17c204ae75b0f524a8e234ff204f",
+      "source_duration_s": 11.36,
+      "reference_duration_s": 11.26,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "gain_db": 0.381,
+      "trim_start_s": 0.0
+    },
+    {
+      "style": "correction",
+      "reference": "references/John_correction.wav",
+      "source_file": "h_eng_correction.wav",
+      "source_sha256": "fb5cf4d5b220394491188db6785bfa63051c46b5c74dd943502aa844abe6756d",
+      "reference_sha256": "a7b04743e17f514324db5fb39ebdb87d67ef6e3b456bc6f09bfc903c3104bef7",
+      "source_duration_s": 14.4,
+      "reference_duration_s": 14.3,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "gain_db": -0.265,
+      "trim_start_s": 0.0
+    },
+    {
+      "style": "satisfaction",
+      "reference": "references/John_satisfaction.wav",
+      "source_file": "h_eng_satisfaction.wav",
+      "source_sha256": "e3f0e026cad3c92ae0e8f112292d20c24a85f11a4cf94b6c7eec78ac66a4ab08",
+      "reference_sha256": "6e0b3bcf0b74fe8491dcd1db41e2d62dd94c3962a331678896fd0c2e22d5734c",
+      "source_duration_s": 9.44,
+      "reference_duration_s": 9.38,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "gain_db": -3.426,
+      "trim_start_s": 0.0
+    },
+    {
+      "style": "amusement",
+      "reference": "references/John_amusement.wav",
+      "source_file": "h_eng_amusement.wav",
+      "source_sha256": "d5f08a1b54740cbbdf05e93baa75208e7c486cb6a56a36a8ed7d2850efd70650",
+      "reference_sha256": "2ffe10c3b135e6492393015dd40cf7c09933a0d67cad2df445bcebe9389ee513",
+      "source_duration_s": 9.76,
+      "reference_duration_s": 9.74,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "gain_db": 0.863,
+      "trim_start_s": 0.0
+    }
+  ],
+  "installation_status": "standalone_only_not_imported_into_existing_VoiceStudio",
+  "public_publication_performed": false,
+  "notes": [
+    "One expressive reference is selected per utterance; no fine-tuning or concatenation of the eight references.",
+    "The neutral reference is the default profile reference. The future shared UI needs explicit per-utterance style routing.",
+    "Emotion labels identify source intentions and do not guarantee exact emotion reproduction."
+  ]
+}
