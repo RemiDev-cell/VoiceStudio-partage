@@ -1,6 +1,6 @@
 # VoiceStudio partagé — préparation privée
 
-Ce dépôt conserve les voix et réglages retenus pour une future distribution autonome de VoiceStudio. **Lucy et John sont validés.** Les douze autres emplacements attendent les prochains échantillons.
+Ce dépôt conserve les voix et réglages retenus pour une future distribution autonome de VoiceStudio. **Lucy (eng) et John (eng) sont validés.** Les douze autres emplacements attendent les prochains échantillons.
 
 Le dépôt contient les références vocales, les paramètres, les prises acceptées et leurs segments bruts. Il ne contient pas l’installation personnelle de l’auteur, ses projets ou sa base de données. À ce stade, **ce catalogue n’est pas encore une distribution installable complète de VoiceStudio**.
 
@@ -8,8 +8,8 @@ Le dépôt contient les références vocales, les paramètres, les prises accept
 
 | Voix | Langue | Profil | Essai continu accepté |
 |---|---|---|---|
-| Lucy | Anglais, femme | [Réglages validés](voix/Lucy_v1/reglages_valides.json) | [61,2 secondes](voix/Lucy_v1/une_minute/Lucy_une_minute.mp3) |
-| John | Anglais, homme | [Réglages validés](voix/John_v1/reglages_valides.json) | [59,29 secondes](voix/John_v1/essai/John_une_minute.mp3) |
+| Lucy (eng) | Anglais, femme | [Réglages validés](voix/Lucy_v1/reglages_valides.json) | [61,2 secondes](voix/Lucy_v1/une_minute/Lucy_une_minute.mp3) |
+| John (eng) | Anglais, homme | [Réglages validés](voix/John_v1/reglages_valides.json) | [59,29 secondes](voix/John_v1/essai/John_une_minute.mp3) |
 
 Chaque voix possède huit références : neutre, curiosité, réflexion, surprise, confusion, correction, satisfaction et amusement. Curiosité, réflexion et satisfaction ont été acceptées sur les passages continus. Les autres références sont conservées sans prétendre avoir reçu cette même validation.
 

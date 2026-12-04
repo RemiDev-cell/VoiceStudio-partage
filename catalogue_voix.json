@@ -4,17 +4,20 @@
   "voices": [
     {
       "id": "8fa0d721",
-      "name": "Lucy",
+      "name": "Lucy (eng)",
       "language": "en",
       "gender": "female",
       "version": 1,
       "status": "accepted",
       "path": "voix/Lucy_v1",
-      "settings": "voix/Lucy_v1/reglages_valides.json"
+      "settings": "voix/Lucy_v1/reglages_valides.json",
+      "slug": "Lucy",
+      "profile_file": "profil_Lucy.json",
+      "expressions_file": "Lucy_expressions.json"
     },
     {
       "id": "f121b871",
-      "name": "John",
+      "name": "John (eng)",
       "provisional_name": false,
       "language": "en",
       "gender": "male",
@@ -22,7 +25,10 @@
       "status": "accepted",
       "path": "voix/John_v1",
       "settings": "voix/John_v1/reglages_valides.json",
-      "audition": "voix/John_v1/essai/John_une_minute.mp3"
+      "audition": "voix/John_v1/essai/John_une_minute.mp3",
+      "slug": "John",
+      "profile_file": "profil_John.json",
+      "expressions_file": "John_expressions.json"
     }
   ],
   "pending": [
@@ -88,5 +94,10 @@
     }
   ],
   "previous_stock_voice_selection": "set_aside_by_user; do not import automatically",
-  "private_profiles": "do not import personal profiles or personal application data into this catalog"
+  "private_profiles": "do not import personal profiles or personal application data into this catalog",
+  "voice_strategy": "Separate profiles per language, using new references supplied by the user.",
+  "cross_language_english_to_spanish_trial": {
+    "status": "not_retained_by_user",
+    "apply_to_validated_profiles": false
+  }
 }

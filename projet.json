@@ -58,9 +58,10 @@
     ]
   },
   "accepted_voices": [
-    "Lucy",
-    "John"
+    "Lucy (eng)",
+    "John (eng)"
   ],
   "remaining_voice_slots": 12,
-  "software_distribution_complete": false
+  "software_distribution_complete": false,
+  "voice_strategy": "Separate profiles per language, based on user-supplied references."
 }

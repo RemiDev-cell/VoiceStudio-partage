@@ -10,15 +10,16 @@ def local(base,relative):
     return path
 catalog=json.loads((ROOT/'catalogue_voix.json').read_text(encoding='utf-8'))
 assert len(catalog['voices'])==2 and len(catalog['pending'])==12
-assert {v['name'] for v in catalog['voices']}=={'Lucy','John'}
+assert {v['name'] for v in catalog['voices']}=={'Lucy (eng)','John (eng)'}
 assert len({v['id'] for v in catalog['voices']})==2
 for voice in catalog['voices']:
     assert voice['status']=='accepted'
     folder=ROOT/voice['path'];name=voice['name']
-    profile=json.loads(local(folder,f'profil_{name}.json').read_text(encoding='utf-8'))
-    spec=json.loads(local(folder,f'{name}_expressions.json').read_text(encoding='utf-8'))
+    profile=json.loads(local(folder,voice['profile_file']).read_text(encoding='utf-8'))
+    spec=json.loads(local(folder,voice['expressions_file']).read_text(encoding='utf-8'))
     recipe=json.loads(local(ROOT,voice['settings']).read_text(encoding='utf-8'))
-    assert profile['name']==name and profile['id']==voice['id'] and len(spec['styles'])==8
+    assert profile['name']==spec['name']==name and profile['id']==voice['id'] and len(spec['styles'])==8
+    assert recipe.get('voice',recipe.get('name'))==name
     for ref in spec['styles']:
         assert sha(local(folder,ref['reference']))==ref['reference_sha256']
         assert sha(local(folder,'references_originales/'+ref['source_file']))==ref['source_sha256']

@@ -1,4 +1,4 @@
-# Lucy
+# Lucy (eng)
 
 Voix anglaise féminine validée par l’utilisateur. Huit références conservées ; les intentions curiosité, réflexion et satisfaction ont été acceptées sur le passage continu joint. Référence neutre par défaut.
 

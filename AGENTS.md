@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Préparer une distribution de VoiceStudio que les collègues puissent cloner et configurer de manière autonome. Ce dépôt privé conserve actuellement deux voix anglaises validées : Lucy et John. Les douze autres emplacements attendent des échantillons fournis par l’utilisateur. Le dépôt ne contient pas encore le logiciel complet ni un installateur terminé.
+Préparer une distribution de VoiceStudio que les collègues puissent cloner et configurer de manière autonome. Ce dépôt privé conserve actuellement deux voix anglaises validées : Lucy (eng) et John (eng). Les douze autres emplacements attendent des échantillons fournis par l’utilisateur. Le dépôt ne contient pas encore le logiciel complet ni un installateur terminé.
 
 ## Sources de référence
 
@@ -15,7 +15,7 @@ Préparer une distribution de VoiceStudio que les collègues puissent cloner et 
 ## Préserver la validation
 
 - Ne pas modifier une version validée silencieusement. Créer une nouvelle version pour tout changement de voix ou de recette, puis produire un essai d’écoute.
-- Garder les identifiants `8fa0d721` (Lucy) et `f121b871` (John).
+- Garder les identifiants `8fa0d721` (Lucy (eng)) et `f121b871` (John (eng)).
 - Une seule identité vocale par profil, avec sélection explicite d’une référence expressive par réplique. Ne pas présenter les huit références comme huit voix indépendantes ou comme un entraînement effectué.
 - Les trois intentions validées sur un passage continu sont curiosité, réflexion et satisfaction ; les cinq autres références sont conservées.
 - Recalculer les gains pour les nouveaux textes. Conserver les pauses courtes, les petits fondus et l’absence de fond sonore ajouté.

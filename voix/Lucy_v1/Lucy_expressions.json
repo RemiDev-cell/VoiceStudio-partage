@@ -1,6 +1,6 @@
 {
   "schema": "voicestudio-portable-reference-library/v1",
-  "name": "Lucy",
+  "name": "Lucy (eng)",
   "profile_file": "profil_Lucy.json",
   "language_id": "en",
   "engine": "chatterbox-local",
