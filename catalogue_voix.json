@@ -44,6 +44,21 @@
       "slug": "Luis",
       "profile_file": "profil_Luis.json",
       "expressions_file": "Luis_expressions.json"
+    },
+    {
+      "id": "c867fcac",
+      "name": "Alicia",
+      "language": "es",
+      "locale": "es-419",
+      "gender": "female",
+      "version": 1,
+      "status": "accepted",
+      "path": "voix/Alicia_v1",
+      "settings": "voix/Alicia_v1/reglages_valides.json",
+      "audition": "voix/Alicia_v1/essai/Alicia_essai.mp3",
+      "slug": "Alicia",
+      "profile_file": "profil_Alicia.json",
+      "expressions_file": "Alicia_expressions.json"
     }
   ],
   "pending": [
@@ -54,11 +69,6 @@
     },
     {
       "language": "fr",
-      "gender": "female",
-      "status": "awaiting_user_samples"
-    },
-    {
-      "language": "es",
       "gender": "female",
       "status": "awaiting_user_samples"
     },

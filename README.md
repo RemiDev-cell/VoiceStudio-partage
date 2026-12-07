@@ -1,6 +1,6 @@
 # VoiceStudio partagé
 
-Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)** et **Luis** (espagnol d’Amérique latine), leurs références expressives et les réglages approuvés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis** et **Alicia** (espagnol d’Amérique latine), leurs références expressives et les réglages approuvés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
 
 ## Installer
 
@@ -49,7 +49,7 @@ Dans l’espace partagé, ouvrir **Ajouter une voix dans une autre langue**. Don
 
 Les profils sont ajoutés sans remplacer John ou Lucy. Un nouvel import du catalogue livré conserve les voix locales. Le moteur reconnaît notamment français, anglais, espagnol, allemand, italien, japonais et chinois ; choisir des échantillons natifs de la langue concernée et valider un essai à l’écoute. Pour certaines langues, les traitements linguistiques optionnels du moteur peuvent demander une qualification complémentaire.
 
-Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Onze emplacements restent en attente après validation de Luis pour la voix masculine espagnole ; le nombre total de profils n’est pas limité à quatorze.
+Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Dix emplacements restent en attente après validation de Luis et Alicia pour les deux voix espagnoles ; le nombre total de profils n’est pas limité à quatorze.
 
 ## Dossiers et mises à jour
 
@@ -77,4 +77,8 @@ Voir [AGENTS.md](AGENTS.md) pour la reprise par un agent, [LICENSES.md](LICENSES
 
 ## Luis validé
 
-Luis, profil masculin espagnol d’Amérique latine (`es-419`), a été accepté le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 68,47 secondes](voix/Luis_v1/essai/Luis_essai.mp3) sont conservés sous `voix/Luis_v1/`. Le catalogue courant contient trois profils acceptés. L’archive de la version déjà publiée reste inchangée ; Luis sera inclus dans une prochaine version publiée.
+Luis, profil masculin espagnol d’Amérique latine (`es-419`), a été accepté le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 68,47 secondes](voix/Luis_v1/essai/Luis_essai.mp3) sont conservés sous `voix/Luis_v1/`. Le catalogue courant contient quatre profils acceptés. L’archive de la version déjà publiée reste inchangée ; Luis sera inclus dans une prochaine version publiée.
+
+## Alicia validée
+
+Alicia, profil féminin espagnol d’Amérique latine (`es-419`), a été acceptée le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 77,37 secondes](voix/Alicia_v1/essai/Alicia_essai.mp3) sont conservés sous `voix/Alicia_v1/`. Le catalogue comprend Lucy (eng), John (eng), Luis et Alicia. L’archive déjà publiée reste inchangée ; Alicia sera incluse dans une prochaine version publiée.

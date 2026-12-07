@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64 et Mac Apple Silicon, le diagnostic et trois voix validées : Lucy (eng), John (eng) et Luis (espagnol d’Amérique latine). Les onze autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
+Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64 et Mac Apple Silicon, le diagnostic et quatre voix validées : Lucy (eng), John (eng), Luis et Alicia (espagnol d’Amérique latine). Les dix autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
 
 ## Sources de référence
 
@@ -15,7 +15,7 @@ Maintenir une distribution isolée de VoiceStudio que les collègues puissent cl
 ## Préserver la validation
 
 - Ne pas modifier une version validée silencieusement. Créer une nouvelle version pour tout changement de voix ou de recette, puis produire un essai d’écoute.
-- Garder les identifiants `8fa0d721` (Lucy (eng)), `f121b871` (John (eng)) et `6da72fc6` (Luis).
+- Garder les identifiants `8fa0d721` (Lucy (eng)), `f121b871` (John (eng)), `6da72fc6` (Luis) et `c867fcac` (Alicia).
 - Une seule identité vocale par profil, avec sélection explicite d’une référence expressive par réplique. Ne pas présenter les huit références comme huit voix indépendantes ou comme un entraînement effectué.
 - Les trois intentions validées sur un passage continu sont curiosité, réflexion et satisfaction ; les cinq autres références sont conservées.
 - Recalculer les gains pour les nouveaux textes. Conserver les pauses courtes, les petits fondus et l’absence de fond sonore ajouté.

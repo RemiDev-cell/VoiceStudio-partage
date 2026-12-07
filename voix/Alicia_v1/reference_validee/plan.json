@@ -1,0 +1,62 @@
+[
+  {
+    "index": 1,
+    "style": "curieux",
+    "text": "Hay algo que me da mucha curiosidad. ¿Por qué un piano y un violín pueden tocar la misma nota y, aun así, sonar tan diferentes? ¿Qué estamos escuchando exactamente?",
+    "file": "reference_validee/01_curieux.wav",
+    "seed": 20261204,
+    "duration_s": 10.8,
+    "sha256": "5f0d5042f77ae9a35576b7480613e08994315553626524a93bf46cb19490347e",
+    "elapsed_s": 16.0
+  },
+  {
+    "index": 2,
+    "style": "reflexion",
+    "text": "Déjame pensarlo un momento. Tal vez la nota principal sea solo una parte del sonido. Cada instrumento añade otras vibraciones, más suaves, que cambian su carácter y lo hacen reconocible.",
+    "file": "reference_validee/02_reflexion.wav",
+    "seed": 20261205,
+    "duration_s": 13.96,
+    "sha256": "8f6be3c3b84703a3da089426464c4ec6e642dc5df22f6e469df464e9f5dc6603",
+    "elapsed_s": 16.3
+  },
+  {
+    "index": 3,
+    "style": "satisfaction",
+    "text": "Ah, ahora lo entiendo. Esa combinación de vibraciones le da a cada instrumento su propia voz. Con este ejemplo, la idea empieza a tener mucho más sentido para mí.",
+    "file": "reference_validee/03_satisfaction.wav",
+    "seed": 20261206,
+    "duration_s": 11.32,
+    "sha256": "bc05f5749b535258364dc90cbef3015a3d14e5d7516d9f574338b892017a852d",
+    "elapsed_s": 14.39
+  },
+  {
+    "index": 4,
+    "style": "curieux",
+    "text": "Pero entonces me surge otra pregunta. Si podemos combinar ondas sencillas para crear un sonido complejo, ¿también podemos hacer el camino inverso y descubrir cuáles están escondidas dentro de él?",
+    "file": "reference_validee/04_curieux.wav",
+    "seed": 20261207,
+    "duration_s": 14.6,
+    "sha256": "b18c1fd30df299e60c2d419dc67cae5d5737c1f731ffe0ef70e6254beb8e2c48",
+    "elapsed_s": 20.59
+  },
+  {
+    "index": 5,
+    "style": "reflexion",
+    "text": "Supongo que podríamos comparar el sonido con distintos patrones regulares, uno por uno. Algunos coincidirían bastante bien. Otros aportarían muy poco, o quizá no aparecerían en absoluto.",
+    "file": "reference_validee/05_reflexion.wav",
+    "seed": 20261208,
+    "duration_s": 15.64,
+    "sha256": "388f51e28305125af1c1642621bd75239fc31bed122c37be99f608f0abef7424",
+    "elapsed_s": 36.94
+  },
+  {
+    "index": 6,
+    "style": "satisfaction",
+    "text": "Sí, ahora todo encaja. Estamos separando una señal compleja para reconocer sus ingredientes. Me gusta esta conexión entre la música, las matemáticas y algo tan cotidiano como escuchar una melodía.",
+    "file": "reference_validee/06_satisfaction.wav",
+    "seed": 20261209,
+    "duration_s": 13.2,
+    "sha256": "993d5e6475996843aee959eff5657d985163cc3210f85dc7a6690d1e54818c5b",
+    "elapsed_s": 23.62
+  }
+]
