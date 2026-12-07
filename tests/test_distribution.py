@@ -37,6 +37,10 @@ class Isolation(unittest.TestCase):
             self.assertEqual(env['OMNIVOICE_PUBLIC_API_BASE'],'http://127.0.0.1:3920')
             self.assertFalse(any(root.iterdir()))
             with self.assertRaises(ValueError):inside(root,'../outside')
+    def test_inherited_desktop_and_remote_settings_removed(self):
+        with patch.dict(os.environ,{'OMNIVOICE_DESKTOP_CONTAINED':'1','OMNIVOICE_DESKTOP_DRAIN_FD':'123','OMNIVOICE_REMOTE_KEY':'private','HF_TOKEN':'private'}):
+            env=runtime_env(REPO/'unused')
+            self.assertNotIn('OMNIVOICE_DESKTOP_CONTAINED',env);self.assertNotIn('OMNIVOICE_REMOTE_KEY',env);self.assertNotIn('HF_TOKEN',env)
     def test_archive_rejects_escape_and_links(self):
         with tempfile.TemporaryDirectory() as folder:
             root=pathlib.Path(folder);archive=root/'bad.tar'

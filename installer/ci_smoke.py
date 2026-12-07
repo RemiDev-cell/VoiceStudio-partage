@@ -9,10 +9,11 @@ env=runtime_env(root);env.pop('HF_HUB_OFFLINE',None);env['UV_NO_CONFIG']='1'
 uv=shutil.which('uv')
 def run(args):subprocess.run(list(map(str,args)),cwd=REPO,env=env,check=True)
 d=read(REPO/'distribution.json')
+run([uv,'python','install',d['python'],'--no-bin','--no-registry'])
 for key,item in d['sources'].items():extract(REPO/item['file'],root/('runtime' if key=='voicestudio' else 'engines'))
 extract(REPO/d['frontend']['file'],root/'runtime/voicestudio')
 for name,version in [('backend','2.8.0'),('engine','2.6.0')]:
-    venv=root/'envs'/name;run([uv,'venv','--python',sys.executable,venv]);python=python_in(venv)
+    venv=root/'envs'/name;run([uv,'venv','--python',d['python'],'--managed-python',venv]);python=python_in(venv)
     args=[uv,'pip','install','--python',python,'torch=='+version,'torchaudio=='+version]
     if os.name=='nt':args+=['--index-url','https://download.pytorch.org/whl/cpu']
     run(args);run([uv,'pip','install','--python',python,'-r',REPO/f'installer/requirements-{name}.txt'])
@@ -22,3 +23,5 @@ write(root/'diagnostic.json',{'qualification':'CI imports only; no model synthes
 run([python_in(root/'envs/backend'),'-m','partage.manage','--root',root,'import'])
 run([python_in(root/'envs/engine'),'-m','partage.worker','--check','--root',root])
 run([python_in(root/'envs/backend'),REPO/'installer/ci_api.py'])
+driver=subprocess.check_output([uv,'python','find','--managed-python',d['python']],env=env,text=True).strip()
+run([driver,REPO/'installer/ci_launcher.py','--root',root])

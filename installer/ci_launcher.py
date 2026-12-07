@@ -1,0 +1,25 @@
+"""Check launch readiness and process-tree cleanup without touching other apps."""
+import argparse,json,pathlib,subprocess,sys,time,urllib.request
+REPO=pathlib.Path(__file__).resolve().parents[1];sys.path.insert(0,str(REPO))
+from partage.common import read,runtime_env
+from partage.run import probe
+p=argparse.ArgumentParser();p.add_argument('--root',required=True);args=p.parse_args();root=pathlib.Path(args.root).resolve();config=read(root/'installation.json')
+if probe(config['port']):raise RuntimeError('Test requires its own free configured port; no existing process will be stopped')
+with (root/'logs/launcher-test.log').open('wb') as log:
+    process=subprocess.Popen([sys.executable,'-m','partage.run','--root',str(root),'--no-browser'],cwd=REPO,env=runtime_env(root),stdout=log,stderr=log)
+    try:
+        for attempt in range(180):
+            health=probe(config['port'])
+            if health and health['instance_id']==config['instance_id']:break
+            if process.poll() is not None:raise RuntimeError('Launcher failed; see launcher-test.log')
+            time.sleep(1)
+        else:raise RuntimeError('Launcher readiness timed out')
+        print('Launcher ready. Checking cleanup on parent termination.',flush=True)
+    finally:
+        if process.poll() is None:process.terminate()
+        process.wait(timeout=30)
+    for attempt in range(40):
+        if probe(config['port']) is None:break
+        time.sleep(.5)
+    else:raise RuntimeError('The instance survived its launcher')
+print('PASS: launched isolated instance and removed its server process tree',flush=True)

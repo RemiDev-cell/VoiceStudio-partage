@@ -22,8 +22,10 @@ def main():
     env=runtime_env(root,port);env['VOICE_SHARED_PORT']=str(port)
     subprocess.run([config['backend_python'],'-m','partage.manage','--root',str(root),'import'],cwd=REPO,env=env,check=True)
     logpath=root/'logs/server.log';logpath.parent.mkdir(exist_ok=True)
+    sys.path.insert(0,str(pathlib.Path(config['upstream'])/'backend'))
+    from core.contained_subprocess import spawn_owned
     with logpath.open('ab') as log:
-        process=subprocess.Popen([config['backend_python'],'-m','uvicorn','partage.app:app','--host','127.0.0.1','--port',str(port)],cwd=REPO,env=env,stdout=log,stderr=log,stdin=subprocess.PIPE,creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0)
+        process=spawn_owned([config['backend_python'],'-m','uvicorn','partage.app:app','--host','127.0.0.1','--port',str(port)],cwd=REPO,env=env,stdout=log,stderr=log,stdin=subprocess.PIPE,creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0)
         try:
             for attempt in range(240):
                 result=probe(port)

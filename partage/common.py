@@ -25,8 +25,8 @@ def extract(archive,destination):
 def runtime_env(root,port=None):
     root=pathlib.Path(root).resolve();cache=root/'cache';data=root/'data'
     env=dict(os.environ)
-    for key in ('HF_TOKEN','HUGGING_FACE_HUB_TOKEN','OMNIVOICE_REMOTE_KEY','OMNIVOICE_REMOTE_URL'):
-        env.pop(key,None)
+    for key in list(env):
+        if key.startswith('OMNIVOICE_') or key in ('HF_TOKEN','HUGGING_FACE_HUB_TOKEN'):env.pop(key,None)
     env.update(VOICE_SHARED_ROOT=str(root),OMNIVOICE_DATA_DIR=str(data),OMNIVOICE_CACHE_DIR=str(cache/'hf'),
                OMNIVOICE_ENGINES_DIR=str(root/'engines'),OMNIVOICE_ENV_FILE=str(root/'user.env'),
                HF_HOME=str(cache/'hf'),HF_HUB_CACHE=str(cache/'hf/hub'),HF_TOKEN_PATH=str(cache/'hf/token'),
