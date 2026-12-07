@@ -2,6 +2,12 @@
 
 État au 7 décembre 2026.
 
+## Dialogues Luis–Alicia
+
+Le dialogue de 58,38 secondes, son équilibre des volumes et ses raccords ont été acceptés par l’utilisateur. La recette figure dans `dialogues/Luis_Alicia_v1/` et s’applique automatiquement aux dialogues de ces deux profils dans l’espace partagé. Le gain relatif est recalculé pour chaque texte ; les profils individuels sont préservés.
+
+Le traitement automatique a été vérifié en réinjectant les dix segments bruts dans le chemin de génération de l’application : il reproduit exactement l’empreinte du MP3 accepté sur l’environnement Windows de référence. Un essai avec un niveau d’entrée modifié vérifie que le gain est effectivement recalculé. Les contrôles couvrent également la sélection par identifiants, les pauses et l’absence d’application aux autres voix ou à une voix seule. Les 20 tests de logique et de catalogue passent. Ce contrôle de traitement ne constitue pas un nouvel essai du moteur TTS sur Mac.
+
 ## Windows réel
 
 - Installation neuve dans un dossier distinct, Python 3.11.16 géré localement, environnements backend et moteur séparés.

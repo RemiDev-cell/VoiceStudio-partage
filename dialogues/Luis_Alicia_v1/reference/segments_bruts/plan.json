@@ -1,0 +1,182 @@
+[
+  {
+    "index": 1,
+    "voice": "Luis",
+    "style": "curieux",
+    "text": "Ayer escuché una canción y recordé un viaje de hace años. ¿Te ha pasado algo parecido?",
+    "seed": 20261204,
+    "file": "segments_bruts/01_Luis_curieux.wav",
+    "sha256": "3fb677b946cb8398e1791d2b6fb2a813b87759085d3ca029b281e3efae643683",
+    "raw_duration_s": 5.28,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "d9d7ac44bd19381a18fa9f204f506672fdaca9ffb27b5f510ccdd3a92e1ed1b2",
+    "elapsed_s": 0.0
+  },
+  {
+    "index": 2,
+    "voice": "Alicia",
+    "style": "reflexion",
+    "text": "Sí, y me sorprende lo claros que vuelven los detalles. A veces recuerdo hasta el lugar donde estaba.",
+    "seed": 20261205,
+    "file": "segments_bruts/02_Alicia_reflexion.wav",
+    "sha256": "8822743ca0dac539c1e80a691d946915abdf8ffd5cbbf245378c033ca71921d7",
+    "raw_duration_s": 7.4,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "0042239c1fff45213f5958ae2e0f15dffcd3a3580b7c1ab84b3d93ae9e5de06d",
+    "elapsed_s": 0.0
+  },
+  {
+    "index": 3,
+    "voice": "Luis",
+    "style": "satisfaction",
+    "text": "Exacto. No es solo la melodía. También aparecen las conversaciones y esa sensación de estar otra vez allí.",
+    "seed": 20261206,
+    "file": "segments_bruts/03_Luis_satisfaction.wav",
+    "sha256": "19e69616f62e83976b0558475df94d444c0651bbaed8178d6990554ad0ff3998",
+    "raw_duration_s": 6.56,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "0116a5d5ef6deda52cf822494f8dd1791e406d82ad2283935648869fdc07ed1f",
+    "elapsed_s": 0.0
+  },
+  {
+    "index": 4,
+    "voice": "Alicia",
+    "style": "curieux",
+    "text": "Entonces, ¿elegimos una canción para nuestro próximo viaje? Podríamos escucharla al salir y recordarla cuando volvamos.",
+    "seed": 20261207,
+    "file": "segments_bruts/04_Alicia_curieux.wav",
+    "sha256": "e5ad4a3ace876b2d968536c661f2aa5b67c174a9691965a9c9a34f88ff39ee52",
+    "raw_duration_s": 8.24,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "1efc44c5995031ded3d3877f9c8a895ccdbbaae151eb7bc8406052285e9a63fa",
+    "elapsed_s": 0.02
+  },
+  {
+    "index": 5,
+    "voice": "Luis",
+    "style": "reflexion",
+    "text": "Me gusta la idea. Buscaría algo tranquilo para el camino, pero con un ritmo que nos anime.",
+    "seed": 20261208,
+    "file": "segments_bruts/05_Luis_reflexion.wav",
+    "sha256": "6a82fa2eb3df6d59c4a5d682d660b30737f7a27b9eafe6d28a3b8761de84c33f",
+    "raw_duration_s": 6.2,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "0aec3b1c5babf9bd3153ca66b70eeeb7ff5c18e34762b3bbf14e7a41feb18383",
+    "elapsed_s": 0.02
+  },
+  {
+    "index": 6,
+    "voice": "Alicia",
+    "style": "satisfaction",
+    "text": "Perfecto. Yo preparo la música y tú eliges la primera parada. Así compartimos la organización del viaje.",
+    "seed": 20261209,
+    "file": "segments_bruts/06_Alicia_satisfaction.wav",
+    "sha256": "aefc21fad19b1f5ba7898f953ae6b2d9045588560e5818569fee8fa9ebc91068",
+    "raw_duration_s": 7.2,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "82f66cecbbcd06fd209fc7ec74fec2beae312662033fd69e0724e0662591ff81",
+    "elapsed_s": 0.0
+  },
+  {
+    "index": 7,
+    "voice": "Luis",
+    "style": "curieux",
+    "text": "¿Y si dejamos otra canción para el regreso? Sería una bonita forma de cerrar la aventura.",
+    "seed": 20261210,
+    "file": "segments_bruts/07_Luis_curieux.wav",
+    "sha256": "e65dc1189e88850bf2e87e11cd6e6e7890a63f79d3ea6e207a7dce71d1647d6d",
+    "raw_duration_s": 5.12,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "d9d7ac44bd19381a18fa9f204f506672fdaca9ffb27b5f510ccdd3a92e1ed1b2",
+    "elapsed_s": 0.0
+  },
+  {
+    "index": 8,
+    "voice": "Alicia",
+    "style": "satisfaction",
+    "text": "¡Claro! Una para empezar y otra para volver. Ya tenemos nuestra pequeña banda sonora.",
+    "seed": 20261211,
+    "file": "segments_bruts/08_Alicia_satisfaction.wav",
+    "sha256": "b2215168ff27003435ec1d7c78fc857658ca6a310e5ee3a85eddcab258dcd94c",
+    "raw_duration_s": 6.32,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "82f66cecbbcd06fd209fc7ec74fec2beae312662033fd69e0724e0662591ff81",
+    "elapsed_s": 0.02
+  },
+  {
+    "index": 9,
+    "voice": "Luis",
+    "style": "curieux",
+    "text": "¿Y qué crees que recordaremos cuando la escuchemos dentro de unos años?",
+    "seed": 20261212,
+    "file": "segments_bruts/09_Luis_curieux.wav",
+    "sha256": "17b2c166840438936b7b4ca7a24c3993cc4ce52b42e46ec751620b37e0efa44e",
+    "raw_duration_s": 3.52,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "d9d7ac44bd19381a18fa9f204f506672fdaca9ffb27b5f510ccdd3a92e1ed1b2",
+    "elapsed_s": 7.94
+  },
+  {
+    "index": 10,
+    "voice": "Alicia",
+    "style": "satisfaction",
+    "text": "Espero que los mejores momentos. Y, sobre todo, las ganas de volver a viajar juntos.",
+    "seed": 20261213,
+    "file": "segments_bruts/10_Alicia_satisfaction.wav",
+    "sha256": "c9ab1c18aca930cfe2ebd38e29c85b72b15938bb0712c3fb91b6b635f0818978",
+    "raw_duration_s": 5.68,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "reference_sha256": "82f66cecbbcd06fd209fc7ec74fec2beae312662033fd69e0724e0662591ff81",
+    "elapsed_s": 7.08
+  }
+]

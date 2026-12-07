@@ -1,0 +1,52 @@
+[
+  {
+    "voice": "Luis",
+    "style": "curieux",
+    "text": "Ayer escuché una canción y recordé un viaje de hace años. ¿Te ha pasado algo parecido?"
+  },
+  {
+    "voice": "Alicia",
+    "style": "reflexion",
+    "text": "Sí, y me sorprende lo claros que vuelven los detalles. A veces recuerdo hasta el lugar donde estaba."
+  },
+  {
+    "voice": "Luis",
+    "style": "satisfaction",
+    "text": "Exacto. No es solo la melodía. También aparecen las conversaciones y esa sensación de estar otra vez allí."
+  },
+  {
+    "voice": "Alicia",
+    "style": "curieux",
+    "text": "Entonces, ¿elegimos una canción para nuestro próximo viaje? Podríamos escucharla al salir y recordarla cuando volvamos."
+  },
+  {
+    "voice": "Luis",
+    "style": "reflexion",
+    "text": "Me gusta la idea. Buscaría algo tranquilo para el camino, pero con un ritmo que nos anime."
+  },
+  {
+    "voice": "Alicia",
+    "style": "satisfaction",
+    "text": "Perfecto. Yo preparo la música y tú eliges la primera parada. Así compartimos la organización del viaje."
+  },
+  {
+    "voice": "Luis",
+    "style": "curieux",
+    "text": "¿Y si dejamos otra canción para el regreso? Sería una bonita forma de cerrar la aventura."
+  },
+  {
+    "voice": "Alicia",
+    "style": "satisfaction",
+    "text": "¡Claro! Una para empezar y otra para volver. Ya tenemos nuestra pequeña banda sonora."
+  },
+  {
+    "voice": "Luis",
+    "style": "curieux",
+    "text": "¿Y qué crees que recordaremos cuando la escuchemos dentro de unos años?"
+  },
+  {
+    "voice": "Alicia",
+    "style": "satisfaction",
+    "text": "Espero que los mejores momentos. Y, sobre todo, las ganas de volver a viajar juntos."
+  }
+]

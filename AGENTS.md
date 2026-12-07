@@ -43,3 +43,7 @@ Exécuter `python scripts/verifier_catalogue.py` après toute modification du ca
 Exécuter aussi `python -m unittest discover -s tests -v`. Préserver l’extensibilité du catalogue : aucun contrôle ne doit limiter le nombre de profils à deux ni exiger huit intentions pour une nouvelle voix. Les profils livrés et validés, eux, conservent leurs huit références. Toute voix ajoutée localement doit survivre au réimport des profils livrés.
 
 Les archives `vendor/` sont des sources immuables vérifiées par empreinte. Les adaptations se font dans `partage/`, sans modifier les sources personnelles ni celles archivées. Régénérer `SHA256SUMS.txt` après toute modification de fichier livré, avec des fins de ligne LF. Aucun téléchargement de modèle, import de profil ou écriture de données avant le diagnostic et le choix du destinataire.
+
+## Dialogues Luis–Alicia validés
+
+Conserver `dialogues/Luis_Alicia_v1/reglages_valides.json` et son essai accepté. La recette est déclarée dans `projet.json` et appliquée par `partage/dialogue.py` puis `partage/jobs.py` pour ces deux identifiants en espagnol. Recalculer le gain relatif sur chaque nouveau texte ; ne pas figer l’atténuation de 1,47 dB de l’essai de référence. Préserver les profils individuels et ne pas appliquer cette recette aux autres couples sans validation.

@@ -82,3 +82,7 @@ Luis, profil masculin espagnol d’Amérique latine (`es-419`), a été accepté
 ## Alicia validée
 
 Alicia, profil féminin espagnol d’Amérique latine (`es-419`), a été acceptée le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 77,37 secondes](voix/Alicia_v1/essai/Alicia_essai.mp3) sont conservés sous `voix/Alicia_v1/`. Le catalogue comprend Lucy (eng), John (eng), Luis et Alicia. L’archive déjà publiée reste inchangée ; Alicia sera incluse dans une prochaine version publiée.
+
+## Dialogues Luis–Alicia
+
+L’équilibre des volumes et les raccords du [dialogue accepté](dialogues/Luis_Alicia_v1/README.md) sont validés. L’espace partagé sélectionne automatiquement cette recette lorsque les deux profils Luis et Alicia participent à un dialogue espagnol. Le gain est recalculé pour chaque texte ; les profils et les prises antérieures sont conservés. Cette adaptation sera incluse dans une prochaine version publiée.

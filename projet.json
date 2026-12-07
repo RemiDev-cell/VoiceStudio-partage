@@ -66,5 +66,8 @@
   "remaining_voice_slots": 10,
   "software_distribution_complete": true,
   "voice_strategy": "Separate profiles per language, based on user-supplied references.",
-  "qualification": "Windows CUDA synthesis verified; Mac native imports CI and physical MPS listening pending"
+  "qualification": "Windows CUDA synthesis verified; Mac native imports CI and physical MPS listening pending",
+  "dialogue_settings": [
+    "dialogues/Luis_Alicia_v1/reglages_valides.json"
+  ]
 }

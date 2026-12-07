@@ -1,0 +1,81 @@
+{
+  "schema": "voicestudio-shared-dialogue-settings/v1",
+  "id": "luis-alicia-es-419",
+  "version": 1,
+  "status": "accepted",
+  "voice_ids": [
+    "6da72fc6",
+    "c867fcac"
+  ],
+  "voice_names": [
+    "Luis",
+    "Alicia"
+  ],
+  "language_id": "es",
+  "locale": "es-419",
+  "accepted_on": "2026-12-07",
+  "user_approval": "Ce dialogue me convient. Conserve cet équilibre des volumes et ces raccords pour les futurs dialogues entre Luis et Alicia dans la version partagée de VoiceStudio, sans modifier mon installation actuelle.",
+  "volume_alignment": {
+    "method": "match_to_quietest_integrated_lufs",
+    "after": "validated_per_segment_trim_gain_and_fade",
+    "constant_gain_per_voice": true,
+    "recalculate_for_each_new_text": true,
+    "amplification_allowed": false,
+    "modify_voice_profiles": false
+  },
+  "segment_processing": {
+    "frame_ms": 10,
+    "rms_threshold": 0.00316,
+    "keep_margin_ms": 60,
+    "edge_fade_ms": 4,
+    "constant_gain_db": "min(-20 - measured_integrated_LUFS, -1.5 - measured_true_peak_dBTP)"
+  },
+  "pauses": {
+    "transitions_seconds": {
+      "curieux->reflexion": 0.22,
+      "reflexion->satisfaction": 0.18,
+      "satisfaction->curieux": 0.24
+    },
+    "default_seconds": 0.22,
+    "final_seconds": 0
+  },
+  "tempo_change": false,
+  "ambience_added": false,
+  "denoising": false,
+  "accepted_reference": "reference/Luis_Alicia_dialogue_v2.mp3",
+  "accepted_reference_sha256": "277a9d7dbbf9ae86fba4ffba14e017adfb408c693628855803e6a8ea6e3a3bce",
+  "accepted_duration_s": 58.38,
+  "reference_measurements_only": {
+    "voice_gain_db": {
+      "Luis": -1.47,
+      "Alicia": 0.0
+    },
+    "decoded_voice_levels": {
+      "Luis": {
+        "input_i": "-21.81",
+        "input_tp": "-4.22",
+        "input_lra": "2.10",
+        "input_thresh": "-32.23",
+        "output_i": "-20.05",
+        "output_tp": "-2.67",
+        "output_lra": "1.80",
+        "output_thresh": "-30.50",
+        "normalization_type": "dynamic",
+        "target_offset": "0.05"
+      },
+      "Alicia": {
+        "input_i": "-21.81",
+        "input_tp": "-1.94",
+        "input_lra": "4.10",
+        "input_thresh": "-32.23",
+        "output_i": "-19.40",
+        "output_tp": "-1.50",
+        "output_lra": "2.60",
+        "output_thresh": "-29.79",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.60"
+      }
+    },
+    "note": "Reference measurements are not fixed gains for new texts."
+  }
+}

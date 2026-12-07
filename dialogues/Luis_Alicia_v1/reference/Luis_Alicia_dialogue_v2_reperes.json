@@ -1,0 +1,198 @@
+{
+  "language": "es",
+  "locale": "es-419",
+  "duration_s": 58.38,
+  "timeline": [
+    {
+      "voice": "Luis",
+      "style": "curieux",
+      "text": "Ayer escuché una canción y recordé un viaje de hace años. ¿Te ha pasado algo parecido?",
+      "start_s": 0.0,
+      "end_s": 4.76,
+      "pause_after_s": 0.22
+    },
+    {
+      "voice": "Alicia",
+      "style": "reflexion",
+      "text": "Sí, y me sorprende lo claros que vuelven los detalles. A veces recuerdo hasta el lugar donde estaba.",
+      "start_s": 4.98,
+      "end_s": 11.87,
+      "pause_after_s": 0.18
+    },
+    {
+      "voice": "Luis",
+      "style": "satisfaction",
+      "text": "Exacto. No es solo la melodía. También aparecen las conversaciones y esa sensación de estar otra vez allí.",
+      "start_s": 12.05,
+      "end_s": 18.17,
+      "pause_after_s": 0.24
+    },
+    {
+      "voice": "Alicia",
+      "style": "curieux",
+      "text": "Entonces, ¿elegimos una canción para nuestro próximo viaje? Podríamos escucharla al salir y recordarla cuando volvamos.",
+      "start_s": 18.41,
+      "end_s": 26.15,
+      "pause_after_s": 0.22
+    },
+    {
+      "voice": "Luis",
+      "style": "reflexion",
+      "text": "Me gusta la idea. Buscaría algo tranquilo para el camino, pero con un ritmo que nos anime.",
+      "start_s": 26.37,
+      "end_s": 32.03,
+      "pause_after_s": 0.18
+    },
+    {
+      "voice": "Alicia",
+      "style": "satisfaction",
+      "text": "Perfecto. Yo preparo la música y tú eliges la primera parada. Así compartimos la organización del viaje.",
+      "start_s": 32.21,
+      "end_s": 38.9,
+      "pause_after_s": 0.24
+    },
+    {
+      "voice": "Luis",
+      "style": "curieux",
+      "text": "¿Y si dejamos otra canción para el regreso? Sería una bonita forma de cerrar la aventura.",
+      "start_s": 39.14,
+      "end_s": 43.7,
+      "pause_after_s": 0.22
+    },
+    {
+      "voice": "Alicia",
+      "style": "satisfaction",
+      "text": "¡Claro! Una para empezar y otra para volver. Ya tenemos nuestra pequeña banda sonora.",
+      "start_s": 43.92,
+      "end_s": 49.71,
+      "pause_after_s": 0.24
+    },
+    {
+      "voice": "Luis",
+      "style": "curieux",
+      "text": "¿Y qué crees que recordaremos cuando la escuchemos dentro de unos años?",
+      "start_s": 49.95,
+      "end_s": 52.96,
+      "pause_after_s": 0.22
+    },
+    {
+      "voice": "Alicia",
+      "style": "satisfaction",
+      "text": "Espero que los mejores momentos. Y, sobre todo, las ganas de volver a viajar juntos.",
+      "start_s": 53.18,
+      "end_s": 58.38,
+      "pause_after_s": 0
+    }
+  ],
+  "voice_levels_before": {
+    "Luis": {
+      "input_i": "-19.89",
+      "input_tp": "-2.31",
+      "input_lra": "2.20",
+      "input_thresh": "-30.31",
+      "output_i": "-20.05",
+      "output_tp": "-2.67",
+      "output_lra": "1.80",
+      "output_thresh": "-30.50",
+      "normalization_type": "dynamic",
+      "target_offset": "0.05"
+    },
+    "Alicia": {
+      "input_i": "-21.36",
+      "input_tp": "-1.50",
+      "input_lra": "4.10",
+      "input_thresh": "-31.78",
+      "output_i": "-19.41",
+      "output_tp": "-1.50",
+      "output_lra": "2.50",
+      "output_thresh": "-29.80",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.59"
+    }
+  },
+  "voice_levels_after": {
+    "Luis": {
+      "input_i": "-21.36",
+      "input_tp": "-3.78",
+      "input_lra": "2.20",
+      "input_thresh": "-31.78",
+      "output_i": "-20.05",
+      "output_tp": "-2.67",
+      "output_lra": "1.80",
+      "output_thresh": "-30.50",
+      "normalization_type": "dynamic",
+      "target_offset": "0.05"
+    },
+    "Alicia": {
+      "input_i": "-21.36",
+      "input_tp": "-1.50",
+      "input_lra": "4.10",
+      "input_thresh": "-31.78",
+      "output_i": "-19.41",
+      "output_tp": "-1.50",
+      "output_lra": "2.50",
+      "output_thresh": "-29.80",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.59"
+    }
+  },
+  "dialogue_only_voice_gain_db": {
+    "Luis": -1.47,
+    "Alicia": 0.0
+  },
+  "voice_loudness_difference_lu": 0.0,
+  "final_loudness": {
+    "input_i": "-21.87",
+    "input_tp": "-1.94",
+    "input_lra": "3.60",
+    "input_thresh": "-32.40",
+    "output_i": "-19.77",
+    "output_tp": "-1.50",
+    "output_lra": "3.40",
+    "output_thresh": "-30.32",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.23"
+  },
+  "edge_fade_ms": 4,
+  "tempo_change": false,
+  "ambience_added": false,
+  "denoising": false,
+  "profiles_modified": false,
+  "sha256": "277a9d7dbbf9ae86fba4ffba14e017adfb408c693628855803e6a8ea6e3a3bce",
+  "protection": {
+    "protected_files": 231,
+    "unchanged": true
+  },
+  "listening_validation_pending": false,
+  "decoded_voice_levels": {
+    "Luis": {
+      "input_i": "-21.81",
+      "input_tp": "-4.22",
+      "input_lra": "2.10",
+      "input_thresh": "-32.23",
+      "output_i": "-20.05",
+      "output_tp": "-2.67",
+      "output_lra": "1.80",
+      "output_thresh": "-30.50",
+      "normalization_type": "dynamic",
+      "target_offset": "0.05"
+    },
+    "Alicia": {
+      "input_i": "-21.81",
+      "input_tp": "-1.94",
+      "input_lra": "4.10",
+      "input_thresh": "-32.23",
+      "output_i": "-19.40",
+      "output_tp": "-1.50",
+      "output_lra": "2.60",
+      "output_thresh": "-29.79",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.60"
+    }
+  },
+  "decoded_loudness_difference_lu": 0.0,
+  "decoded_duration_s": 58.38,
+  "status": "accepted",
+  "accepted_on": "2026-12-07",
+  "user_approval": "Ce dialogue me convient. Conserve cet équilibre des volumes et ces raccords pour les futurs dialogues entre Luis et Alicia dans la version partagée de VoiceStudio, sans modifier mon installation actuelle."
+}
