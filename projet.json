@@ -1,6 +1,6 @@
 {
   "project": "VoiceStudio-partage",
-  "phase": "validated_voice_catalog",
+  "phase": "installable_shared_distribution",
   "repository_visibility": "private",
   "upstream": {
     "repository": "https://github.com/debpalash/VoiceStudio.git",
@@ -62,6 +62,7 @@
     "John (eng)"
   ],
   "remaining_voice_slots": 12,
-  "software_distribution_complete": false,
-  "voice_strategy": "Separate profiles per language, based on user-supplied references."
+  "software_distribution_complete": true,
+  "voice_strategy": "Separate profiles per language, based on user-supplied references.",
+  "qualification": "Windows CUDA synthesis verified; Mac native imports CI and physical MPS listening pending"
 }

@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Préparer une distribution de VoiceStudio que les collègues puissent cloner et configurer de manière autonome. Ce dépôt privé conserve actuellement deux voix anglaises validées : Lucy (eng) et John (eng). Les douze autres emplacements attendent des échantillons fournis par l’utilisateur. Le dépôt ne contient pas encore le logiciel complet ni un installateur terminé.
+Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64 et Mac Apple Silicon, le diagnostic et deux voix anglaises validées : Lucy (eng) et John (eng). Les douze autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
 
 ## Sources de référence
 
@@ -39,3 +39,7 @@ Conserver les notices des logiciels utilisés et documenter les droits de chaque
 ## Vérification
 
 Exécuter `python scripts/verifier_catalogue.py` après toute modification du catalogue ou de ses fichiers. Les contrôles techniques ne remplacent pas une validation d’écoute pour la ressemblance, l’accent ou la prosodie.
+
+Exécuter aussi `python -m unittest discover -s tests -v`. Préserver l’extensibilité du catalogue : aucun contrôle ne doit limiter le nombre de profils à deux ni exiger huit intentions pour une nouvelle voix. Les profils livrés et validés, eux, conservent leurs huit références. Toute voix ajoutée localement doit survivre au réimport des profils livrés.
+
+Les archives `vendor/` sont des sources immuables vérifiées par empreinte. Les adaptations se font dans `partage/`, sans modifier les sources personnelles ni celles archivées. Régénérer `SHA256SUMS.txt` après toute modification de fichier livré, avec des fins de ligne LF. Aucun téléchargement de modèle, import de profil ou écriture de données avant le diagnostic et le choix du destinataire.

@@ -1,9 +1,8 @@
 # Provenance et droits
 
-Ce dépôt privé conserve des voix fournies par l’utilisateur, des paramètres et des prises acceptées. Il n’applique pas une licence libre globale aux références vocales.
+- **VoiceStudio 0.5.6 : AGPL-3.0-only.** Sources exactes et interface compilée livrées sous `vendor/`. La notice originale est conservée dans l’archive et recopiée dans `licenses/VoiceStudio-AGPL.txt`. Les adaptations de cette distribution sont également mises à disposition sous AGPL-3.0-only ; voir `LICENSE`. Toute redistribution doit conserver les sources correspondantes, notices et obligations applicables.
+- **Chatterbox et Perth : MIT.** Sources figées, notices présentes dans les archives et dans `licenses/`. Modèles et empreintes référencés dans `projet.json`, téléchargés séparément. La licence du code ne confère aucun droit supplémentaire sur les références vocales.
+- **Interface et dépendances tierces :** les licences tierces originales sont conservées dans les sources et les paquets installés. L’interface compilée est construite à partir du verrou Bun livré dans les sources. uv est téléchargé depuis la version officielle figée et utilisé selon ses notices MIT/Apache-2.0 ; Python et les dépendances conservent leurs licences propres.
+- **Lucy (eng) et John (eng) :** références fournies par l’utilisateur, puis rendus approuvés. Leur conservation dans ce dépôt privé est autorisée par la demande de l’utilisateur. Les droits permettant une éventuelle diffusion publique des références restent à documenter. L’AGPL des adaptations ne s’applique pas comme licence libre des enregistrements vocaux.
 
-- **VoiceStudio** : le code source de la version de référence déclare AGPL-3.0-only. Le logiciel n’est pas recopié dans ce dépôt. Une future distribution devra conserver les notices et respecter les obligations applicables à ses sources et modifications.
-- **Chatterbox** : modèle et code de référence déclarés sous MIT ; les révisions et sources publiques sont dans `projet.json` et `provenance_moteur.json`. La future intégration devra conserver leurs notices et celles des dépendances distribuées.
-- **Lucy (eng) et John (eng)** : références fournies pour créer les profils, puis rendus validés par l’utilisateur. Le présent dépôt privé a été demandé explicitement. Les droits permettant une éventuelle diffusion publique des références restent à documenter ; ils ne sont pas déduits de la licence du moteur.
-
-Ne pas réutiliser les anciens paquets personnels comme source de publication. Les audios de ce catalogue sont des synthèses nouvelles, accompagnées de leurs textes et de paramètres de génération.
+Le dépôt reste privé. Aucun secret, poids de modèle, base de données personnelle ou profil privé supplémentaire n’est livré. Avant une éventuelle publication publique, examiner séparément les droits de chaque échantillon vocal.

@@ -1,51 +1,76 @@
-# VoiceStudio partagé — préparation privée
+# VoiceStudio partagé
 
-Ce dépôt conserve les voix et réglages retenus pour une future distribution autonome de VoiceStudio. **Lucy (eng) et John (eng) sont validés.** Les douze autres emplacements attendent les prochains échantillons.
+Une instance locale de VoiceStudio avec **John (eng)** et **Lucy (eng)**, leurs références expressives et les réglages approuvés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
 
-Le dépôt contient les références vocales, les paramètres, les prises acceptées et leurs segments bruts. Il ne contient pas l’installation personnelle de l’auteur, ses projets ou sa base de données. À ce stade, **ce catalogue n’est pas encore une distribution installable complète de VoiceStudio**.
+## Installer
 
-## Voix retenues
+1. Obtenir l’accès à ce dépôt privé, puis le cloner ou télécharger **Code → Download ZIP** et extraire l’archive dans un dossier permanent.
+2. Sous **Windows x64**, double-cliquer sur `Installer-Windows.cmd`.
+3. Sous **Mac Apple Silicon**, ouvrir `Installer-Mac.command`. Avec un téléchargement ZIP, si le fichier n’est pas exécutable, lancer dans Terminal, depuis le dossier extrait : `bash Installer-Mac.command`.
+4. Lire le diagnostic et les adaptations annoncées, choisir le mode proposé, puis saisir `INSTALLER` pour engager les téléchargements.
+5. Ensuite, utiliser `Demarrer-Windows.cmd` ou `Demarrer-Mac.command`. Garder sa fenêtre ouverte pendant l’utilisation ; Ctrl+C arrête cette instance.
 
-| Voix | Langue | Profil | Essai continu accepté |
-|---|---|---|---|
-| Lucy (eng) | Anglais, femme | [Réglages validés](voix/Lucy_v1/reglages_valides.json) | [61,2 secondes](voix/Lucy_v1/une_minute/Lucy_une_minute.mp3) |
-| John (eng) | Anglais, homme | [Réglages validés](voix/John_v1/reglages_valides.json) | [59,29 secondes](voix/John_v1/essai/John_une_minute.mp3) |
+**Windows/CUDA a été testé par une installation neuve et une génération avec les deux voix. Le parcours Mac Apple Silicon reste à qualifier en synthèse sur une machine réelle.** Le diagnostic le dit avant tout téléchargement. Les contrôles automatisés de dépendances et d’imports sont suivis dans [Actions](https://github.com/RemiDev-cell/VoiceStudio-partage/actions) ; ils ne valent pas validation audio sur Mac. Voir [VALIDATION.md](VALIDATION.md).
 
-Chaque voix possède huit références : neutre, curiosité, réflexion, surprise, confusion, correction, satisfaction et amusement. Curiosité, réflexion et satisfaction ont été acceptées sur les passages continus. Les autres références sont conservées sans prétendre avoir reçu cette même validation.
+Si macOS bloque l’ouverture d’un fichier téléchargé, examiner son origine et utiliser la procédure d’ouverture ponctuelle proposée par macOS. Ne pas désactiver globalement les protections du système. Aucun lanceur ne modifie la politique d’exécution PowerShell globale.
 
-Les fichiers MP3 sont téléchargeables depuis leur page GitHub. Les enregistrements et leurs références se lisent également après clonage avec un lecteur audio local.
+### Matériel et téléchargements
 
-## Cloner et contrôler le catalogue
+| Machine | Choix annoncé avant installation |
+|---|---|
+| Windows x64, NVIDIA compatible PyTorch CUDA 12.4, au moins 6 Go de VRAM | CUDA recommandé ; CPU disponible au choix |
+| Windows x64 sans GPU correspondant | CPU, annoncé comme nettement plus lent ; confirmation requise |
+| Mac Apple Silicon, macOS 13.3 ou ultérieur | MPS ou CPU ; qualification audio Mac encore requise |
+| Mac Intel, moins de 16 Go de RAM ou moins de 35 Go libres | Arrêt avant téléchargement |
 
-```sh
-git clone https://github.com/RemiDev-cell/VoiceStudio-partage.git
-cd VoiceStudio-partage
-python scripts/verifier_catalogue.py
+32 Go de RAM sont conseillés pour se rapprocher de la machine de référence. Une machine de 16 Go reçoit un avertissement. L’installation télécharge environ 6 à 12 Go selon le mode, dont environ 3,2 Go de modèles vérifiés par SHA-256. Internet est nécessaire pendant l’installation ; la génération des voix livrées utilise ensuite les fichiers locaux. Les téléchargements interrompus peuvent être relancés avec le même installateur.
+
+Les paramètres vocaux restent identiques sur les modes proposés. Les prises et les temps de calcul peuvent varier entre GPU, CPU et MPS : une graine fixe ne promet pas un MP3 identique bit pour bit. Si le mode choisi échoue, l’application signale l’erreur ; elle ne change pas silencieusement de moteur ou de voix.
+
+## Produire un dialogue
+
+Le lanceur ouvre l’**espace partagé**, avec une voix, une intention et un texte par réplique. Importer un `.txt` ou écrire directement dans les champs, puis cliquer sur **Générer le MP3**.
+
+```text
+John (eng) [curieux]: How could we look at this question differently?
+Lucy (eng) [reflexion]: Perhaps we should start with a simple example.
+John (eng) [satisfaction]: Yes, that makes the explanation much clearer.
 ```
 
-Le dépôt étant privé, le compte GitHub utilisé doit y avoir accès. Sur les systèmes où Python se nomme `python3`, utiliser `python3` à la place de `python`. Le contrôle du catalogue utilise uniquement la bibliothèque standard : il n’installe rien et ne télécharge aucun modèle.
+Chaque voix parle dans la langue de son profil. John et Lucy sont des profils anglais ; l’essai anglais-vers-espagnol n’est pas repris. Un texte sans étiquette utilise la première voix sélectionnée à l’import : vérifier les répliques avant génération.
 
-## Ce qui doit être reproduit
+Le nom du MP3 reprend celui du texte : `ex01_q3.txt` donne `ex01_q3.mp3`. Chaque génération occupe un dossier distinct ; les anciennes prises restent conservées. Les longs textes sont découpés avec prudence et les documents distincts ne sont pas automatiquement concaténés.
 
-Le moteur des essais est **Chatterbox Multilingual V3**, avec `exaggeration=0.4`, `cfg_weight=0.35`, `temperature=0.65` et graine de base `20261204`. Le modèle et les versions de l’environnement source sont documentés dans chaque fichier `provenance_moteur.json`.
+L’**interface complète** de VoiceStudio reste accessible par le lien en haut à droite. Pour le choix d’intention par réplique et les raccords validés, utiliser l’espace partagé. Les autres moteurs, la reconnaissance vocale et les fonctions optionnelles de VoiceStudio ne sont pas préinstallés ni qualifiés dans cette édition.
 
-Une référence expressive est choisie par réplique. Le modèle ne combine pas automatiquement les huit références et n’a pas été réentraîné. La référence neutre reste celle du profil par défaut. L’intégration du choix d’expression dans l’interface de la future version de VoiceStudio reste à réaliser ; le format de profil natif seul stocke une référence par défaut.
+## Ajouter des voix et des langues
 
-Les raccords utilisent un ajustement de gain constant par segment, un retrait prudent du silence extérieur, de courtes pauses et des fondus de 4 ms. Les gains sont à **recalculer pour tout nouveau texte** : les gains des prises acceptées ne sont pas universels. Ne pas ajouter de souffle, de fond sonore ou de modification de tempo pour reproduire les essais.
+Dans l’espace partagé, ouvrir **Ajouter une voix dans une autre langue**. Donner un nom et une langue, puis fournir une référence neutre et, si disponibles, des références expressives de la même personne. Formats acceptés : WAV, FLAC et MP3 ; 3 à 180 secondes de parole propre par fichier. Une seule référence neutre suffit pour démarrer ; huit références ne sont pas obligatoires.
 
-Les fichiers d’origine, les copies de travail et les audios acceptés sont conservés sans changement sonore. Les paramètres et empreintes permettent de comparer toute évolution. Une régénération peut varier selon le matériel et les dépendances ; les prises acceptées restent la référence d’écoute.
+Les profils sont ajoutés sans remplacer John ou Lucy. Un nouvel import du catalogue livré conserve les voix locales. Le moteur reconnaît notamment français, anglais, espagnol, allemand, italien, japonais et chinois ; choisir des échantillons natifs de la langue concernée et valider un essai à l’écoute. Pour certaines langues, les traitements linguistiques optionnels du moteur peuvent demander une qualification complémentaire.
 
-## Reprise par un agent IA
+Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Les douze emplacements prévus pour les six autres langues restent en attente ; le nombre total de profils n’est pas limité à quatorze.
 
-Lire [AGENTS.md](AGENTS.md), puis [le plan d’intégration](docs/PLAN_INTEGRATION.md). `catalogue_voix.json` indique les voix acceptées et les emplacements encore en attente. `projet.json` conserve les références des dépôts et du modèle utilisés pour les essais.
+## Dossiers et mises à jour
 
-La future installation devra diagnostiquer Windows, macOS ou Linux, l’architecture, la mémoire, le GPU et l’espace disponible **avant d’installer des dépendances ou de télécharger des modèles**. Si la reproduction prévue n’est pas possible, expliquer les différences et attendre le choix du collègue avant d’installer une solution adaptée.
+- Windows : données et environnements dans `%LOCALAPPDATA%\VoiceStudio-partage`.
+- Mac : `~/Library/Application Support/VoiceStudio-partage`.
+- Un autre emplacement peut être choisi avec la variable `VOICE_SHARED_HOME`, identique à l’installation et au démarrage.
+- Le serveur écoute uniquement sur `127.0.0.1`, port 3916 par défaut ; si ce port appartient à un autre processus, un port libre est choisi.
+- Exports : `data/outputs/shared/<identifiant>/`, sous le dossier de l’instance.
+- Journal : `logs/server.log`. Fermer seulement la fenêtre du lanceur partagé pour arrêter cette instance.
 
-## État du projet
+Ne pas déplacer le dépôt après installation : les environnements utilisent ses adaptations. Pour une mise à jour, arrêter cette instance, sauvegarder son dossier de données, faire `git pull`, puis relancer l’installateur si les dépendances ont changé. Ne pas utiliser le dossier d’une autre installation comme `VOICE_SHARED_HOME`. Les modèles et environnements ne sont pas ajoutés à Git.
 
-- Deux voix anglaises acceptées ; douze emplacements encore en attente.
-- Catalogue versionné, références et audios acceptés conservés.
-- Installateur portable, intégration complète à VoiceStudio et qualification sur machines destinataires : à réaliser.
-- L’ancienne sélection de voix de catalogue est mise de côté.
+## Sources et vérifications
 
-Voir [LICENSES.md](LICENSES.md) pour distinguer les licences des moteurs et les droits des références vocales.
+Les sources VoiceStudio 0.5.6, Chatterbox et Perth sont archivées sous `vendor/`, avec leurs révisions et empreintes dans `distribution.json`. L’interface originale est fournie déjà compilée. Les adaptations sont dans `partage/` ; elles ne modifient pas les archives sources. L’ancienne adresse VoiceStudio ne répondant plus lors de la préparation, le commit original a été récupéré d’un miroir public, puis vérifié.
+
+```sh
+python scripts/verifier_catalogue.py
+python -m unittest discover -s tests -v
+```
+
+Ces contrôles de catalogue et de logique utilisent seulement la bibliothèque standard de Python. Les versions principales des dépendances sont figées dans `installer/requirements-*.txt` ; leurs dépendances transitives restent résolues par plateforme. La CI teste aussi leurs imports natifs. Pour reconstruire l’interface : extraire les sources, utiliser Bun 1.4.2, puis dans `frontend`, `bun install --frozen-lockfile --ignore-scripts` et `bun run build`.
+
+Voir [AGENTS.md](AGENTS.md) pour la reprise par un agent, [LICENSES.md](LICENSES.md) pour les licences et droits, et les [réglages Lucy](voix/Lucy_v1/reglages_valides.json) / [John](voix/John_v1/reglages_valides.json) pour les rendus approuvés.
