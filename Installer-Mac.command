@@ -6,7 +6,9 @@ root="${VOICE_SHARED_HOME:-$HOME/Library/Application Support/VoiceStudio-partage
 echo 'VoiceStudio partage — diagnostic AVANT installation'
 arch="$(uname -m)"; ram="$(( $(sysctl -n hw.memsize) / 1073741824 ))"
 version="$(sw_vers -productVersion)"
-free="$(( $(df -Pk "$HOME" | awk 'END {print $4}') / 1048576 ))"
+probe="$root"
+while [[ ! -e "$probe" ]]; do probe="$(dirname "$probe")"; done
+free="$(( $(df -Pk "$probe" | awk 'END {print $4}') / 1048576 ))"
 echo "macOS $version / $arch — RAM $ram Go — disque $free Go libres"
 if [[ "$arch" != arm64 ]]; then echo 'ARRET : Mac Intel non compatible avec cette distribution. Aucun telechargement.'; read -r -p 'Entree pour fermer.'; exit 1; fi
 major="${version%%.*}"; rest="${version#*.}"; minor="${rest%%.*}"

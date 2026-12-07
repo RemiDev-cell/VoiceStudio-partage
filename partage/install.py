@@ -85,7 +85,7 @@ def install(args):
     (token_cache/'refs').mkdir(exist_ok=True)
     (token_cache/'refs/main').write_text(model['model_revision'],encoding='utf-8')
     config={'schema':1,'distribution':'VoiceStudio-partage','repo':str(REPO),'root':str(root),
-            'instance_id':identity['instance_id'],'device':device,'port':3916,'backend_python':str(backend_py),'engine_python':str(engine_py),
+            'instance_id':identity['instance_id'],'device':device,'cuda_device_index':report.get('cuda_device_index'),'port':3916,'backend_python':str(backend_py),'engine_python':str(engine_py),
             'upstream':str(root/'runtime/voicestudio'),'checkpoint':str(modeldir),'installed_at':time.time()}
     write(root/'installation.json',config)
     execute([backend_py,'-m','partage.manage','--root',root,'import'],env)

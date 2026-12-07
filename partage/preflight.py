@@ -15,19 +15,19 @@ def inspect(root):
     hardware={'system':platform.system(),'architecture':platform.machine().lower(),'os_version':platform.mac_ver()[0] or platform.version(),
               'ram_gib':round(physical_memory(),2),'free_disk_gib':round(shutil.disk_usage(ancestor).free/GIB,2),'destination':str(root),'gpus':[]}
     try:
-        raw=subprocess.check_output(['nvidia-smi','--query-gpu=name,memory.total,compute_cap','--format=csv,noheader,nounits'],text=True,stderr=subprocess.DEVNULL,timeout=10)
+        raw=subprocess.check_output(['nvidia-smi','--query-gpu=index,name,memory.total,compute_cap,driver_version','--format=csv,noheader,nounits'],text=True,stderr=subprocess.DEVNULL,timeout=10)
         for line in raw.splitlines():
-            name,mem,cap=[x.strip() for x in line.split(',')];hardware['gpus'].append({'name':name,'vram_gib':round(float(mem)/1024,2),'compute_capability':cap})
+            index,name,mem,cap,driver=[x.strip() for x in line.split(',')];hardware['gpus'].append({'index':int(index),'name':name,'vram_gib':round(float(mem)/1024,2),'compute_capability':cap,'driver':driver})
     except (OSError,ValueError,subprocess.SubprocessError):pass
     return assess(hardware)
 def assess(hardware):
-    h=hardware;errors=[];warnings=[];choices=[];recommended=None
+    h=hardware;errors=[];warnings=[];choices=[];recommended=None;cuda_index=None
     if h['free_disk_gib']<35:errors.append('Prévoir au moins 35 Go libres pour les environnements, les modèles et les téléchargements temporaires.')
     if h['ram_gib']<15:errors.append('Au moins 16 Go de mémoire physique sont requis pour cette distribution.')
     if h['system']=='Windows':
         if h['architecture'] not in ('amd64','x86_64'):errors.append('Cette distribution Windows exige un système x64.')
-        qualified=[g for g in h['gpus'] if g['vram_gib']>=5.5 and 7<=float(g['compute_capability'])<=9]
-        if qualified:choices=['cuda','cpu'];recommended='cuda'
+        qualified=[g for g in h['gpus'] if g['vram_gib']>=5.5 and 7<=float(g['compute_capability'])<=9 and tuple(int(p) for p in g.get('driver','0').split('.'))>=(551,61)]
+        if qualified:choices=['cuda','cpu'];recommended='cuda';cuda_index=qualified[0].get('index',0)
         else:choices=['cpu'];recommended='cpu';warnings.append('La configuration CUDA de référence ne peut pas être reproduite : le calcul CPU sera nettement plus lent.')
     elif h['system']=='Darwin':
         if h['architecture'] not in ('arm64','aarch64'):errors.append('Les Mac Intel ne disposent pas des roues PyTorch requises. Aucune installation locale ne sera engagée.')
@@ -37,7 +37,7 @@ def assess(hardware):
     else:errors.append('Les lanceurs de cette édition prennent en charge Windows x64 et Mac Apple Silicon.')
     if h['ram_gib']<30:warnings.append('La machine dispose de moins de 32 Go : fermer les applications lourdes et commencer par un essai court.')
     return {'hardware':h,'status':'blocked' if errors else 'adaptation_required' if warnings else 'reference_candidate',
-            'errors':errors,'warnings':warnings,'device_choices':choices,'recommended_device':recommended,
+            'errors':errors,'warnings':warnings,'device_choices':choices,'recommended_device':recommended,'cuda_device_index':cuda_index,
             'downloads_estimate':'environ 6 à 12 Go selon la plateforme ; aucun compte ni abonnement requis'}
 def summary(report):
     h=report['hardware'];lines=[f"{h['system']} {h['architecture']} — RAM {h['ram_gib']} Go — espace libre {h['free_disk_gib']} Go",report['downloads_estimate']]

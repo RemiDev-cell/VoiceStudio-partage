@@ -20,7 +20,7 @@ $free = [math]::Round($disk.FreeSpace / 1GB, 2)
 Write-Host ('Windows ' + $env:PROCESSOR_ARCHITECTURE + ' - RAM ' + $ram + ' Go - disque ' + $free + ' Go libres')
 if ($env:PROCESSOR_ARCHITECTURE -ne 'AMD64' -or $ram -lt 15 -or $free -lt 35) { throw 'ARRET : Windows x64, 16 Go RAM et 35 Go libres requis. Aucun telechargement.' }
 $device = 'cpu'
-try { $gpus = & nvidia-smi --query-gpu=name,memory.total,compute_cap --format=csv,noheader,nounits 2>$null; foreach ($gpu in $gpus) { $parts = $gpu.Split(','); if ([double]::Parse($parts[1].Trim(),[cultureinfo]::InvariantCulture) -ge 5632 -and [double]::Parse($parts[2].Trim(),[cultureinfo]::InvariantCulture) -ge 7 -and [double]::Parse($parts[2].Trim(),[cultureinfo]::InvariantCulture) -le 9) { $device = 'cuda' } } } catch { }
+try { $gpus = & nvidia-smi --query-gpu=name,memory.total,compute_cap,driver_version --format=csv,noheader,nounits 2>$null; foreach ($gpu in $gpus) { $parts = $gpu.Split(','); if ([double]::Parse($parts[1].Trim(),[cultureinfo]::InvariantCulture) -ge 5632 -and [double]::Parse($parts[2].Trim(),[cultureinfo]::InvariantCulture) -ge 7 -and [double]::Parse($parts[2].Trim(),[cultureinfo]::InvariantCulture) -le 9 -and [version]($parts[3].Trim()) -ge [version]'551.61') { $device = 'cuda' } } } catch { }
 if ($device -eq 'cpu') { Write-Host 'Configuration CUDA de reference non disponible : CPU sera nettement plus lent.' } else { Write-Host 'GPU CUDA compatible detecte. Reglages vocaux valides conserves.' }
 if ($ram -lt 30) { Write-Host 'Moins de 32 Go : fermer les applications lourdes et commencer par un essai court.' }
 Write-Host ('Dossier separe : ' + $root)

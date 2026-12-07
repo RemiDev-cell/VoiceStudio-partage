@@ -8,13 +8,18 @@ from partage.text import chunks
 
 class Hardware(unittest.TestCase):
     def machine(self,**changes):
-        h=dict(system='Windows',architecture='amd64',ram_gib=32,free_disk_gib=100,os_version='11',gpus=[dict(name='test GPU',vram_gib=6,compute_capability='8.9')]);h.update(changes);return h
+        h=dict(system='Windows',architecture='amd64',ram_gib=32,free_disk_gib=100,os_version='11',gpus=[dict(index=0,name='test GPU',vram_gib=6,compute_capability='8.9',driver='600.1')]);h.update(changes);return h
     def test_windows_reference(self):
         r=assess(self.machine());self.assertEqual(r['recommended_device'],'cuda');self.assertFalse(r['errors'])
     def test_no_gpu_requires_informed_cpu_choice(self):
         r=assess(self.machine(gpus=[]));self.assertEqual(r['device_choices'],['cpu']);self.assertEqual(r['status'],'adaptation_required');self.assertTrue(r['warnings'])
     def test_small_machine_blocked(self):
         self.assertTrue(assess(self.machine(ram_gib=8))['errors']);self.assertTrue(assess(self.machine(free_disk_gib=10))['errors'])
+    def test_driver_and_gpu_selection(self):
+        old=dict(index=0,name='old',vram_gib=8,compute_capability='8.0',driver='520.0')
+        good=dict(index=1,name='new',vram_gib=8,compute_capability='8.0',driver='600.1')
+        self.assertEqual(assess(self.machine(gpus=[old]))['recommended_device'],'cpu')
+        self.assertEqual(assess(self.machine(gpus=[old,good]))['cuda_device_index'],1)
     def test_apple_silicon_discloses_qualification(self):
         r=assess(self.machine(system='Darwin',architecture='arm64',os_version='14.0',gpus=[],ram_gib=16));self.assertFalse(r['errors']);self.assertIn('mps',r['device_choices']);self.assertTrue(r['warnings'])
     def test_intel_mac_and_old_macos_blocked(self):

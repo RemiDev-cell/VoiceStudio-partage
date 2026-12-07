@@ -55,6 +55,8 @@ def main():
     global ROOT
     parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');parser.add_argument('--root');args=parser.parse_args()
     if args.root:ROOT=pathlib.Path(args.root).resolve()
+    config=read(ROOT/'installation.json')
+    if config['device']=='cuda':os.environ['CUDA_VISIBLE_DEVICES']=str(config.get('cuda_device_index') or 0)
     if args.check:
         os.environ.update(runtime_env(ROOT))
         import torch,soundfile,chatterbox

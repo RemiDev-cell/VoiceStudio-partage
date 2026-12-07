@@ -21,4 +21,4 @@ write(root/'installation.json',{'instance_id':'ci','root':str(root),'device':'cp
 write(root/'diagnostic.json',{'qualification':'CI imports only; no model synthesis'})
 run([python_in(root/'envs/backend'),'-m','partage.manage','--root',root,'import'])
 run([python_in(root/'envs/engine'),'-m','partage.worker','--check','--root',root])
-run([python_in(root/'envs/backend'),'-c',"import partage.app; from fastapi.testclient import TestClient; c=TestClient(partage.app.app); assert c.get('/partage/health').status_code==200; assert len(c.get('/partage/api/catalogue').json()['voices'])>=2; print('Original API and shared routes imported successfully')"])
+run([python_in(root/'envs/backend'),REPO/'installer/ci_api.py'])
