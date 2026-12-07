@@ -1,6 +1,6 @@
 # VoiceStudio partagé
 
-Une instance locale de VoiceStudio avec **John (eng)** et **Lucy (eng)**, leurs références expressives et les réglages approuvés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)** et **Luis** (espagnol d’Amérique latine), leurs références expressives et les réglages approuvés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
 
 ## Installer
 
@@ -49,7 +49,7 @@ Dans l’espace partagé, ouvrir **Ajouter une voix dans une autre langue**. Don
 
 Les profils sont ajoutés sans remplacer John ou Lucy. Un nouvel import du catalogue livré conserve les voix locales. Le moteur reconnaît notamment français, anglais, espagnol, allemand, italien, japonais et chinois ; choisir des échantillons natifs de la langue concernée et valider un essai à l’écoute. Pour certaines langues, les traitements linguistiques optionnels du moteur peuvent demander une qualification complémentaire.
 
-Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Les douze emplacements prévus pour les six autres langues restent en attente ; le nombre total de profils n’est pas limité à quatorze.
+Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Onze emplacements restent en attente après validation de Luis pour la voix masculine espagnole ; le nombre total de profils n’est pas limité à quatorze.
 
 ## Dossiers et mises à jour
 
@@ -74,3 +74,7 @@ python -m unittest discover -s tests -v
 Ces contrôles de catalogue et de logique utilisent seulement la bibliothèque standard de Python. Les versions principales des dépendances sont figées dans `installer/requirements-*.txt` ; leurs dépendances transitives restent résolues par plateforme. La CI teste aussi leurs imports natifs. Pour reconstruire l’interface : extraire les sources, utiliser Bun 1.4.2, puis dans `frontend`, `bun install --frozen-lockfile --ignore-scripts` et `bun run build`.
 
 Voir [AGENTS.md](AGENTS.md) pour la reprise par un agent, [LICENSES.md](LICENSES.md) pour les licences et droits, et les [réglages Lucy](voix/Lucy_v1/reglages_valides.json) / [John](voix/John_v1/reglages_valides.json) pour les rendus approuvés.
+
+## Luis validé
+
+Luis, profil masculin espagnol d’Amérique latine (`es-419`), a été accepté le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 68,47 secondes](voix/Luis_v1/essai/Luis_essai.mp3) sont conservés sous `voix/Luis_v1/`. Le catalogue courant contient trois profils acceptés. L’archive de la version déjà publiée reste inchangée ; Luis sera inclus dans une prochaine version publiée.

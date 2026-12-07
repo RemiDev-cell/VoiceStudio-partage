@@ -1,6 +1,6 @@
 {
   "schema": "voicestudio-shared-voice-catalog/v1",
-  "status": "private_repository_preparation_with_two_accepted_voices",
+  "status": "private_shared_distribution_with_accepted_voices",
   "voices": [
     {
       "id": "8fa0d721",
@@ -29,6 +29,21 @@
       "slug": "John",
       "profile_file": "profil_John.json",
       "expressions_file": "John_expressions.json"
+    },
+    {
+      "id": "6da72fc6",
+      "name": "Luis",
+      "language": "es",
+      "locale": "es-419",
+      "gender": "male",
+      "version": 1,
+      "status": "accepted",
+      "path": "voix/Luis_v1",
+      "settings": "voix/Luis_v1/reglages_valides.json",
+      "audition": "voix/Luis_v1/essai/Luis_essai.mp3",
+      "slug": "Luis",
+      "profile_file": "profil_Luis.json",
+      "expressions_file": "Luis_expressions.json"
     }
   ],
   "pending": [
@@ -40,11 +55,6 @@
     {
       "language": "fr",
       "gender": "female",
-      "status": "awaiting_user_samples"
-    },
-    {
-      "language": "es",
-      "gender": "male",
       "status": "awaiting_user_samples"
     },
     {

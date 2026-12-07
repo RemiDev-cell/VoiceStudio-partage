@@ -6,3 +6,5 @@
 - **Lucy (eng) et John (eng) :** références fournies par l’utilisateur, puis rendus approuvés. Leur conservation dans ce dépôt privé est autorisée par la demande de l’utilisateur. Les droits permettant une éventuelle diffusion publique des références restent à documenter. L’AGPL des adaptations ne s’applique pas comme licence libre des enregistrements vocaux.
 
 Le dépôt reste privé. Aucun secret, poids de modèle, base de données personnelle ou profil privé supplémentaire n’est livré. Avant une éventuelle publication publique, examiner séparément les droits de chaque échantillon vocal.
+
+- **Luis** : références espagnoles fournies par l’utilisateur et essai accepté le 7 décembre 2026 pour la future version partagée. Conservation privée autorisée par cette demande ; les droits d’une éventuelle diffusion publique restent à documenter séparément.

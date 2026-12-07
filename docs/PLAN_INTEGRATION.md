@@ -4,6 +4,6 @@ Les lanceurs Windows x64 et Mac Apple Silicon, le diagnostic préalable, les env
 
 Voir `../VALIDATION.md` pour les essais réalisés et les limites, notamment la qualification audio Mac encore nécessaire. Le mode CPU n’est pas présenté comme équivalent en vitesse à CUDA.
 
-Lucy (eng) et John (eng) restent les deux voix acceptées. L’essai de transfert anglais-vers-espagnol est abandonné. Les prochains profils seront préparés à partir d’échantillons natifs distincts, selon `AJOUTER_UNE_VOIX.md`. Les douze emplacements initiaux ne constituent pas une limite au nombre de voix ou de langues.
+Lucy (eng), John (eng) et Luis sont les trois voix acceptées ; Luis est le profil masculin espagnol d’Amérique latine. L’essai de transfert anglais-vers-espagnol est abandonné. Les prochains profils seront préparés à partir d’échantillons natifs distincts, selon `AJOUTER_UNE_VOIX.md`. Les onze emplacements encore en attente ne constituent pas une limite au nombre de voix ou de langues.
 
 Prochaines qualifications : écoute sur Mac Apple Silicon réel, essais sur une machine CPU destinataire, puis validation des futurs profils avec des locuteurs de chaque langue. Ne pas retoucher les références ou recettes acceptées sans créer une nouvelle version et obtenir une nouvelle validation.

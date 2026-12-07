@@ -1,0 +1,17 @@
+{
+  "id": "6da72fc6",
+  "name": "Luis",
+  "kind": "clone",
+  "language": "Spanish",
+  "ref_audio_path": "6da72fc6.wav",
+  "ref_text": "",
+  "instruct": "",
+  "seed": 20261204,
+  "is_locked": 0,
+  "locked_audio_path": "",
+  "description": "Voix masculine espagnole d’Amérique latine validée pour la version partagée ; référence neutre et sept références expressives conservées.",
+  "verified_own_voice": 0,
+  "consent_text": "",
+  "consent_audio_path": "",
+  "consent_recorded_at": null
+}

@@ -59,9 +59,10 @@
   },
   "accepted_voices": [
     "Lucy (eng)",
-    "John (eng)"
+    "John (eng)",
+    "Luis"
   ],
-  "remaining_voice_slots": 12,
+  "remaining_voice_slots": 11,
   "software_distribution_complete": true,
   "voice_strategy": "Separate profiles per language, based on user-supplied references.",
   "qualification": "Windows CUDA synthesis verified; Mac native imports CI and physical MPS listening pending"
