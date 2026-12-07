@@ -1,6 +1,8 @@
-# VoiceStudio partagé
+# VoiceStudio partagé — 1.0.0-rc.2
 
 Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis** et **Alicia** (espagnol d’Amérique latine), leurs références expressives et les réglages approuvés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+
+[Télécharger la version installable 1.0.0-rc.2](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) : quatre voix validées et réglages automatiques des dialogues Luis–Alicia. La version précédente reste disponible.
 
 ## Installer
 
@@ -77,12 +79,12 @@ Voir [AGENTS.md](AGENTS.md) pour la reprise par un agent, [LICENSES.md](LICENSES
 
 ## Luis validé
 
-Luis, profil masculin espagnol d’Amérique latine (`es-419`), a été accepté le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 68,47 secondes](voix/Luis_v1/essai/Luis_essai.mp3) sont conservés sous `voix/Luis_v1/`. Le catalogue courant contient quatre profils acceptés. L’archive de la version déjà publiée reste inchangée ; Luis sera inclus dans une prochaine version publiée.
+Luis, profil masculin espagnol d’Amérique latine (`es-419`), a été accepté le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 68,47 secondes](voix/Luis_v1/essai/Luis_essai.mp3) sont conservés sous `voix/Luis_v1/`. Le catalogue courant contient quatre profils acceptés. Luis est inclus dans la version 1.0.0-rc.2 ; l’archive précédente est conservée.
 
 ## Alicia validée
 
-Alicia, profil féminin espagnol d’Amérique latine (`es-419`), a été acceptée le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 77,37 secondes](voix/Alicia_v1/essai/Alicia_essai.mp3) sont conservés sous `voix/Alicia_v1/`. Le catalogue comprend Lucy (eng), John (eng), Luis et Alicia. L’archive déjà publiée reste inchangée ; Alicia sera incluse dans une prochaine version publiée.
+Alicia, profil féminin espagnol d’Amérique latine (`es-419`), a été acceptée le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 77,37 secondes](voix/Alicia_v1/essai/Alicia_essai.mp3) sont conservés sous `voix/Alicia_v1/`. Le catalogue comprend Lucy (eng), John (eng), Luis et Alicia. Alicia est incluse dans la version 1.0.0-rc.2 ; l’archive précédente est conservée.
 
 ## Dialogues Luis–Alicia
 
-L’équilibre des volumes et les raccords du [dialogue accepté](dialogues/Luis_Alicia_v1/README.md) sont validés. L’espace partagé sélectionne automatiquement cette recette lorsque les deux profils Luis et Alicia participent à un dialogue espagnol. Le gain est recalculé pour chaque texte ; les profils et les prises antérieures sont conservés. Cette adaptation sera incluse dans une prochaine version publiée.
+L’équilibre des volumes et les raccords du [dialogue accepté](dialogues/Luis_Alicia_v1/README.md) sont validés. L’espace partagé sélectionne automatiquement cette recette lorsque les deux profils Luis et Alicia participent à un dialogue espagnol. Le gain est recalculé pour chaque texte ; les profils et les prises antérieures sont conservés. Cette adaptation est incluse dans la version 1.0.0-rc.2.

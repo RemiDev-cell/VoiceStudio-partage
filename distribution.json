@@ -44,5 +44,6 @@
     "file": "vendor/voicestudio-0.5.6-web.tar.gz",
     "sha256": "bcc4d9b98084888929a25a6a4d7da09bcf161b4bc2f886b43307b4cbaaf139cd",
     "source_commit": "3915a62cb482bb43117aaebab57d22745bd1cc21"
-  }
+  },
+  "distribution_version": "1.0.0-rc.2"
 }
