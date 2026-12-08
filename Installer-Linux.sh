@@ -69,7 +69,7 @@ if [[ ! -f "$root/instance.json" ]]; then
 fi
 mkdir -p "$root/tools" "$root/cache/uv" "$root/python" "$root/tmp"
 export UV_PYTHON_INSTALL_DIR="$root/python" UV_PYTHON_BIN_DIR="$root/bin" UV_CACHE_DIR="$root/cache/uv" UV_NO_CONFIG=1 UV_SYSTEM_CERTS=1
-export UV_PYTHON_PREFERENCE=only-managed
+unset UV_PYTHON_PREFERENCE
 if [[ ! -x "$root/tools/uv" ]]; then
   curl --fail --location --retry 3 'https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz' -o "$root/tmp/uv.tar.gz"
   printf '%s  %s\n' 'f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9' "$root/tmp/uv.tar.gz" | sha256sum -c -
