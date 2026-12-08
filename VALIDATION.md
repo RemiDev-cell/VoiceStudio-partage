@@ -31,3 +31,7 @@ Ni une même graine ni des paramètres identiques ne garantissent un rendu binai
 ## Voix italiennes acceptées
 
 Violetta - it (`96d03129`, 57,35 secondes) et Marco - it (`8d449edc`, 57,31 secondes) sont acceptés par l’utilisateur. Leurs huit références respectives et les prises corrigées ont été produites sur Windows/CUDA dans l’environnement isolé. Les exceptions de génération sont conservées par profil, texte exact et référence expressive ; la graine et les paramètres sont transmis au worker. Les autres textes et les quatre profils antérieurs gardent leurs réglages. Cette validation ne qualifie pas encore une synthèse italienne sur Mac/MPS ou une autre machine CPU. Les anciennes archives publiées restent inchangées.
+
+## Version installable 1.0.0-rc.3
+
+La nouvelle archive reprend les six profils validés, leurs 48 références expressives, les réglages corrigés de Violetta et Marco et la recette de dialogue Luis–Alicia. Les dépendances et les moteurs sont inchangés. Le contrôle CI de l’API vérifie désormais chaque profil livré, sa langue, ses intentions, ses paramètres et ses exceptions de génération après import. Les résultats du commit exact livré et le contrôle de l’archive figurent dans les notes de publication. Les versions antérieures et l’installation personnelle sont conservées.

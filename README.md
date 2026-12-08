@@ -1,10 +1,10 @@
-# VoiceStudio partagé — 1.0.0-rc.2
+# VoiceStudio partagé — 1.0.0-rc.3
 
-Le catalogue courant comprend **six voix validées**, dont **Violetta - it** et **Marco - it** avec leurs prises et réglages corrigés. Un clone de ce dépôt fournit ce catalogue ; les deux voix italiennes seront aussi incluses dans une prochaine archive publiée.
+Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis**, **Alicia**, **Violetta - it** et **Marco - it**. Ces six voix validées couvrent l’anglais, l’espagnol d’Amérique latine et l’italien. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
 
-Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis** et **Alicia** (espagnol d’Amérique latine), leurs références expressives et les réglages approuvés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+[Télécharger la version installable 1.0.0-rc.3](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.3) : archive commune pour Windows x64 et Mac Apple Silicon, diagnostic matériel et réglages automatiques. Les [archives précédentes](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) restent disponibles.
 
-[Télécharger la version installable 1.0.0-rc.2](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) : quatre voix validées et réglages automatiques des dialogues Luis–Alicia. La version précédente reste disponible.
+Les corrections italiennes validées sont reprises pour les textes et références concernés ; les autres prises et profils gardent leurs réglages. Les dialogues Luis–Alicia conservent leur équilibrage recalculé et leurs raccords validés. Ajouter d’autres voix et langues reste possible. L’installation utilise un dossier distinct et ne modifie pas une autre instance de VoiceStudio.
 
 ## Installer
 
@@ -91,9 +91,9 @@ Alicia, profil féminin espagnol d’Amérique latine (`es-419`), a été accept
 
 L’équilibre des volumes et les raccords du [dialogue accepté](dialogues/Luis_Alicia_v1/README.md) sont validés. L’espace partagé sélectionne automatiquement cette recette lorsque les deux profils Luis et Alicia participent à un dialogue espagnol. Le gain est recalculé pour chaque texte ; les profils et les prises antérieures sont conservés. Cette adaptation est incluse dans la version 1.0.0-rc.2.
 
-## Violetta - it — V2 acceptée pour la prochaine version
+## Violetta - it — V2 validée, incluse dans rc.3
 
-Le profil italien féminin `96d03129`, ses huit références, son [essai corrigé de 57,35 secondes](voix/Violetta_v2/essai/Violetta_essai_v2.mp3) et ses paramètres sont conservés dans `voix/Violetta_v2/`. Le catalogue courant compte six voix acceptées. L’exception validée de la quatrième réplique est reprise automatiquement pour ce texte avec sa référence de curiosité ; les réglages des autres prises et profils sont préservés. L’installation personnelle et l’archive déjà publiée ne sont pas modifiées.
+Le profil italien féminin `96d03129`, ses huit références, son [essai corrigé de 57,35 secondes](voix/Violetta_v2/essai/Violetta_essai_v2.mp3) et ses paramètres sont conservés dans `voix/Violetta_v2/`. La version 1.0.0-rc.3 comprend les six voix acceptées. L’exception validée de la quatrième réplique est reprise automatiquement pour ce texte avec sa référence de curiosité ; les réglages des autres prises et profils sont préservés. L’installation personnelle et l’archive déjà publiée ne sont pas modifiées.
 
 ## Marco - it — version corrigée acceptée
 

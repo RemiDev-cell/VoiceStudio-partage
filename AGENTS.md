@@ -50,8 +50,12 @@ Conserver `dialogues/Luis_Alicia_v1/reglages_valides.json` et son essai accepté
 
 ## Violetta V2 validée
 
-La V2 de 57,35 secondes est acceptée. Préserver son exception par texte/référence dans `generation_overrides`, transmise par `partage/catalogue.py` puis appliquée par `partage/generation.py` dans le worker. Le guidage 0,55 et la température 0,5 concernent la seule phrase corrigée de curiosité ; ne pas les imposer aux autres prises ou aux autres profils. L’archive publiée 1.0.0-rc.2 reste inchangée ; Violetta prépare la prochaine version. Marco - it est également validé et conservé dans `voix/Marco_v2/`.
+La V2 de 57,35 secondes est acceptée. Préserver son exception par texte/référence dans `generation_overrides`, transmise par `partage/catalogue.py` puis appliquée par `partage/generation.py` dans le worker. Le guidage 0,55 et la température 0,5 concernent la seule phrase corrigée de curiosité ; ne pas les imposer aux autres prises ou aux autres profils. Violetta est incluse dans l’archive 1.0.0-rc.3 ; l’archive précédente 1.0.0-rc.2 est conservée. Marco - it est également validé et conservé dans `voix/Marco_v2/`.
 
 ## Marco - it validé
 
-La prise corrigée de 57,31 secondes est acceptée. Préserver son exception par texte/référence dans `generation_overrides` : guidage 0,55, température 0,5, graine 20261204 pour son ouverture de curiosité. Les cinq autres prises gardent leurs réglages. Les deux profils italiens préparent la prochaine archive ; ne pas remplacer l’archive rc.2 existante.
+La prise corrigée de 57,31 secondes est acceptée. Préserver son exception par texte/référence dans `generation_overrides` : guidage 0,55, température 0,5, graine 20261204 pour son ouverture de curiosité. Les cinq autres prises gardent leurs réglages. Les deux profils italiens sont inclus dans 1.0.0-rc.3 ; conserver les archives antérieures et ne pas les remplacer.
+
+## Publication 1.0.0-rc.3
+
+Archive commune Windows x64 / Mac Apple Silicon avec six profils acceptés. Les contrôles CI vérifient la présence de chaque profil dans l’API ainsi que la conservation de ses références, paramètres et exceptions de génération. Vérifier la CI du commit exact livré avant publication. Préserver les versions rc.1 et rc.2. La génération complète sur Mac/MPS physique reste à qualifier.

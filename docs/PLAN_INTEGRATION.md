@@ -8,4 +8,4 @@ Lucy (eng), John (eng), Luis, Alicia, Violetta - it et Marco - it (versions corr
 
 Prochaines qualifications : écoute sur Mac Apple Silicon réel, essais sur une machine CPU destinataire, puis validation des futurs profils avec des locuteurs de chaque langue. Ne pas retoucher les références ou recettes acceptées sans créer une nouvelle version et obtenir une nouvelle validation.
 
-Violetta V2 est conservée pour la prochaine archive publiée, avec l’exception de génération de sa phrase corrigée. Marco - it est également accepté ; les deux voix italiennes sont incluses dans le catalogue courant et préparent la prochaine archive publiée.
+Violetta V2 et Marco - it, avec leurs exceptions de génération validées, sont inclus dans la version installable 1.0.0-rc.3. Les archives antérieures sont conservées.
