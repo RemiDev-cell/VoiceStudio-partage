@@ -4,7 +4,7 @@
   "voices": [
     {
       "id": "8fa0d721",
-      "name": "Lucy (eng)",
+      "name": "Lucy - eng",
       "language": "en",
       "gender": "female",
       "version": 1,
@@ -13,11 +13,15 @@
       "settings": "voix/Lucy_v1/reglages_valides.json",
       "slug": "Lucy",
       "profile_file": "profil_Lucy.json",
-      "expressions_file": "Lucy_expressions.json"
+      "expressions_file": "Lucy_expressions.json",
+      "aliases": [
+        "Lucy (eng)",
+        "Lucy"
+      ]
     },
     {
       "id": "f121b871",
-      "name": "John (eng)",
+      "name": "John - eng",
       "provisional_name": false,
       "language": "en",
       "gender": "male",
@@ -28,7 +32,11 @@
       "audition": "voix/John_v1/essai/John_une_minute.mp3",
       "slug": "John",
       "profile_file": "profil_John.json",
-      "expressions_file": "John_expressions.json"
+      "expressions_file": "John_expressions.json",
+      "aliases": [
+        "John (eng)",
+        "John"
+      ]
     },
     {
       "id": "6da72fc6",

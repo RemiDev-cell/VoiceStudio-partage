@@ -1,12 +1,14 @@
 # VoiceStudio partagé — 1.0.0-rc.3
 
-Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis - esp**, **Alicia - esp**, **Violetta - it** et **Marco - it**. Ces six voix validées couvrent l’anglais, l’espagnol d’Amérique latine et l’italien. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+Une instance locale de VoiceStudio avec **John - eng**, **Lucy - eng**, **Luis - esp**, **Alicia - esp**, **Violetta - it** et **Marco - it**. Ces six voix validées couvrent l’anglais, l’espagnol d’Amérique latine et l’italien. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
 
 [Télécharger la version installable 1.0.0-rc.3](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.3) : archive commune pour Windows x64 et Mac Apple Silicon, diagnostic matériel et réglages automatiques. Les [archives précédentes](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) restent disponibles.
 
 Les corrections italiennes validées sont reprises pour les textes et références concernés ; les autres prises et profils gardent leurs réglages. Les dialogues Luis–Alicia conservent leur équilibrage recalculé et leurs raccords validés. Ajouter d’autres voix et langues reste possible. L’installation utilise un dossier distinct et ne modifie pas une autre instance de VoiceStudio.
 
 Dans `main`, les profils espagnols sont nommés **Luis - esp** et **Alicia - esp**. Leurs identifiants, références et réglages restent identiques. Les anciens noms `Luis` et `Alicia` restent acceptés à l’import des textes. Après `git pull`, le prochain démarrage actualise les noms d’origine dans l’instance partagée ; un nom personnalisé dans l’interface complète est conservé. Les archives déjà publiées restent inchangées.
+
+Les profils anglais sont nommés **John - eng** et **Lucy - eng**. Les anciens noms `John (eng)`, `Lucy (eng)`, `John` et `Lucy` restent acceptés dans les textes importés ; seuls les noms affichés changent.
 
 ## Linux — branche main
 
@@ -42,9 +44,9 @@ Les paramètres vocaux restent identiques sur les modes proposés. Les prises et
 Le lanceur ouvre l’**espace partagé**, avec une voix, une intention et un texte par réplique. Importer un `.txt` ou écrire directement dans les champs, puis cliquer sur **Générer le MP3**.
 
 ```text
-John (eng) [curieux]: How could we look at this question differently?
-Lucy (eng) [reflexion]: Perhaps we should start with a simple example.
-John (eng) [satisfaction]: Yes, that makes the explanation much clearer.
+John - eng [curieux]: How could we look at this question differently?
+Lucy - eng [reflexion]: Perhaps we should start with a simple example.
+John - eng [satisfaction]: Yes, that makes the explanation much clearer.
 ```
 
 Chaque voix parle dans la langue de son profil. John et Lucy sont des profils anglais ; l’essai anglais-vers-espagnol n’est pas repris. Un texte sans étiquette utilise la première voix sélectionnée à l’import : vérifier les répliques avant génération.
@@ -92,7 +94,7 @@ Luis, profil masculin espagnol d’Amérique latine (`es-419`), a été accepté
 
 ## Alicia validée
 
-Alicia, profil féminin espagnol d’Amérique latine (`es-419`), a été acceptée le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 77,37 secondes](voix/Alicia_v1/essai/Alicia_essai.mp3) sont conservés sous `voix/Alicia_v1/`. Le catalogue comprend Lucy (eng), John (eng), Luis et Alicia. Alicia est incluse dans la version 1.0.0-rc.2 ; l’archive précédente est conservée.
+Alicia, profil féminin espagnol d’Amérique latine (`es-419`), a été acceptée le 7 décembre 2026. Ses huit références, ses réglages et son [essai accepté de 77,37 secondes](voix/Alicia_v1/essai/Alicia_essai.mp3) sont conservés sous `voix/Alicia_v1/`. Le catalogue comprend Lucy - eng, John - eng, Luis et Alicia. Alicia est incluse dans la version 1.0.0-rc.2 ; l’archive précédente est conservée.
 
 ## Dialogues Luis–Alicia
 

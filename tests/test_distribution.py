@@ -54,7 +54,7 @@ class Isolation(unittest.TestCase):
 class Voices(unittest.TestCase):
     def test_accepted_settings_unchanged(self):
         voices=bundled();byid={v['id']:v for v in voices}
-        for key,name in [('8fa0d721','Lucy (eng)'),('f121b871','John (eng)')]:
+        for key,name in [('8fa0d721','Lucy - eng'),('f121b871','John - eng')]:
             v=byid[key];self.assertEqual(v['name'],name);self.assertEqual(v['language'],'en');self.assertEqual(len(v['styles']),8)
             self.assertEqual(v['generation'],dict(exaggeration=.4,cfg_weight=.35,temperature=.65,seed=20261204))
     def test_third_language_supported_with_one_reference(self):
@@ -74,23 +74,25 @@ class Voices(unittest.TestCase):
         voices=[{'id':'one','name':'John (eng)'},{'id':'two','name':'新しい声 (jpn)'},{'id':'three','name':'Sofia (esp)'}]
         rows=parse_text('John (eng) [curieux]: Why?\n新しい声 (jpn) [reflexion]: 考えてみましょう。\nSofia (esp): Sí.',voices)
         self.assertEqual([r['voice_id'] for r in rows],['one','two','three']);self.assertEqual(rows[1]['text'],'考えてみましょう。')
-    def test_spanish_renames_preserve_imports_and_only_migrate_old_names(self):
+    def test_profile_renames_preserve_imports_and_only_migrate_old_names(self):
         import sys,types,sqlite3
         fake=types.ModuleType('core.db');fake.init_db=lambda:None
         voices=bundled();byid={v['id']:v for v in voices}
-        for key,name,old in [('6da72fc6','Luis - esp','Luis'),('c867fcac','Alicia - esp','Alicia')]:
+        renames=[('6da72fc6','Luis - esp','Luis'),('c867fcac','Alicia - esp','Alicia'),('8fa0d721','Lucy - eng','Lucy (eng)'),('f121b871','John - eng','John (eng)')]
+        for key,name,old in renames:
             self.assertEqual(byid[key]['name'],name)
             self.assertEqual([r['voice_id'] for r in parse_text(f'{old}: Antes.\n{name}: Ahora.',voices)],[key,key])
+        self.assertEqual([r['voice_id'] for r in parse_text('Lucy: First.\nJohn: Second.',voices)],['8fa0d721','f121b871'])
         with tempfile.TemporaryDirectory() as folder,patch.dict(sys.modules,{'core.db':fake}):
             root=pathlib.Path(folder);(root/'data').mkdir()
             with contextlib.closing(sqlite3.connect(root/'data/omnivoice.db')) as db,db:
                 db.execute('CREATE TABLE voice_profiles(id TEXT PRIMARY KEY,name TEXT,language TEXT,ref_audio_path TEXT,kind TEXT,seed INTEGER,created_at REAL)')
-                for key,old in [('6da72fc6','Luis'),('c867fcac','Alicia')]:
-                    db.execute('INSERT INTO voice_profiles VALUES (?,?,?,?,?,?,?)',(key,old,'Spanish','keep.wav','clone',42,123.0))
+                for key,name,old in renames:
+                    db.execute('INSERT INTO voice_profiles VALUES (?,?,?,?,?,?,?)',(key,old,LANGUAGES[byid[key]['language']],'keep.wav','clone',42,123.0))
             import_bundled(root);import_bundled(root)
             with contextlib.closing(sqlite3.connect(root/'data/omnivoice.db')) as db,db:
-                for key in ('6da72fc6','c867fcac'):
-                    self.assertEqual(db.execute('SELECT * FROM voice_profiles WHERE id=?',(key,)).fetchone(),(key,byid[key]['name'],'Spanish','keep.wav','clone',42,123.0))
+                for key,name,old in renames:
+                    self.assertEqual(db.execute('SELECT * FROM voice_profiles WHERE id=?',(key,)).fetchone(),(key,byid[key]['name'],LANGUAGES[byid[key]['language']],'keep.wav','clone',42,123.0))
                 db.execute('UPDATE voice_profiles SET name=? WHERE id=?',('Mon Luis personnalisé','6da72fc6'))
             import_bundled(root)
             with contextlib.closing(sqlite3.connect(root/'data/omnivoice.db')) as db:

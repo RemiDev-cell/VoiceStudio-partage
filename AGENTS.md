@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et six voix validées : Lucy (eng), John (eng), Luis, Alicia (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées). Les huit autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
+Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et six voix validées : Lucy - eng, John - eng, Luis, Alicia (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées). Les huit autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
 
 ## Sources de référence
 
@@ -15,7 +15,7 @@ Maintenir une distribution isolée de VoiceStudio que les collègues puissent cl
 ## Préserver la validation
 
 - Ne pas modifier une version validée silencieusement. Créer une nouvelle version pour tout changement de voix ou de recette, puis produire un essai d’écoute.
-- Garder les identifiants `8fa0d721` (Lucy (eng)), `f121b871` (John (eng)), `6da72fc6` (Luis), `c867fcac` (Alicia), `96d03129` (Violetta - it) et `8d449edc` (Marco - it).
+- Garder les identifiants `8fa0d721` (Lucy - eng), `f121b871` (John - eng), `6da72fc6` (Luis), `c867fcac` (Alicia), `96d03129` (Violetta - it) et `8d449edc` (Marco - it).
 - Une seule identité vocale par profil, avec sélection explicite d’une référence expressive par réplique. Ne pas présenter les huit références comme huit voix indépendantes ou comme un entraînement effectué.
 - Les trois intentions validées sur un passage continu sont curiosité, réflexion et satisfaction ; les cinq autres références sont conservées.
 - Recalculer les gains pour les nouveaux textes. Conserver les pauses courtes, les petits fondus et l’absence de fond sonore ajouté.
@@ -67,3 +67,7 @@ Préserver `Installer-Linux.sh` et `Demarrer-Linux.sh` (LF, exécutables). Le di
 ## Noms des profils espagnols
 
 `6da72fc6` porte le nom `Luis - esp` et `c867fcac` le nom `Alicia - esp`. Conserver les anciens noms comme alias d’import TXT, les identifiants et les chemins historiques. Le réimport actualise uniquement le champ `name` des profils livrés portant encore l’ancien nom ; il préserve les noms personnalisés et les autres données. La recette Luis–Alicia reste sélectionnée par identifiants. Ne pas modifier les paramètres ou audios lors d’un renommage.
+
+## Noms des profils anglais
+
+`f121b871` porte le nom `John - eng` et `8fa0d721` le nom `Lucy - eng`. Conserver les anciens noms avec `(eng)` et les prénoms seuls comme alias d’import, les identifiants, les fichiers et tous les réglages validés. La migration des anciens noms suit le même mécanisme que pour les profils espagnols.
