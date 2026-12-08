@@ -13,7 +13,11 @@ with (root/'logs/launcher-test.log').open('wb') as log:
         for attempt in range(180):
             health=probe(config['port'])
             if health and health['instance_id']==config['instance_id']:break
-            if process.poll() is not None:raise RuntimeError('Launcher failed; see launcher-test.log')
+            if process.poll() is not None:
+                log.flush()
+                print((root/'logs/launcher-test.log').read_text(encoding='utf-8',errors='replace')[-10000:],flush=True)
+                if (root/'logs/server.log').is_file():print((root/'logs/server.log').read_text(encoding='utf-8',errors='replace')[-10000:],flush=True)
+                raise RuntimeError('Launcher failed; exit='+str(process.returncode))
             time.sleep(1)
         else:raise RuntimeError('Launcher readiness timed out')
         print('Launcher ready. Checking cleanup on parent termination.',flush=True)
