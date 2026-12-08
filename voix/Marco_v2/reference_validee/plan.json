@@ -1,0 +1,98 @@
+[
+  {
+    "index": 1,
+    "style": "curieux",
+    "text": "Mi incuriosisce una cosa. Come fanno un pianoforte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+    "file": "reference_validee/01_curieux_corrige.wav",
+    "seed": 20261204,
+    "duration_s": 7.48,
+    "sha256": "f67f6ee5493ae1c96e0e6d937d2c0278854afe6eaee20ec79b15f01d93ce7039",
+    "elapsed_s": 11.75,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.55,
+      "temperature": 0.5,
+      "seed": 20261204
+    }
+  },
+  {
+    "index": 2,
+    "style": "reflexion",
+    "text": "Provo a pensarci. Forse la nota principale è soltanto una parte del suono. Ogni strumento aggiunge altre vibrazioni, che gli danno un carattere particolare.",
+    "file": "reference_validee/02_reflexion.wav",
+    "seed": 20261205,
+    "duration_s": 12.24,
+    "sha256": "db21ac29c789ad7e6d87a4957fd7f3376f237707f948d194703a81614944f297",
+    "elapsed_s": 15.11,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261205
+    }
+  },
+  {
+    "index": 3,
+    "style": "satisfaction",
+    "text": "Ah, adesso è più chiaro. È questa combinazione a rendere riconoscibile ogni strumento. Con un esempio concreto, l'idea diventa molto più semplice.",
+    "file": "reference_validee/03_satisfaction.wav",
+    "seed": 20261206,
+    "duration_s": 8.88,
+    "sha256": "e3cb9509c4b36da1bec1972cf31e3448e5f7a69b7016c6c66c2c0371966dbbeb",
+    "elapsed_s": 13.77,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261206
+    }
+  },
+  {
+    "index": 4,
+    "style": "curieux",
+    "text": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?",
+    "file": "reference_validee/04_curieux.wav",
+    "seed": 20261207,
+    "duration_s": 9.36,
+    "sha256": "40fd2382bc8c1cac73d87f15d838be4f9ce3749677b5a938dc11b24aa47cded0",
+    "elapsed_s": 19.42,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261207
+    }
+  },
+  {
+    "index": 5,
+    "style": "reflexion",
+    "text": "Direi che potremmo confrontare quel suono con diverse oscillazioni regolari. Alcune contribuirebbero molto, altre quasi per niente. Sarebbe un modo per scoprirne gli ingredienti.",
+    "file": "reference_validee/05_reflexion.wav",
+    "seed": 20261208,
+    "duration_s": 11.92,
+    "sha256": "ab57ff92b258c2809a53bc7b187ad6339b1e7c6641ee6210616f8ece48e8376b",
+    "elapsed_s": 21.47,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261208
+    }
+  },
+  {
+    "index": 6,
+    "style": "satisfaction",
+    "text": "Sì, ora tutto torna. Possiamo analizzare un suono per capire come è fatto. Mi piace questo legame tra la musica, la matematica e l'esperienza quotidiana.",
+    "file": "reference_validee/06_satisfaction.wav",
+    "seed": 20261209,
+    "duration_s": 9.64,
+    "sha256": "93ef5408805c2acfe415e5765ebee1b4c0c914211a64f4dcef93e5baeded1816",
+    "elapsed_s": 17.91,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261209
+    }
+  }
+]

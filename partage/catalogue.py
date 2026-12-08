@@ -19,6 +19,8 @@ def bundled(repo=REPO):
         assert spec['default_style'] in styles
         result.append({'id':item['id'],'name':item['name'],'language':spec['language_id'],'gender':item.get('gender',''),
                        'default_style':spec['default_style'],'styles':styles,'generation':spec['generation'],'profile':profile,'source':'bundled'})
+        if spec.get('generation_overrides'):
+            result[-1]['generation_overrides']=spec['generation_overrides']
     if len({v['id'] for v in result})!=len(result):raise ValueError('Identifiants de voix en double')
     return result
 def installed(root):return read(pathlib.Path(root)/'data/shared-catalogue.json')['voices']

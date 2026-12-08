@@ -59,6 +59,36 @@
       "slug": "Alicia",
       "profile_file": "profil_Alicia.json",
       "expressions_file": "Alicia_expressions.json"
+    },
+    {
+      "id": "96d03129",
+      "name": "Violetta - it",
+      "language": "it",
+      "locale": "it-IT",
+      "gender": "female",
+      "version": 2,
+      "status": "accepted",
+      "path": "voix/Violetta_v2",
+      "settings": "voix/Violetta_v2/reglages_valides.json",
+      "audition": "voix/Violetta_v2/essai/Violetta_essai_v2.mp3",
+      "slug": "Violetta",
+      "profile_file": "profil_Violetta.json",
+      "expressions_file": "Violetta_expressions.json"
+    },
+    {
+      "id": "8d449edc",
+      "name": "Marco - it",
+      "language": "it",
+      "locale": "it-IT",
+      "gender": "male",
+      "version": 2,
+      "status": "accepted",
+      "path": "voix/Marco_v2",
+      "settings": "voix/Marco_v2/reglages_valides.json",
+      "audition": "voix/Marco_v2/essai/Marco_essai_v2.mp3",
+      "slug": "Marco",
+      "profile_file": "profil_Marco.json",
+      "expressions_file": "Marco_expressions.json"
     }
   ],
   "pending": [
@@ -79,16 +109,6 @@
     },
     {
       "language": "de",
-      "gender": "female",
-      "status": "awaiting_user_samples"
-    },
-    {
-      "language": "it",
-      "gender": "male",
-      "status": "awaiting_user_samples"
-    },
-    {
-      "language": "it",
       "gender": "female",
       "status": "awaiting_user_samples"
     },

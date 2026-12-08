@@ -1,6 +1,6 @@
 # Qualification de la distribution
 
-État au 7 décembre 2026.
+État au 8 décembre 2026.
 
 ## Dialogues Luis–Alicia
 
@@ -27,3 +27,7 @@ Lanceurs Mac et syntaxe Bash préparés ; résolution de dépendances pour Apple
 **La génération complète sur Mac/MPS et sur une machine CPU destinataire n’a pas encore été qualifiée.** Le diagnostic l’annonce pour Mac avant installation. Un Mac Intel est arrêté avant téléchargement. Sur Windows sans GPU correspondant, l’alternative CPU et sa lenteur sont annoncées avant la confirmation du destinataire.
 
 Ni une même graine ni des paramètres identiques ne garantissent un rendu binaire identique entre plateformes. La ressemblance, la prosodie et l’accent restent des critères d’écoute. L’édition ne revendique pas la qualification des moteurs optionnels, de la transcription ou de toutes les fonctions VoiceStudio natives.
+
+## Voix italiennes acceptées
+
+Violetta - it (`96d03129`, 57,35 secondes) et Marco - it (`8d449edc`, 57,31 secondes) sont acceptés par l’utilisateur. Leurs huit références respectives et les prises corrigées ont été produites sur Windows/CUDA dans l’environnement isolé. Les exceptions de génération sont conservées par profil, texte exact et référence expressive ; la graine et les paramètres sont transmis au worker. Les autres textes et les quatre profils antérieurs gardent leurs réglages. Cette validation ne qualifie pas encore une synthèse italienne sur Mac/MPS ou une autre machine CPU. Les anciennes archives publiées restent inchangées.

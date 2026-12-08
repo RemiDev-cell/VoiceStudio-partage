@@ -1,0 +1,17 @@
+{
+  "id": "8d449edc",
+  "name": "Marco - it",
+  "kind": "clone",
+  "language": "Italian",
+  "ref_audio_path": "8d449edc.wav",
+  "ref_text": "",
+  "instruct": "",
+  "seed": 20261204,
+  "is_locked": 0,
+  "locked_audio_path": "",
+  "description": "Voix masculine italienne validée pour la future version partagée ; huit références et ouverture corrigée conservées.",
+  "verified_own_voice": 0,
+  "consent_text": "",
+  "consent_audio_path": "",
+  "consent_recorded_at": null
+}

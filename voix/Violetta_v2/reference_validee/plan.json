@@ -1,0 +1,69 @@
+[
+  {
+    "index": 1,
+    "style": "curieux",
+    "text": "Mi incuriosisce una cosa. Come fanno un pianoforte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+    "file": "reference_validee/01_curieux.wav",
+    "seed": 20261204,
+    "duration_s": 8.36,
+    "sha256": "f50a65a027c3f0bb24d61791573a810ccd6ed989a2235d73527972ec67f93d90",
+    "elapsed_s": 17.12
+  },
+  {
+    "index": 2,
+    "style": "reflexion",
+    "text": "Provo a pensarci. Forse la nota principale è soltanto una parte del suono. Ogni strumento aggiunge altre vibrazioni, che gli danno un carattere particolare.",
+    "file": "reference_validee/02_reflexion.wav",
+    "seed": 20261205,
+    "duration_s": 11.08,
+    "sha256": "a025a7abc9d0407b2829b9b007b246507e4c884f4be253623015febe75ab8148",
+    "elapsed_s": 16.03
+  },
+  {
+    "index": 3,
+    "style": "satisfaction",
+    "text": "Ah, adesso è più chiaro. È questa combinazione a rendere riconoscibile ogni strumento. Con un esempio concreto, l'idea diventa molto più semplice.",
+    "file": "reference_validee/03_satisfaction.wav",
+    "seed": 20261206,
+    "duration_s": 8.92,
+    "sha256": "210972de6f1e5974f93578c9b9b8fa979f433c222eb7bd8af5b4130ad67f4678",
+    "elapsed_s": 17.83
+  },
+  {
+    "index": 4,
+    "style": "curieux",
+    "text": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?",
+    "file": "reference_validee/04_curieux.wav",
+    "seed": 20261207,
+    "duration_s": 8.56,
+    "sha256": "3fe3367614f1c0e93abed783ee9fdd06d5dce5c7b8e35872aa9b94854ae41df5",
+    "elapsed_s": 22.92,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.55,
+      "temperature": 0.5,
+      "seed": 20261207
+    },
+    "correction": "stronger_guidance_lower_temperature"
+  },
+  {
+    "index": 5,
+    "style": "reflexion",
+    "text": "Direi che potremmo confrontare quel suono con diverse oscillazioni regolari. Alcune contribuirebbero molto, altre quasi per niente. Sarebbe un modo per scoprirne gli ingredienti.",
+    "file": "reference_validee/05_reflexion.wav",
+    "seed": 20261208,
+    "duration_s": 12.4,
+    "sha256": "b0ccffda584e8b94f2ccb10f165077fd3281e7cf821f0504b8c27b96c76e1b7b",
+    "elapsed_s": 25.3
+  },
+  {
+    "index": 6,
+    "style": "satisfaction",
+    "text": "Sì, ora tutto torna. Possiamo analizzare un suono per capire come è fatto. Mi piace questo legame tra la musica, la matematica e l'esperienza quotidiana.",
+    "file": "reference_validee/06_satisfaction.wav",
+    "seed": 20261209,
+    "duration_s": 10.24,
+    "sha256": "f70db8370f9ef71db49359299dd73fc1a4c2d731dad0700c6f088a965ed7bb95",
+    "elapsed_s": 21.86
+  }
+]

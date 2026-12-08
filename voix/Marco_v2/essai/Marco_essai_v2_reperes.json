@@ -1,0 +1,114 @@
+{
+  "voice": "Marco - it",
+  "language_id": "it",
+  "locale": "it-IT",
+  "status": "accepted",
+  "duration_s": 57.31,
+  "timeline": [
+    {
+      "style": "curieux",
+      "text": "Mi incuriosisce una cosa. Come fanno un pianoforte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+      "start_s": 0.0,
+      "end_s": 6.99,
+      "pause_after_s": 0.22,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.55,
+        "temperature": 0.5,
+        "seed": 20261204
+      }
+    },
+    {
+      "style": "reflexion",
+      "text": "Provo a pensarci. Forse la nota principale è soltanto una parte del suono. Ogni strumento aggiunge altre vibrazioni, che gli danno un carattere particolare.",
+      "start_s": 7.21,
+      "end_s": 18.74,
+      "pause_after_s": 0.18,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261205
+      }
+    },
+    {
+      "style": "satisfaction",
+      "text": "Ah, adesso è più chiaro. È questa combinazione a rendere riconoscibile ogni strumento. Con un esempio concreto, l'idea diventa molto più semplice.",
+      "start_s": 18.92,
+      "end_s": 27.3,
+      "pause_after_s": 0.24,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261206
+      }
+    },
+    {
+      "style": "curieux",
+      "text": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?",
+      "start_s": 27.54,
+      "end_s": 36.42,
+      "pause_after_s": 0.22,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261207
+      }
+    },
+    {
+      "style": "reflexion",
+      "text": "Direi che potremmo confrontare quel suono con diverse oscillazioni regolari. Alcune contribuirebbero molto, altre quasi per niente. Sarebbe un modo per scoprirne gli ingredienti.",
+      "start_s": 36.64,
+      "end_s": 47.99,
+      "pause_after_s": 0.18,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261208
+      }
+    },
+    {
+      "style": "satisfaction",
+      "text": "Sì, ora tutto torna. Possiamo analizzare un suono per capire come è fatto. Mi piace questo legame tra la musica, la matematica e l'esperienza quotidiana.",
+      "start_s": 48.17,
+      "end_s": 57.31,
+      "pause_after_s": 0,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261209
+      }
+    }
+  ],
+  "loudness": {
+    "input_i": "-20.53",
+    "input_tp": "-1.95",
+    "input_lra": "2.90",
+    "input_thresh": "-31.06",
+    "output_i": "-20.05",
+    "output_tp": "-1.85",
+    "output_lra": "3.30",
+    "output_thresh": "-30.60",
+    "normalization_type": "dynamic",
+    "target_offset": "0.05"
+  },
+  "sha256": "1df3af4525ee7224be2d1306de1e232b042859ac30c636e0e7997d5330bdff12",
+  "tempo_change": false,
+  "ambience_added": false,
+  "denoising": false,
+  "protection": {
+    "protected_files": 405,
+    "unchanged": true,
+    "source_paths_relocated_with_identical_contents": 0
+  },
+  "version": 2,
+  "corrected_segment_index": 1,
+  "five_other_raw_segments_unchanged": true,
+  "accepted_on": "2026-12-08",
+  "user_approval": "Cette version de Marco me convient. Conserve le profil « Marco - it » et ses réglages pour la future version partagée de VoiceStudio, sans modifier mon installation actuelle.",
+  "user_listening_validation_received": true
+}

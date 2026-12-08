@@ -1,5 +1,7 @@
 # VoiceStudio partagé — 1.0.0-rc.2
 
+Le catalogue courant comprend **six voix validées**, dont **Violetta - it** et **Marco - it** avec leurs prises et réglages corrigés. Un clone de ce dépôt fournit ce catalogue ; les deux voix italiennes seront aussi incluses dans une prochaine archive publiée.
+
 Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis** et **Alicia** (espagnol d’Amérique latine), leurs références expressives et les réglages approuvés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
 
 [Télécharger la version installable 1.0.0-rc.2](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) : quatre voix validées et réglages automatiques des dialogues Luis–Alicia. La version précédente reste disponible.
@@ -51,7 +53,7 @@ Dans l’espace partagé, ouvrir **Ajouter une voix dans une autre langue**. Don
 
 Les profils sont ajoutés sans remplacer John ou Lucy. Un nouvel import du catalogue livré conserve les voix locales. Le moteur reconnaît notamment français, anglais, espagnol, allemand, italien, japonais et chinois ; choisir des échantillons natifs de la langue concernée et valider un essai à l’écoute. Pour certaines langues, les traitements linguistiques optionnels du moteur peuvent demander une qualification complémentaire.
 
-Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Dix emplacements restent en attente après validation de Luis et Alicia pour les deux voix espagnoles ; le nombre total de profils n’est pas limité à quatorze.
+Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Huit emplacements restent en attente après validation de Violetta et Marco pour les deux voix italiennes ; le nombre total de profils n’est pas limité à quatorze.
 
 ## Dossiers et mises à jour
 
@@ -88,3 +90,11 @@ Alicia, profil féminin espagnol d’Amérique latine (`es-419`), a été accept
 ## Dialogues Luis–Alicia
 
 L’équilibre des volumes et les raccords du [dialogue accepté](dialogues/Luis_Alicia_v1/README.md) sont validés. L’espace partagé sélectionne automatiquement cette recette lorsque les deux profils Luis et Alicia participent à un dialogue espagnol. Le gain est recalculé pour chaque texte ; les profils et les prises antérieures sont conservés. Cette adaptation est incluse dans la version 1.0.0-rc.2.
+
+## Violetta - it — V2 acceptée pour la prochaine version
+
+Le profil italien féminin `96d03129`, ses huit références, son [essai corrigé de 57,35 secondes](voix/Violetta_v2/essai/Violetta_essai_v2.mp3) et ses paramètres sont conservés dans `voix/Violetta_v2/`. Le catalogue courant compte six voix acceptées. L’exception validée de la quatrième réplique est reprise automatiquement pour ce texte avec sa référence de curiosité ; les réglages des autres prises et profils sont préservés. L’installation personnelle et l’archive déjà publiée ne sont pas modifiées.
+
+## Marco - it — version corrigée acceptée
+
+Le profil italien masculin `8d449edc`, ses huit références, son [essai accepté de 57,31 secondes](voix/Marco_v2/essai/Marco_essai_v2.mp3) et ses paramètres sont conservés dans `voix/Marco_v2/`. L’ouverture corrigée est reprise automatiquement pour ce texte et sa référence de curiosité ; les autres prises et profils sont préservés. L’installation personnelle et l’archive publiée 1.0.0-rc.2 restent inchangées.

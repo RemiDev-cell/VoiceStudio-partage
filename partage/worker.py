@@ -24,8 +24,9 @@ def generate(message):
     if language!=voice['language']:raise ValueError('Choisir un profil créé dans la langue souhaitée ; le transfert de langue n’est pas appliqué automatiquement.')
     text=str(message.get('text','')).strip()
     if not text:raise ValueError('Le texte est vide')
-    params=dict(voice['generation']);seed=message.get('seed')
-    if seed is None:seed=params.get('seed',20261204)
+    from .generation import generation_settings
+    params=generation_settings(voice,text,reference,seed=message.get('seed'))
+    seed=params.get('seed',20261204)
     print('Synthèse : chargement du modèle',file=sys.stderr,flush=True)
     model=load()
     params.pop('seed',None);torch.manual_seed(int(seed))

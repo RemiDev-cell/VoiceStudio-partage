@@ -1,0 +1,17 @@
+{
+  "id": "96d03129",
+  "name": "Violetta - it",
+  "kind": "clone",
+  "language": "Italian",
+  "ref_audio_path": "96d03129.wav",
+  "ref_text": "",
+  "instruct": "",
+  "seed": 20261204,
+  "is_locked": 0,
+  "locked_audio_path": "",
+  "description": "Voix féminine italienne, V2 corrigée validée pour la future version partagée ; huit références conservées.",
+  "verified_own_voice": 0,
+  "consent_text": "",
+  "consent_audio_path": "",
+  "consent_recorded_at": null
+}

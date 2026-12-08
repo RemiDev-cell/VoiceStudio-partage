@@ -1,0 +1,74 @@
+{
+  "profile": "Marco - it",
+  "status": "accepted",
+  "decoded_duration_s": 57.31,
+  "asr_sample_rate_hz": 16000,
+  "source_references": 8,
+  "generated_style_sequence": [
+    "curieux",
+    "reflexion",
+    "satisfaction",
+    "curieux",
+    "reflexion",
+    "satisfaction"
+  ],
+  "speech_checks": [
+    {
+      "index": 1,
+      "style": "curieux",
+      "expected": "Mi incuriosisce una cosa. Come fanno un pianoforte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+      "recognized": "Mi incuriosisce una cosa, come fanno un piano forte un violino a suonare la stessa nota e ad avere comunque un timbro così diverso.",
+      "word_similarity": 0.917,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.55,
+        "temperature": 0.5,
+        "seed": 20261204
+      }
+    },
+    {
+      "index": 2,
+      "style": "reflexion",
+      "expected": "Provo a pensarci. Forse la nota principale è soltanto una parte del suono. Ogni strumento aggiunge altre vibrazioni, che gli danno un carattere particolare.",
+      "recognized": "provo a pensarci. Forse la nota principale è soltanto una parte del suono, ogni strumento aggiungi altre vibrazioni che gli danno un carattere particolare.",
+      "word_similarity": 0.958
+    },
+    {
+      "index": 3,
+      "style": "satisfaction",
+      "expected": "Ah, adesso è più chiaro. È questa combinazione a rendere riconoscibile ogni strumento. Con un esempio concreto, l'idea diventa molto più semplice.",
+      "recognized": "Adesso è più chiaro, è questa combinazione a rendere riconoscibile ogni strumento, con un esempio concreto l'idea diventa molto più semplice.",
+      "word_similarity": 0.978
+    },
+    {
+      "index": 4,
+      "style": "curieux",
+      "expected": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?",
+      "recognized": "ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso in verso.",
+      "word_similarity": 0.936
+    },
+    {
+      "index": 5,
+      "style": "reflexion",
+      "expected": "Direi che potremmo confrontare quel suono con diverse oscillazioni regolari. Alcune contribuirebbero molto, altre quasi per niente. Sarebbe un modo per scoprirne gli ingredienti.",
+      "recognized": "Direi che potremmo confrontare quel suono con diversi uscillazioni regolari, alcune contribuirebbero molto altre quasi per niente. sarebbe un modo per scoprire negli ingredienti.",
+      "word_similarity": 0.833
+    },
+    {
+      "index": 6,
+      "style": "satisfaction",
+      "expected": "Sì, ora tutto torna. Possiamo analizzare un suono per capire come è fatto. Mi piace questo legame tra la musica, la matematica e l'esperienza quotidiana.",
+      "recognized": "Sì, ora tutto torna, possiamo analizzare un suono per capire come fatto, mi piace questo legame tra la musica, la matematica e l'esperienza quotidiana.",
+      "word_similarity": 0.98
+    }
+  ],
+  "protected_files_unchanged": 405,
+  "native_personal_installation_modified": false,
+  "published_catalogue_modified": false,
+  "naturalness_identity_and_accent_require_user_listening": true,
+  "source_paths_relocated_with_identical_contents": 0,
+  "audio_file": "Marco_essai_v2.mp3",
+  "opening_corrected": true,
+  "five_other_raw_segments_unchanged": true,
+  "user_listening_validation_received": true
+}

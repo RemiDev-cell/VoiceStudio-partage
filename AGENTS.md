@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64 et Mac Apple Silicon, le diagnostic et quatre voix validées : Lucy (eng), John (eng), Luis et Alicia (espagnol d’Amérique latine). Les dix autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
+Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64 et Mac Apple Silicon, le diagnostic et six voix validées : Lucy (eng), John (eng), Luis, Alicia (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées). Les huit autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
 
 ## Sources de référence
 
@@ -15,7 +15,7 @@ Maintenir une distribution isolée de VoiceStudio que les collègues puissent cl
 ## Préserver la validation
 
 - Ne pas modifier une version validée silencieusement. Créer une nouvelle version pour tout changement de voix ou de recette, puis produire un essai d’écoute.
-- Garder les identifiants `8fa0d721` (Lucy (eng)), `f121b871` (John (eng)), `6da72fc6` (Luis) et `c867fcac` (Alicia).
+- Garder les identifiants `8fa0d721` (Lucy (eng)), `f121b871` (John (eng)), `6da72fc6` (Luis), `c867fcac` (Alicia), `96d03129` (Violetta - it) et `8d449edc` (Marco - it).
 - Une seule identité vocale par profil, avec sélection explicite d’une référence expressive par réplique. Ne pas présenter les huit références comme huit voix indépendantes ou comme un entraînement effectué.
 - Les trois intentions validées sur un passage continu sont curiosité, réflexion et satisfaction ; les cinq autres références sont conservées.
 - Recalculer les gains pour les nouveaux textes. Conserver les pauses courtes, les petits fondus et l’absence de fond sonore ajouté.
@@ -47,3 +47,11 @@ Les archives `vendor/` sont des sources immuables vérifiées par empreinte. Les
 ## Dialogues Luis–Alicia validés
 
 Conserver `dialogues/Luis_Alicia_v1/reglages_valides.json` et son essai accepté. La recette est déclarée dans `projet.json` et appliquée par `partage/dialogue.py` puis `partage/jobs.py` pour ces deux identifiants en espagnol. Recalculer le gain relatif sur chaque nouveau texte ; ne pas figer l’atténuation de 1,47 dB de l’essai de référence. Préserver les profils individuels et ne pas appliquer cette recette aux autres couples sans validation.
+
+## Violetta V2 validée
+
+La V2 de 57,35 secondes est acceptée. Préserver son exception par texte/référence dans `generation_overrides`, transmise par `partage/catalogue.py` puis appliquée par `partage/generation.py` dans le worker. Le guidage 0,55 et la température 0,5 concernent la seule phrase corrigée de curiosité ; ne pas les imposer aux autres prises ou aux autres profils. L’archive publiée 1.0.0-rc.2 reste inchangée ; Violetta prépare la prochaine version. Marco - it est également validé et conservé dans `voix/Marco_v2/`.
+
+## Marco - it validé
+
+La prise corrigée de 57,31 secondes est acceptée. Préserver son exception par texte/référence dans `generation_overrides` : guidage 0,55, température 0,5, graine 20261204 pour son ouverture de curiosité. Les cinq autres prises gardent leurs réglages. Les deux profils italiens préparent la prochaine archive ; ne pas remplacer l’archive rc.2 existante.
