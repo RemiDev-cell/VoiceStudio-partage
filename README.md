@@ -6,6 +6,10 @@ Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis**
 
 Les corrections italiennes validées sont reprises pour les textes et références concernés ; les autres prises et profils gardent leurs réglages. Les dialogues Luis–Alicia conservent leur équilibrage recalculé et leurs raccords validés. Ajouter d’autres voix et langues reste possible. L’installation utilise un dossier distinct et ne modifie pas une autre instance de VoiceStudio.
 
+## Linux — branche main
+
+Linux x86_64/glibc dispose de ses propres lanceurs et d’un diagnostic CPU/NVIDIA CUDA. Depuis un clone de la branche `main`, lancer `bash Installer-Linux.sh`, puis `bash Demarrer-Linux.sh`. Consulter [les instructions Linux](docs/LINUX.md) pour les prérequis et le mode sans navigateur. L’archive rc.3 ci-dessus conserve son contenu Windows/Mac.
+
 ## Installer
 
 1. Obtenir l’accès à ce dépôt privé, puis le cloner ou télécharger **Code → Download ZIP** et extraire l’archive dans un dossier permanent.
@@ -59,6 +63,7 @@ Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec l
 
 - Windows : données et environnements dans `%LOCALAPPDATA%\VoiceStudio-partage`.
 - Mac : `~/Library/Application Support/VoiceStudio-partage`.
+- Linux utilise `$XDG_DATA_HOME/VoiceStudio-partage`, ou `~/.local/share/VoiceStudio-partage`.
 - Un autre emplacement peut être choisi avec la variable `VOICE_SHARED_HOME`, identique à l’installation et au démarrage.
 - Le serveur écoute uniquement sur `127.0.0.1`, port 3916 par défaut ; si ce port appartient à un autre processus, un port libre est choisi.
 - Exports : `data/outputs/shared/<identifiant>/`, sous le dossier de l’instance.

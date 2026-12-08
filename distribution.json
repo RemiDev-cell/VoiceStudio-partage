@@ -11,6 +11,12 @@
       "sha256": "9e859ab62a9ad9a37ad8f33bb6982fd1529f1d6cd166355b77eb30fec703a5e5",
       "version": "0.13.13",
       "bytes": 14775736
+    },
+    "linux-x64": {
+      "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9",
+      "version": "0.13.13",
+      "bytes": 17316400
     }
   },
   "python": "3.11.16",

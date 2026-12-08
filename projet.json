@@ -73,5 +73,8 @@
     "dialogues/Luis_Alicia_v1/reglages_valides.json"
   ],
   "distribution_version": "1.0.0-rc.3",
-  "unreleased_accepted_voices": []
+  "unreleased_accepted_voices": [],
+  "unreleased_platforms": [
+    "linux-x64"
+  ]
 }

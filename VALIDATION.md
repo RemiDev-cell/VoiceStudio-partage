@@ -35,3 +35,7 @@ Violetta - it (`96d03129`, 57,35 secondes) et Marco - it (`8d449edc`, 57,31 seco
 ## Version installable 1.0.0-rc.3
 
 La nouvelle archive reprend les six profils validés, leurs 48 références expressives, les réglages corrigés de Violetta et Marco et la recette de dialogue Luis–Alicia. Les dépendances et les moteurs sont inchangés. Le contrôle CI de l’API vérifie désormais chaque profil livré, sa langue, ses intentions, ses paramètres et ses exceptions de génération après import. Les résultats du commit exact livré et le contrôle de l’archive figurent dans les notes de publication. Les versions antérieures et l’installation personnelle sont conservées.
+
+## Linux — branche main
+
+Un job Ubuntu 24.04 contrôle les nouveaux lanceurs Linux, le diagnostic (dont les refus sans téléchargement), le binaire uv Linux vérifié, l’installation des dépendances natives dans des environnements neufs, l’import des six voix et de leurs exceptions, les interfaces et l’arrêt du serveur par le lanceur Linux. Consulter Actions pour le résultat du commit utilisé. Les tests de diagnostic couvrent CPU/CUDA, glibc, architectures et limites mémoire de conteneur. La synthèse complète Linux sur CPU ou NVIDIA reste à qualifier sur une machine destinataire ; aucun modèle TTS n’est téléchargé par la CI. L’installation Windows personnelle et les archives publiées restent inchangées.

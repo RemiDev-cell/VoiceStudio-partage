@@ -1,10 +1,15 @@
 """Install into an isolated, user-owned directory after hardware approval."""
 from __future__ import annotations
-import argparse,json,os,pathlib,shutil,subprocess,sys,time,urllib.request,uuid
+import argparse,json,os,pathlib,platform,shutil,subprocess,sys,time,urllib.request,uuid
 from .common import REPO,read,write,digest,extract,runtime_env
 from .preflight import inspect,summary
 
 def python_in(venv):return pathlib.Path(venv)/('Scripts/python.exe' if os.name=='nt' else 'bin/python')
+def torch_requirements(version,device='cpu',system=None):
+    args=['torch=='+version,'torchaudio=='+version]
+    if (system or platform.system()) in ('Windows','Linux'):
+        args+=['--index-url','https://download.pytorch.org/whl/'+('cu124' if device=='cuda' else 'cpu')]
+    return args
 def execute(args,env,cwd=None):
     print('>', ' '.join(map(str,args)),flush=True)
     subprocess.run(list(map(str,args)),env=env,cwd=cwd or REPO,check=True)
@@ -40,7 +45,7 @@ def install(args):
     write(root/'diagnostic.json',report)
     env=runtime_env(root);env.pop('HF_HUB_OFFLINE',None);env['UV_SYSTEM_CERTS']='1';env['UV_NO_CONFIG']='1'
     uv=pathlib.Path(args.uv or root/'tools'/('uv.exe' if os.name=='nt' else 'uv'))
-    if not uv.is_file():raise ValueError('Lancer d’abord le lanceur Windows ou Mac : outil uv absent.')
+    if not uv.is_file():raise ValueError('Lancer d’abord le lanceur Windows, Mac ou Linux : outil uv absent.')
     distribution=read(REPO/'distribution.json')
     local_uv=root/'tools'/('uv.exe' if os.name=='nt' else 'uv')
     if uv.resolve()!=local_uv.resolve():shutil.copyfile(uv,local_uv);local_uv.chmod(0o700)
@@ -60,10 +65,9 @@ def install(args):
         if not python_in(venv).is_file():execute([uv,'venv','--python',distribution['python'],'--managed-python',venv],env)
     backend_py=python_in(backend);engine_py=python_in(engine)
     # Backend has CPU-only torch to avoid a second allocation of GPU memory.
-    execute([uv,'pip','install','--python',backend_py,'torch==2.8.0','torchaudio==2.8.0','--index-url','https://download.pytorch.org/whl/cpu'],env) if os.name=='nt' else execute([uv,'pip','install','--python',backend_py,'torch==2.8.0','torchaudio==2.8.0'],env)
+    execute([uv,'pip','install','--python',backend_py,*torch_requirements('2.8.0')],env)
     execute([uv,'pip','install','--python',backend_py,'-r',REPO/'installer/requirements-backend.txt'],env)
-    torchargs=['torch==2.6.0','torchaudio==2.6.0']
-    if os.name=='nt':torchargs+=['--index-url','https://download.pytorch.org/whl/'+('cu124' if device=='cuda' else 'cpu')]
+    torchargs=torch_requirements('2.6.0',device)
     execute([uv,'pip','install','--python',engine_py,*torchargs],env)
     execute([uv,'pip','install','--python',engine_py,'-r',REPO/'installer/requirements-engine.txt'],env)
     for project in (root/'engines/Perth-ff1c8ac55a976971245cdd53c18d6131ca00d993',root/'engines/chatterbox'):
@@ -90,7 +94,7 @@ def install(args):
     write(root/'installation.json',config)
     execute([backend_py,'-m','partage.manage','--root',root,'import'],env)
     execute([engine_py,'-m','partage.worker','--check','--root',root],env)
-    print('Installation terminée. Lancer Demarrer-Windows.cmd ou Demarrer-Mac.command.',flush=True)
+    print('Installation terminée. Lancer Demarrer-Windows.cmd, Demarrer-Mac.command ou Demarrer-Linux.sh.',flush=True)
     return 0
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',required=True);p.add_argument('--uv');p.add_argument('--device',choices=['cuda','mps','cpu']);p.add_argument('--approved',action='store_true');p.add_argument('--diagnostic-only',action='store_true');p.add_argument('--model-source',type=pathlib.Path)

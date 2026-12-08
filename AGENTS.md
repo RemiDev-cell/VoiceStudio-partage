@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64 et Mac Apple Silicon, le diagnostic et six voix validées : Lucy (eng), John (eng), Luis, Alicia (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées). Les huit autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
+Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et six voix validées : Lucy (eng), John (eng), Luis, Alicia (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées). Les huit autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
 
 ## Sources de référence
 
@@ -59,3 +59,7 @@ La prise corrigée de 57,31 secondes est acceptée. Préserver son exception par
 ## Publication 1.0.0-rc.3
 
 Archive commune Windows x64 / Mac Apple Silicon avec six profils acceptés. Les contrôles CI vérifient la présence de chaque profil dans l’API ainsi que la conservation de ses références, paramètres et exceptions de génération. Vérifier la CI du commit exact livré avant publication. Préserver les versions rc.1 et rc.2. La génération complète sur Mac/MPS physique reste à qualifier.
+
+## Linux dans la branche main
+
+Préserver `Installer-Linux.sh` et `Demarrer-Linux.sh` (LF, exécutables). Le diagnostic bloque glibc trop ancienne, musl, ARM/32 bits et ressources insuffisantes avant tout téléchargement. CPU explicite ou CUDA 12.4 selon le matériel ; backend PyTorch CPU, index moteur choisi par mode. Ne pas modifier les pilotes ni le Python global. Le job Ubuntu 24.04 contrôle le bootstrap uv officiel, les dépendances natives, l’import des six profils et le lanceur Linux. La synthèse Linux CPU/CUDA complète reste à qualifier. Les archives publiées rc.1/rc.2/rc.3 restent inchangées ; Linux est disponible par clonage de main.
