@@ -1,4 +1,4 @@
-# Alicia — espagnol d’Amérique latine
+# Alicia - esp — espagnol d’Amérique latine
 
 Profil féminin et réglages **validés par l’utilisateur le 7 décembre 2026** pour la future version partagée de VoiceStudio. Identifiant stable : `c867fcac`. Langue moteur : `es` ; région de référence : `es-419`.
 

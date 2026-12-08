@@ -32,7 +32,7 @@
     },
     {
       "id": "6da72fc6",
-      "name": "Luis",
+      "name": "Luis - esp",
       "language": "es",
       "locale": "es-419",
       "gender": "male",
@@ -43,11 +43,14 @@
       "audition": "voix/Luis_v1/essai/Luis_essai.mp3",
       "slug": "Luis",
       "profile_file": "profil_Luis.json",
-      "expressions_file": "Luis_expressions.json"
+      "expressions_file": "Luis_expressions.json",
+      "aliases": [
+        "Luis"
+      ]
     },
     {
       "id": "c867fcac",
-      "name": "Alicia",
+      "name": "Alicia - esp",
       "language": "es",
       "locale": "es-419",
       "gender": "female",
@@ -58,7 +61,10 @@
       "audition": "voix/Alicia_v1/essai/Alicia_essai.mp3",
       "slug": "Alicia",
       "profile_file": "profil_Alicia.json",
-      "expressions_file": "Alicia_expressions.json"
+      "expressions_file": "Alicia_expressions.json",
+      "aliases": [
+        "Alicia"
+      ]
     },
     {
       "id": "96d03129",

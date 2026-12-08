@@ -1,4 +1,4 @@
-# Luis — espagnol d’Amérique latine
+# Luis - esp — espagnol d’Amérique latine
 
 Profil masculin et réglages **validés par l’utilisateur le 7 décembre 2026** pour la future version partagée de VoiceStudio. Identifiant stable : `6da72fc6`. Langue moteur : `es` ; région de référence : `es-419`.
 

@@ -19,6 +19,7 @@ def bundled(repo=REPO):
         assert spec['default_style'] in styles
         result.append({'id':item['id'],'name':item['name'],'language':spec['language_id'],'gender':item.get('gender',''),
                        'default_style':spec['default_style'],'styles':styles,'generation':spec['generation'],'profile':profile,'source':'bundled'})
+        if item.get('aliases'):result[-1]['aliases']=item['aliases']
         if spec.get('generation_overrides'):
             result[-1]['generation_overrides']=spec['generation_overrides']
     if len({v['id'] for v in result})!=len(result):raise ValueError('Identifiants de voix en double')
@@ -52,7 +53,11 @@ def import_bundled(root,repo=REPO):
                  'ref_audio_path':voice['id']+'.wav','kind':'clone','seed':voice['generation'].get('seed'),
                  'description':'Profil de la distribution partagée','ref_text':'','instruct':'','created_at':time.time()}
             row={k:v for k,v in row.items() if k in columns}
-            if db.execute('SELECT id FROM voice_profiles WHERE id=?',(voice['id'],)).fetchone():continue
+            previous=db.execute('SELECT name FROM voice_profiles WHERE id=?',(voice['id'],)).fetchone()
+            if previous:
+                if voice.get('source')=='bundled' and previous[0] in voice.get('aliases',[]):
+                    db.execute('UPDATE voice_profiles SET name=? WHERE id=?',(voice['name'],voice['id']))
+                continue
             names=list(row);db.execute('INSERT INTO voice_profiles ('+','.join(names)+') VALUES ('+','.join('?' for _ in names)+')',[row[n] for n in names])
     return voices
 def reference_settings(root,reference):

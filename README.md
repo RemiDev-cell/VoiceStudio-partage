@@ -1,10 +1,12 @@
 # VoiceStudio partagé — 1.0.0-rc.3
 
-Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis**, **Alicia**, **Violetta - it** et **Marco - it**. Ces six voix validées couvrent l’anglais, l’espagnol d’Amérique latine et l’italien. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+Une instance locale de VoiceStudio avec **John (eng)**, **Lucy (eng)**, **Luis - esp**, **Alicia - esp**, **Violetta - it** et **Marco - it**. Ces six voix validées couvrent l’anglais, l’espagnol d’Amérique latine et l’italien. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
 
 [Télécharger la version installable 1.0.0-rc.3](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.3) : archive commune pour Windows x64 et Mac Apple Silicon, diagnostic matériel et réglages automatiques. Les [archives précédentes](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) restent disponibles.
 
 Les corrections italiennes validées sont reprises pour les textes et références concernés ; les autres prises et profils gardent leurs réglages. Les dialogues Luis–Alicia conservent leur équilibrage recalculé et leurs raccords validés. Ajouter d’autres voix et langues reste possible. L’installation utilise un dossier distinct et ne modifie pas une autre instance de VoiceStudio.
+
+Dans `main`, les profils espagnols sont nommés **Luis - esp** et **Alicia - esp**. Leurs identifiants, références et réglages restent identiques. Les anciens noms `Luis` et `Alicia` restent acceptés à l’import des textes. Après `git pull`, le prochain démarrage actualise les noms d’origine dans l’instance partagée ; un nom personnalisé dans l’interface complète est conservé. Les archives déjà publiées restent inchangées.
 
 ## Linux — branche main
 

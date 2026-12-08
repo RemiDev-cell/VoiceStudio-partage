@@ -63,3 +63,7 @@ Archive commune Windows x64 / Mac Apple Silicon avec six profils acceptés. Les 
 ## Linux dans la branche main
 
 Préserver `Installer-Linux.sh` et `Demarrer-Linux.sh` (LF, exécutables). Le diagnostic bloque glibc trop ancienne, musl, ARM/32 bits et ressources insuffisantes avant tout téléchargement. CPU explicite ou CUDA 12.4 selon le matériel ; backend PyTorch CPU, index moteur choisi par mode. Ne pas modifier les pilotes ni le Python global. Le job Ubuntu 24.04 contrôle le bootstrap uv officiel, les dépendances natives, l’import des six profils et le lanceur Linux. La synthèse Linux CPU/CUDA complète reste à qualifier. Les archives publiées rc.1/rc.2/rc.3 restent inchangées ; Linux est disponible par clonage de main.
+
+## Noms des profils espagnols
+
+`6da72fc6` porte le nom `Luis - esp` et `c867fcac` le nom `Alicia - esp`. Conserver les anciens noms comme alias d’import TXT, les identifiants et les chemins historiques. Le réimport actualise uniquement le champ `name` des profils livrés portant encore l’ancien nom ; il préserve les noms personnalisés et les autres données. La recette Luis–Alicia reste sélectionnée par identifiants. Ne pas modifier les paramètres ou audios lors d’un renommage.

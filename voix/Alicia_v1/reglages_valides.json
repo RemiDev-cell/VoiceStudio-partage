@@ -34,7 +34,7 @@
     "channels": 1,
     "filename_policy": "same basename as input text; never overwrite an existing export"
   },
-  "name": "Alicia",
+  "name": "Alicia - esp",
   "status": "accepted_for_future_shared_instance",
   "profile_id": "c867fcac",
   "version": 1,

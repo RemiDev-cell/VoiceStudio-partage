@@ -13,7 +13,7 @@ def filename(value):
 def parse_text(text,voices,default_voice=None):
     aliases={}
     for v in voices:
-        for alias in (v['name'],v['id'],v['name'].split(' (')[0]):aliases[alias.casefold()]=v['id']
+        for alias in (v['name'],v['id'],v['name'].split(' (')[0],*v.get('aliases',[])):aliases[alias.casefold()]=v['id']
     rows=[]
     for line in text.splitlines():
         if not line.strip():continue

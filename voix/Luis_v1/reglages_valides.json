@@ -34,7 +34,7 @@
     "channels": 1,
     "filename_policy": "same basename as input text; never overwrite an existing export"
   },
-  "name": "Luis",
+  "name": "Luis - esp",
   "status": "accepted_for_future_shared_instance",
   "profile_id": "6da72fc6",
   "version": 1,

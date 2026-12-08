@@ -74,6 +74,27 @@ class Voices(unittest.TestCase):
         voices=[{'id':'one','name':'John (eng)'},{'id':'two','name':'新しい声 (jpn)'},{'id':'three','name':'Sofia (esp)'}]
         rows=parse_text('John (eng) [curieux]: Why?\n新しい声 (jpn) [reflexion]: 考えてみましょう。\nSofia (esp): Sí.',voices)
         self.assertEqual([r['voice_id'] for r in rows],['one','two','three']);self.assertEqual(rows[1]['text'],'考えてみましょう。')
+    def test_spanish_renames_preserve_imports_and_only_migrate_old_names(self):
+        import sys,types,sqlite3
+        fake=types.ModuleType('core.db');fake.init_db=lambda:None
+        voices=bundled();byid={v['id']:v for v in voices}
+        for key,name,old in [('6da72fc6','Luis - esp','Luis'),('c867fcac','Alicia - esp','Alicia')]:
+            self.assertEqual(byid[key]['name'],name)
+            self.assertEqual([r['voice_id'] for r in parse_text(f'{old}: Antes.\n{name}: Ahora.',voices)],[key,key])
+        with tempfile.TemporaryDirectory() as folder,patch.dict(sys.modules,{'core.db':fake}):
+            root=pathlib.Path(folder);(root/'data').mkdir()
+            with contextlib.closing(sqlite3.connect(root/'data/omnivoice.db')) as db,db:
+                db.execute('CREATE TABLE voice_profiles(id TEXT PRIMARY KEY,name TEXT,language TEXT,ref_audio_path TEXT,kind TEXT,seed INTEGER,created_at REAL)')
+                for key,old in [('6da72fc6','Luis'),('c867fcac','Alicia')]:
+                    db.execute('INSERT INTO voice_profiles VALUES (?,?,?,?,?,?,?)',(key,old,'Spanish','keep.wav','clone',42,123.0))
+            import_bundled(root);import_bundled(root)
+            with contextlib.closing(sqlite3.connect(root/'data/omnivoice.db')) as db,db:
+                for key in ('6da72fc6','c867fcac'):
+                    self.assertEqual(db.execute('SELECT * FROM voice_profiles WHERE id=?',(key,)).fetchone(),(key,byid[key]['name'],'Spanish','keep.wav','clone',42,123.0))
+                db.execute('UPDATE voice_profiles SET name=? WHERE id=?',('Mon Luis personnalisé','6da72fc6'))
+            import_bundled(root)
+            with contextlib.closing(sqlite3.connect(root/'data/omnivoice.db')) as db:
+                self.assertEqual(db.execute('SELECT name FROM voice_profiles WHERE id=?',('6da72fc6',)).fetchone()[0],'Mon Luis personnalisé')
     def test_export_name_and_path_rejection(self):
         self.assertEqual(pathlib.Path(filename('ex04_partie1_es.txt')).with_suffix('.mp3').name,'ex04_partie1_es.mp3')
         for value in ('../escape.txt','a/b.txt','C:\\bad.txt'):
