@@ -35,6 +35,9 @@ fi
 [[ ! -e "$run" && ! -e "$archive" ]] || { echo 'Le dossier de cet essai existe deja. Relancer pour obtenir un nouvel identifiant.'; exit 2; }
 mkdir -p "$send" "$raw" "$logs" "$(dirname -- "$archive")"
 printf '%s\n' "$diagnostic" | sed '/^Dossier separe :/d' > "$send/diagnostic.txt"
+if $native && command -v nvidia-smi >/dev/null; then
+  nvidia-smi --query-gpu=name,memory.total,compute_cap,driver_version --format=csv > "$send/nvidia_gpu.csv" 2>/dev/null || true
+fi
 backend="$root/envs/backend/bin/python"
 finish() {
   local exit_code=$?

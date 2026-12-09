@@ -66,6 +66,10 @@ Préserver `Installer-Linux.sh` et `Demarrer-Linux.sh` (LF, exécutables). Le di
 
 La reprise des modèles dans `partage/install.py` conserve les fragments `.part`, vérifie les plages HTTP et valide la taille et SHA-256 avant utilisation. Ne jamais relâcher TLS ou les empreintes pour contourner une coupure de transfert. Un fichier final existant différent n’est pas remplacé automatiquement. Conserver les tests de reprise réelle et de refus de contenu incohérent.
 
+## Qualification autonome Linux/NVIDIA native
+
+`Tester-Linux-NVIDIA.sh` est le point d’entrée pour un collègue : diagnostic natif, CUDA obligatoire, confirmation avant téléchargement, instance neuve distincte, trois MP3 et archive de retour. Conserver le refus WSL/conteneur et l’absence de repli sur CPU. Les rapports partagés sont construits par liste autorisée dans `installer/native_validation_report.py` ; les journaux bruts, configurations et bases restent locaux. Conserver l’archive d’échec et les résultats partiels, sans les déclarer validés. Voir `docs/TEST_LINUX_NVIDIA.md`. Une réussite des tests de fixtures n’est pas une preuve de synthèse NVIDIA native ; attendre le rapport réel du collègue avant d’élargir la qualification.
+
 ## Noms des profils espagnols
 
 `6da72fc6` porte le nom `Luis - esp` et `c867fcac` le nom `Alicia - esp`. Conserver les anciens noms comme alias d’import TXT, les identifiants et les chemins historiques. Le réimport actualise uniquement le champ `name` des profils livrés portant encore l’ancien nom ; il préserve les noms personnalisés et les autres données. La recette Luis–Alicia reste sélectionnée par identifiants. Ne pas modifier les paramètres ou audios lors d’un renommage.

@@ -57,3 +57,9 @@ Une installation complète par `Installer-Linux.sh`, puis une génération HTTP 
 Les trois demandes ont pris 76,35 s pour 26,23 s d’audio, premier chargement compris, hors installation et téléchargement. Les MP3 sont décodables et les paroles contrôlées ; la recette Luis–Alicia et les exceptions italiennes sont appliquées. Les seuils de ressources et tous les réglages vocaux restent identiques. Une coupure TLS du transfert de poids a conduit au correctif de reprise HTTP, maintenant couvert par cinq tests et vérifié sur l’installation réelle interrompue ; aucun contournement de TLS ou de SHA-256 n’est introduit.
 
 **Portée : Linux/CUDA sous WSL2, avec GPU réel.** Ce résultat ne remplace pas un test du pilote NVIDIA sur un ordinateur démarrant directement sous Linux. Docker est uniquement le banc isolé de cette qualification ; il n’est pas requis pour installer la distribution Linux partagée. Les données de l’installation personnelle n’ont pas été montées dans le banc et leurs empreintes restent inchangées.
+
+## Test autonome destiné à un collègue Linux/NVIDIA natif
+
+Le lanceur `Tester-Linux-NVIDIA.sh` orchestre une installation distincte et un test CUDA sans configuration Python manuelle, puis produit une archive contenant les audios et un rapport technique lisible. Il exige un Linux natif et un GPU compatible ; il conserve les résultats partiels et fournit un diagnostic transmissible en cas de refus ou d’échec. La procédure est dans [TEST_LINUX_NVIDIA.md](docs/TEST_LINUX_NVIDIA.md).
+
+La construction du rapport, la confidentialité du contenu empaqueté, les échecs et l’orchestration Bash sont couverts par des tests sans GPU. Le refus Windows et la production d’une archive de diagnostic ont aussi été exécutés dans un HOME de test séparé. La CI vérifie les branches Linux avec des fixtures explicitement synthétiques ; aucune nouvelle validation GPU native n’est revendiquée avant réception des audios réels du collègue.

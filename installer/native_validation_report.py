@@ -12,7 +12,14 @@ def build(raw,output,stage,status,exit_code):
             'listening_validation':'not_assessed','python':platform.python_version(),'cases':[],'expected_voices':EXPECTED}
     try:report['source_commit']=subprocess.check_output(['git','rev-parse','HEAD'],cwd=REPO,text=True,stderr=subprocess.DEVNULL).strip()
     except (OSError,subprocess.SubprocessError):report['source_commit']=None
-    report['source_sha256']={name:hashlib.sha256((REPO/name).read_bytes()).hexdigest() for name in ['catalogue_voix.json','projet.json','distribution.json','partage/worker.py','partage/generation.py','partage/jobs.py','partage/audio.py','partage/dialogue.py'] if (REPO/name).is_file()}
+    try:report['tracked_source_modified']=bool(subprocess.check_output(['git','status','--porcelain','--untracked-files=no'],cwd=REPO,text=True,stderr=subprocess.DEVNULL).strip())
+    except (OSError,subprocess.SubprocessError):report['tracked_source_modified']=None
+    report['source_sha256']={name:hashlib.sha256((REPO/name).read_bytes()).hexdigest() for name in ['Tester-Linux-NVIDIA.sh','Installer-Linux.sh','installer/qualify_linux_audio.py','installer/native_validation_report.py','installer/requirements-backend.txt','installer/requirements-engine.txt','catalogue_voix.json','projet.json','distribution.json','partage/worker.py','partage/generation.py','partage/jobs.py','partage/audio.py','partage/dialogue.py'] if (REPO/name).is_file()}
+    for folder in ('John_v1','Lucy_v1','Luis_v1','Alicia_v1','Violetta_v2','Marco_v2'):
+        base=REPO/'voix'/folder
+        for path in [*base.glob('*.json'),*(base/'references').glob('*.wav')]:
+            if path.is_file() and not path.is_symlink() and path.resolve().is_relative_to(REPO.resolve()):report['source_sha256'][path.relative_to(REPO).as_posix()]=hashlib.sha256(path.read_bytes()).hexdigest()
+    report['model_files']=[{k:v for k,v in item.items() if k in ('name','sha256')} for item in data.get('model_files',[])]
     for key in ('platform','kernel','device','container','wsl_kernel','cpu_description','cpu_count','thread_limit','selected_physical_gpu_index','observed_peak_gpu_memory_mib','total_elapsed_s','server_stopped'):
         if key in data:report[key]=data[key]
     report['torch_probe']={k:v for k,v in data.get('torch_probe',{}).items() if k in ('torch_version','cuda_version','tensor_device','checksum','cuda_available','gpu_name','compute_capability')}
@@ -42,9 +49,14 @@ def build(raw,output,stage,status,exit_code):
     report['audio_validation']=valid
     if status=='success' and not valid:report['status']='incomplete';report['exit_code']=1
     (output/'rapport_validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    lines=['# Validation VoiceStudio Linux/NVIDIA','',f"Etat : **{report['status']}** ; etape : {stage} ; code : {report['exit_code']}.",'',
+    label={'success':'Succes technique','failed':'Echec','blocked':'Essai refuse','diagnostic_only':'Diagnostic seul','interrupted':'Interrompu','incomplete':'Incomplet'}.get(report['status'],report['status'])
+    lines=['# Validation VoiceStudio Linux/NVIDIA','',f"Etat : **{label}** ; etape : {stage} ; code : {report['exit_code']}.",'',
            'Validation technique audio complete : '+('OUI' if valid else 'NON')+'.',
-           'L’ecoute humaine reste a effectuer pour le naturel, l’accent et les raccords.','',
+           'L’ecoute humaine reste a effectuer pour le naturel, l’accent et les raccords.','']
+    if report.get('kernel'):lines.append('Noyau : '+str(report['kernel']))
+    for gpu in report.get('hardware',{}).get('hardware',{}).get('gpus',[]):lines.append('GPU : '+str(gpu.get('name','?'))+' ; pilote '+str(gpu.get('driver','?'))+' ; VRAM '+str(gpu.get('vram_gib','?'))+' Gio.')
+    if report['torch_probe']:lines.append('PyTorch : '+str(report['torch_probe'].get('torch_version','?'))+' ; CUDA '+str(report['torch_probe'].get('cuda_version','?'))+' ; calcul '+str(report['torch_probe'].get('tensor_device','?'))+'.')
+    lines+=['',
            '| Voix | Audio | Duree | Calcul |','|---|---|---:|---:|']
     for case in report['cases']:lines.append('| '+', '.join(case['voices'])+' | '+case['audio']+' | '+str(case.get('metrics',{}).get('duration_s','?'))+' s | '+str(case.get('elapsed_s','?'))+' s |')
     lines+=['','Le rapport JSON contient le materiel, le pilote, les versions CUDA/PyTorch, les empreintes et le resultat des controles.',

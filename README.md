@@ -18,6 +18,8 @@ La génération réelle sur **Ubuntu 24.04 / CPU** a réussi avec les six voix :
 
 ## Installer
 
+Pour nous retourner une validation sur un PC **Linux/NVIDIA natif**, lancer `bash Tester-Linux-NVIDIA.sh` depuis un nouveau clone. Ce test autonome utilise une instance séparée et prépare les trois MP3 ainsi qu’un rapport dans une archive à transmettre : [mode d’emploi](docs/TEST_LINUX_NVIDIA.md).
+
 1. Obtenir l’accès à ce dépôt privé, puis le cloner ou télécharger **Code → Download ZIP** et extraire l’archive dans un dossier permanent.
 2. Sous **Windows x64**, double-cliquer sur `Installer-Windows.cmd`.
 3. Sous **Mac Apple Silicon**, ouvrir `Installer-Mac.command`. Avec un téléchargement ZIP, si le fichier n’est pas exécutable, lancer dans Terminal, depuis le dossier extrait : `bash Installer-Mac.command`.

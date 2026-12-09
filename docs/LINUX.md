@@ -39,6 +39,8 @@ Le dossier par défaut est `$XDG_DATA_HOME/VoiceStudio-partage`, ou `~/.local/sh
 
 ## Démarrage
 
+Pour une qualification autonome à transmettre plutôt qu’un usage courant, utiliser [Tester-Linux-NVIDIA.sh](TEST_LINUX_NVIDIA.md). Il crée une nouvelle instance, exige Linux natif et CUDA, puis regroupe les trois audios et le rapport dans une archive. Il conserve les installations existantes.
+
 ```bash
 bash Demarrer-Linux.sh
 ```
