@@ -1,7 +1,7 @@
 {
   "project": "VoiceStudio-partage",
   "phase": "installable_shared_distribution",
-  "repository_visibility": "private",
+  "repository_visibility": "public",
   "upstream": {
     "repository": "https://github.com/debpalash/VoiceStudio.git",
     "source_version": "0.5.6",

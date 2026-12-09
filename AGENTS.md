@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt privé contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et six voix validées : Lucy - eng, John - eng, Luis, Alicia (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées). Les huit autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
+Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt public contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et six voix validées : Lucy - eng, John - eng, Luis - esp, Alicia - esp (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées). Les huit autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
 
 ## Sources de référence
 
@@ -32,9 +32,9 @@ Réaliser les travaux dans une instance et un dossier séparés. Ne pas toucher 
 
 ## Dépôt et diffusion
 
-Maintenir le dépôt privé. La création de ce dépôt privé a été autorisée ; cela ne vaut pas demande de publication publique ni invitation automatique de collaborateurs. Ne jamais ajouter de secret, fichier `.env`, identifiant de connexion, chemin privé, cache ou poids de modèle volumineux au dépôt. Les modèles doivent être référencés par version et empreinte.
+Maintenir le dépôt public. L’utilisateur a confirmé le 9 décembre 2026 que le passage en public est volontaire et a demandé de conserver cette visibilité. Cette décision remplace l’ancienne consigne de dépôt privé : ne pas rétablir la confidentialité sans nouvelle demande explicite et ne pas redemander confirmation du seul fait que les mises à jour demandées sont publiées dans ce dépôt public. Cela n’autorise ni invitation automatique de collaborateurs ni ajout de profils personnels. Ne jamais ajouter de secret, fichier `.env`, identifiant de connexion, chemin privé, cache ou poids de modèle volumineux au dépôt. Les modèles doivent être référencés par version et empreinte.
 
-Conserver les notices des logiciels utilisés et documenter les droits de chaque référence vocale avant une éventuelle diffusion publique. La licence du moteur ne vaut pas licence des références.
+Conserver les notices des logiciels utilisés et la documentation de provenance et de droits de chaque référence vocale. La visibilité publique du dépôt et la licence du moteur ne valent pas attribution d’une licence libre aux références ; ne pas inventer d’autorisation ou de licence absente des sources.
 
 ## Vérification
 

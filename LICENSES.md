@@ -5,7 +5,7 @@
 - **Interface et dépendances tierces :** les licences tierces originales sont conservées dans les sources et les paquets installés. L’interface compilée est construite à partir du verrou Bun livré dans les sources. uv est téléchargé depuis la version officielle figée et utilisé selon ses notices MIT/Apache-2.0 ; Python et les dépendances conservent leurs licences propres.
 - **Lucy (eng) et John (eng) :** références fournies par l’utilisateur, puis rendus approuvés. Leur conservation dans ce dépôt privé est autorisée par la demande de l’utilisateur. Les droits permettant une éventuelle diffusion publique des références restent à documenter. L’AGPL des adaptations ne s’applique pas comme licence libre des enregistrements vocaux.
 
-Le dépôt reste privé. Aucun secret, poids de modèle, base de données personnelle ou profil privé supplémentaire n’est livré. Avant une éventuelle publication publique, examiner séparément les droits de chaque échantillon vocal.
+Le dépôt est public par choix explicite de l’utilisateur, confirmé le 9 décembre 2026. Les mentions de conservation privée ci-dessus et ci-dessous décrivent les autorisations enregistrées lors de la préparation des voix. Ce changement de visibilité ne constitue pas à lui seul une attestation supplémentaire sur les droits des références vocales ni une nouvelle licence de ces enregistrements. Aucun secret, poids de modèle, base de données personnelle ou profil privé supplémentaire n’est livré.
 
 - **Luis** : références espagnoles fournies par l’utilisateur et essai accepté le 7 décembre 2026 pour la future version partagée. Conservation privée autorisée par cette demande ; les droits d’une éventuelle diffusion publique restent à documenter séparément.
 

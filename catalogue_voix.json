@@ -1,6 +1,6 @@
 {
   "schema": "voicestudio-shared-voice-catalog/v1",
-  "status": "private_shared_distribution_with_accepted_voices",
+  "status": "shared_distribution_with_accepted_voices",
   "voices": [
     {
       "id": "8fa0d721",

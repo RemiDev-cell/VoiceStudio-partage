@@ -19,7 +19,7 @@ Sur le petit serveur de test à deux processeurs logiques, les trois demandes on
 
 ## Installation
 
-Obtenir l’accès au dépôt privé, puis :
+Depuis le dépôt public, sans invitation GitHub :
 
 ```bash
 git clone https://github.com/RemiDev-cell/VoiceStudio-partage.git

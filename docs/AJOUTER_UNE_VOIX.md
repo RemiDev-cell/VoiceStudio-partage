@@ -6,7 +6,7 @@ Le formulaire de l’espace partagé crée un identifiant neuf, conserve les ori
 
 Choisir un nom explicite avec la langue, par exemple `Sofia (esp)`. Une référence neutre est obligatoire ; les autres intentions sont optionnelles et apparaissent seulement si un échantillon a été fourni. Chaque personne et chaque langue possède son propre profil. Les paramètres initiaux sont ceux du moteur partagé, mais leur pertinence pour la nouvelle voix doit être validée à l’écoute. Tester curiosité, réflexion et satisfaction sur un passage continu avant de déclarer ce profil accepté.
 
-## Intégrer une nouvelle voix au dépôt privé
+## Intégrer une nouvelle voix au dépôt public
 
 Un agent doit préparer une nouvelle bibliothèque sous `voix/<Nom>_v1/`, sur le schéma des voix existantes, sans modifier leurs fichiers :
 
