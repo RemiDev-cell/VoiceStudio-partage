@@ -3,7 +3,7 @@
 Run after ci_smoke.py. This qualification harness does not lower the user installer's
 hardware thresholds, install drivers, or alter any accepted voice recipe.
 """
-import contextlib,hashlib,json,os,pathlib,platform,shutil,subprocess,sys,time,urllib.error,urllib.request
+import contextlib,hashlib,json,os,pathlib,platform,shutil,socket,subprocess,sys,time,urllib.error,urllib.request
 REPO=pathlib.Path(__file__).resolve().parents[1];sys.path.insert(0,str(REPO))
 from partage.common import read,write,runtime_env
 from partage.install import fetch
@@ -36,6 +36,10 @@ def main():
     cache=modeldir/'models--ResembleAI--chatterbox';snapshot=cache/'snapshots'/model['model_revision'];snapshot.mkdir(parents=True,exist_ok=True)
     shutil.copyfile(modeldir/'Cangjie5_TC.json',snapshot/'Cangjie5_TC.json')
     (cache/'refs').mkdir(exist_ok=True);(cache/'refs/main').write_text(model['model_revision'],encoding='utf-8')
+    # ci_smoke just stopped a server. Its old port can remain in TIME_WAIT,
+    # so qualify a fresh OS-selected port instead of assuming 3916 is reusable.
+    with socket.socket() as reservation:
+        reservation.bind(('127.0.0.1',0));config['port']=reservation.getsockname()[1]
     config['checkpoint']=str(modeldir);write(ROOT/'installation.json',config)
     backend=config['backend_python'];env=runtime_env(ROOT);env['VOICE_SHARED_HOME']=str(ROOT)
     # Decode and analyse with the actual installed Linux backend, not a local PC.
