@@ -66,6 +66,14 @@ class LinuxBootstrap(unittest.TestCase):
         with tempfile.TemporaryDirectory() as name:
             result,root,marker=self.invoke(pathlib.Path(name),'cuda\nINSTALLER\n')
             self.assertNotEqual(result.returncode,0);self.assertFalse(root.exists());self.assertFalse(marker.exists())
+    def test_cuda_only_diagnostic_rejects_cpu_before_writes(self):
+        with tempfile.TemporaryDirectory() as name:
+            result,root,marker=self.invoke(pathlib.Path(name),args=('--diagnostic-only','--require-cuda'))
+            self.assertNotEqual(result.returncode,0);self.assertFalse(root.exists());self.assertFalse(marker.exists())
+    def test_cuda_only_installation_has_one_confirmation_and_no_cpu_choice(self):
+        with tempfile.TemporaryDirectory() as name:
+            result,root,marker=self.invoke(pathlib.Path(name),'NON\n',{'TEST_GPU_ROWS':'0, Test NVIDIA, 6144, 8.9, 550.54.14'},args=('--require-cuda',))
+            self.assertEqual(result.returncode,0,result.stdout+result.stderr);self.assertFalse(root.exists());self.assertFalse(marker.exists())
     def test_shell_selects_cuda_for_a_compatible_nvidia_gpu(self):
         with tempfile.TemporaryDirectory() as name:
             result,root,marker=self.invoke(pathlib.Path(name),'cuda\nNON\n',{'TEST_GPU_ROWS':'0, Test NVIDIA, 6144, 8.9, 550.54.14'})

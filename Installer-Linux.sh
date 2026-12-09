@@ -2,9 +2,14 @@
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 repo="$PWD"
-if (( $# > 1 )) || [[ "${1:-}" != '' && "${1:-}" != --diagnostic-only ]]; then
-  echo 'Usage : bash Installer-Linux.sh [--diagnostic-only]'; exit 1
-fi
+diagnostic_only=false; require_cuda=false
+for argument in "$@"; do
+  case "$argument" in
+    --diagnostic-only) diagnostic_only=true ;;
+    --require-cuda) require_cuda=true ;;
+    *) echo 'Usage : bash Installer-Linux.sh [--diagnostic-only] [--require-cuda]'; exit 1 ;;
+  esac
+done
 for tool in uname getconf realpath df awk sort head grep find cat; do
   command -v "$tool" >/dev/null || { echo "ARRET : outil requis absent : $tool"; exit 1; }
 done
@@ -45,7 +50,8 @@ echo "Modes possibles : $choices ; recommande : $recommended"
 if [[ "$recommended" == cpu ]]; then echo 'CUDA 12.4 compatible non detecte : CPU nettement plus lent. Aucun changement de pilote.'; fi
 if (( ram < 30 )); then echo 'Moins de 32 Go : fermer les applications lourdes et commencer par un essai court.'; fi
 echo 'Six voix verifiees sur Ubuntu/CPU et Ubuntu/CUDA sous WSL2. Linux/NVIDIA en demarrage natif reste a qualifier ; les prises et delais varient selon le materiel.'
-[[ "${1:-}" == --diagnostic-only ]] && exit 0
+if $require_cuda && [[ "$recommended" != cuda ]]; then echo 'ARRET : un GPU NVIDIA compatible est requis pour cet essai ; aucun repli sur CPU.'; exit 1; fi
+$diagnostic_only && exit 0
 [[ "$root" != "$repo" && "$root" != "$repo/"* ]] || { echo 'ARRET : choisir un dossier de donnees hors du depot.'; exit 1; }
 if [[ -d "$root" ]] && [[ -n "$(find "$root" -mindepth 1 -maxdepth 1 -print -quit)" ]]; then
   if [[ ! -f "$root/instance.json" ]] || ! grep -Eq '"distribution"[[:space:]]*:[[:space:]]*"VoiceStudio-partage"' "$root/instance.json"; then
@@ -56,7 +62,7 @@ for tool in curl tar sha256sum; do
   command -v "$tool" >/dev/null || { echo "ARRET : installer manuellement l’outil requis : $tool"; exit 1; }
 done
 echo 'Environ 6 a 12 Go de telechargements. Installation utilisateur sans sudo, sans modification du Python global.'
-read -r -p "Mode [$choices] ($recommended par defaut) : " device
+if $require_cuda; then device=cuda; else read -r -p "Mode [$choices] ($recommended par defaut) : " device; fi
 device="${device:-$recommended}"
 [[ "$device" == cpu || ( "$device" == cuda && "$recommended" == cuda ) ]] || { echo 'ARRET : mode incompatible avec le diagnostic.'; exit 1; }
 read -r -p 'Pour poursuivre, saisir INSTALLER : ' answer

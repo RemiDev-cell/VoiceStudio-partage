@@ -13,6 +13,14 @@ from partage.run import probe
 
 ROOT=pathlib.Path('/tmp/VoiceStudio partage ci');OUT=REPO/'qualification-linux-results'
 
+def container_environment():
+    if pathlib.Path('/.dockerenv').exists() or pathlib.Path('/run/.containerenv').exists():return True
+    try:
+        if any(word in pathlib.Path('/proc/1/cgroup').read_text().lower() for word in ('docker','kubepods','containerd','lxc')):return True
+    except OSError:pass
+    try:return subprocess.run(['systemd-detect-virt','--container','--quiet'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0
+    except OSError:return False
+
 def request(base,path,payload=None):
     data=json.dumps(payload).encode('utf-8') if payload is not None else None
     req=urllib.request.Request(base+path,data=data,headers={'Content-Type':'application/json'} if data else {})
@@ -24,21 +32,22 @@ def main():
     parser.add_argument('--root',type=pathlib.Path,default=ROOT)
     parser.add_argument('--output',type=pathlib.Path,default=OUT)
     parser.add_argument('--device',choices=['cpu','cuda'],default='cpu')
+    parser.add_argument('--require-native',action='store_true')
     args=parser.parse_args();ROOT=args.root.resolve();OUT=args.output.resolve()
     assert platform.system()=='Linux' and platform.machine()=='x86_64'
     OUT.mkdir(parents=True,exist_ok=True)
     assert not (OUT/'result.json').exists(),'Preserve earlier qualification results; use a new output directory'
     report={'head':subprocess.check_output(['git','rev-parse','HEAD'],cwd=REPO,text=True).strip(),
             'platform':platform.platform(),'kernel':platform.release(),'device':args.device,'hardware':inspect(ROOT),
-            'container':pathlib.Path('/.dockerenv').exists(),'wsl_kernel':'microsoft' in platform.release().lower(),
+            'container':container_environment(),'wsl_kernel':'microsoft' in platform.release().lower(),
             'cpu_description':pathlib.Path('/proc/cpuinfo').read_text().split('model name',1)[-1].splitlines()[0].lstrip(' :\t'),
             'cpu_count':os.cpu_count(),'thread_limit':os.environ.get('OMP_NUM_THREADS'),'cases':[],'success':False}
     write(OUT/'result.json',report)
+    if args.require_native and (report['container'] or report['wsl_kernel']):raise RuntimeError('Native Linux required; WSL and containers do not qualify')
     print('Qualification hardware:',json.dumps(report['hardware']),flush=True)
     # CI dependency setup is intentional even if the CI host has less RAM than
     # the supported user minimum. Its measured limits remain explicit in results.
     config=read(ROOT/'installation.json');assert config['device']==args.device,'Install the requested device first; no silent CPU fallback'
-    assert not probe(config['port']),'Do not stop or reuse a pre-existing server'
     model=read(REPO/'projet.json')['model'];modeldir=ROOT/'models/chatterbox';modeldir.mkdir(parents=True,exist_ok=True)
     for item in model['model_files']:fetch(item,modeldir/item['name'])
     report['model_files']=[{'name':i['name'],'sha256':i['sha256']} for i in model['model_files']]
@@ -51,6 +60,9 @@ def main():
         reservation.bind(('127.0.0.1',0));config['port']=reservation.getsockname()[1]
     config['checkpoint']=str(modeldir);write(ROOT/'installation.json',config)
     backend=config['backend_python'];env=runtime_env(ROOT);env['VOICE_SHARED_HOME']=str(ROOT)
+    if args.device=='cuda':
+        env['CUDA_DEVICE_ORDER']='PCI_BUS_ID';env['CUDA_VISIBLE_DEVICES']=str(config.get('cuda_device_index') or 0)
+        report['selected_physical_gpu_index']=config.get('cuda_device_index') or 0
     probe_code="""import json,sys,torch
 device=sys.argv[1]
 if device=='cuda':assert torch.cuda.is_available(),'CUDA unavailable; do not fall back to CPU'
@@ -65,7 +77,7 @@ print(json.dumps(r))
     report['gpu_samples']=[]
     def sample_gpu():
         if args.device!='cuda':return
-        raw=subprocess.check_output(['nvidia-smi','--query-gpu=index,name,memory.used,utilization.gpu','--format=csv,noheader,nounits'],text=True,timeout=10).strip()
+        raw=subprocess.check_output(['nvidia-smi','--id='+str(report['selected_physical_gpu_index']),'--query-gpu=index,name,memory.used,utilization.gpu','--format=csv,noheader,nounits'],text=True,timeout=10).strip()
         report['gpu_samples'].append({'time':time.time(),'rows':raw.splitlines()})
     sample_gpu();write(OUT/'result.json',report)
     # Decode and analyse with the actual installed Linux backend, not a local PC.
