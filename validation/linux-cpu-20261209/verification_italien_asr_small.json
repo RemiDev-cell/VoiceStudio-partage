@@ -1,0 +1,35 @@
+{
+  "model": "Systran/faster-whisper-small",
+  "compute_type": "int8",
+  "checks": [
+    {
+      "voice": "Violetta - it",
+      "source": "linux_cpu",
+      "expected": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?",
+      "recognized": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso.",
+      "word_similarity": 1.0
+    },
+    {
+      "voice": "Violetta - it",
+      "source": "accepted_windows_cuda",
+      "expected": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?",
+      "recognized": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?",
+      "word_similarity": 1.0
+    },
+    {
+      "voice": "Marco - it",
+      "source": "linux_cpu",
+      "expected": "Mi incuriosisce una cosa. Come fanno un pianoforte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+      "recognized": "Mi incuriosiscio una cosa, come fanno un piano forte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+      "word_similarity": 0.898
+    },
+    {
+      "voice": "Marco - it",
+      "source": "accepted_windows_cuda",
+      "expected": "Mi incuriosisce una cosa. Come fanno un pianoforte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+      "recognized": "Mi incuriosisci una cosa. Come fanno un piano forte, un violino, a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+      "word_similarity": 0.875
+    }
+  ],
+  "original_audio_unchanged": true
+}

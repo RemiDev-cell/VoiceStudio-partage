@@ -1,0 +1,39 @@
+{
+  "id": "f702a2f0e341457297fc25d28d1fd242",
+  "status": "done",
+  "progress": 2,
+  "total": 2,
+  "filename": "validation_linux_anglais.txt",
+  "rows": [
+    {
+      "voice_id": "f121b871",
+      "style": "curieux",
+      "text": "How could we make this explanation clearer?"
+    },
+    {
+      "voice_id": "8fa0d721",
+      "style": "reflexion",
+      "text": "Let me think about that for a moment."
+    }
+  ],
+  "created_at": 1796803205.0037227,
+  "duration_s": 4.81,
+  "output": "validation_linux_anglais.mp3",
+  "timeline": [
+    {
+      "voice": "John - eng",
+      "style": "curieux",
+      "start_s": 0.0,
+      "end_s": 2.62,
+      "pause_after_s": 0.22
+    },
+    {
+      "voice": "Lucy - eng",
+      "style": "reflexion",
+      "start_s": 2.84,
+      "end_s": 4.81,
+      "pause_after_s": 0
+    }
+  ],
+  "download": "/partage/api/jobs/f702a2f0e341457297fc25d28d1fd242/audio"
+}

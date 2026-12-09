@@ -1,0 +1,22 @@
+{
+  "head": "db1e5411cb141fc10242b6761478b1a2d4671fb8",
+  "sha256": {
+    "Installer-Linux.sh": "7bfb594ac1dc61425e807e57d6afbd016b4f44b9d7da5a89623ee99b24729597",
+    "Demarrer-Linux.sh": "5e07d4fece776a1a3c1f94dc6d80629103f1adc67910add599adfb5535a68105",
+    "partage/common.py": "f04d164bb33d143bcebb1a701ed98e0caf0b579978298855b2abd058953cd2b3",
+    "partage/install.py": "ef4409216236ac33191b96dd95c3dd76b85788020d633b8d92b2f5d6f3543bc7",
+    "partage/run.py": "938e99a9606c743d986ccf638b57a03bfbe96be9d68ee1ec8a205704e225e69f",
+    "partage/catalogue.py": "56ccdf39a84bf383c5f55df86e605ee60576b8f52aa1eff585da5a5ed1fed8b9",
+    "partage/engine_adapter.py": "476334b55569b1e64be645b7ce6d16e6c17d916585c592f896afcfd2dd1d8925",
+    "partage/worker.py": "c5a371b126487315dcc28049fd393cf9772d5e500ecb913b6971700cae42e888",
+    "partage/generation.py": "cc1bcf5ef8941ceb8f08bf7c0f3eeb44877882e94cf002b0f8ecba2247860630",
+    "partage/jobs.py": "7f1af47f6278b285a3aa610fc6aea54c53682317e306a74c425875ae6a23acbf",
+    "partage/audio.py": "e3af3151d336aee5001a179015cc1fb326cffef50a2f6b10326a14a3a8879fcd",
+    "partage/dialogue.py": "86f21dd5a8dc8855968a42daa07ba75f902220a21d89992e1c081af4836a447d",
+    "distribution.json": "7efcf5f2960434a7da9b0a97c0b3e2739783df83ed1352daf0765ba82f895cff",
+    "installer/requirements-backend.txt": "0cbdb08df6c9682201b989b7fcecabd17ec9e8b09363b681294a3add6b68d846",
+    "installer/requirements-engine.txt": "fd6c691b0f655d27069a0982dbb757efa652d8f96b866882e21062c0eda36f72",
+    "projet.json": "8993c84462e2f502b1c812480e0dfa214b94fd8c2bf66036dfb108a504324667",
+    "catalogue_voix.json": "ddda37c2533e9d2fb0f074b718cf4933a66c06d5e34f46722db76044ba92bded"
+  }
+}

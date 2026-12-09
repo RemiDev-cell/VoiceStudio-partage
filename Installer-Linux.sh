@@ -44,7 +44,7 @@ fi
 echo "Modes possibles : $choices ; recommande : $recommended"
 if [[ "$recommended" == cpu ]]; then echo 'CUDA 12.4 compatible non detecte : CPU nettement plus lent. Aucun changement de pilote.'; fi
 if (( ram < 30 )); then echo 'Moins de 32 Go : fermer les applications lourdes et commencer par un essai court.'; fi
-echo 'La synthese Linux CPU/CUDA doit etre validee sur la machine destinataire ; les prises peuvent varier selon le materiel.'
+echo 'Synthese CPU verifiee sur Ubuntu 24.04 avec les six voix. Linux/CUDA reste a qualifier ; les prises et delais varient selon le materiel.'
 [[ "${1:-}" == --diagnostic-only ]] && exit 0
 [[ "$root" != "$repo" && "$root" != "$repo/"* ]] || { echo 'ARRET : choisir un dossier de donnees hors du depot.'; exit 1; }
 if [[ -d "$root" ]] && [[ -n "$(find "$root" -mindepth 1 -maxdepth 1 -print -quit)" ]]; then

@@ -1,0 +1,56 @@
+{
+  "id": "af0566e430cb4a418a87186955d1ef54",
+  "status": "done",
+  "progress": 2,
+  "total": 2,
+  "filename": "validation_linux_espagnol.txt",
+  "rows": [
+    {
+      "voice_id": "6da72fc6",
+      "style": "reflexion",
+      "text": "Déjame pensar un momento en esta pregunta."
+    },
+    {
+      "voice_id": "c867fcac",
+      "style": "satisfaction",
+      "text": "Ahora lo entiendo. Este ejemplo es mucho más claro."
+    }
+  ],
+  "created_at": 1796803356.4234927,
+  "dialogue_processing": {
+    "recipe_id": "luis-alicia-es-419",
+    "recipe_version": 1,
+    "balance": {
+      "method": "match_to_quietest_integrated_lufs",
+      "input_levels_lufs": {
+        "6da72fc6": -19.99,
+        "c867fcac": -23.02
+      },
+      "target_lufs": -23.02,
+      "voice_gain_db": {
+        "6da72fc6": -3.03,
+        "c867fcac": 0.0
+      },
+      "recalculated_for_this_text": true
+    }
+  },
+  "duration_s": 5.79,
+  "output": "validation_linux_espagnol.mp3",
+  "timeline": [
+    {
+      "voice": "Luis - esp",
+      "style": "reflexion",
+      "start_s": 0.0,
+      "end_s": 2.21,
+      "pause_after_s": 0.18
+    },
+    {
+      "voice": "Alicia - esp",
+      "style": "satisfaction",
+      "start_s": 2.39,
+      "end_s": 5.79,
+      "pause_after_s": 0
+    }
+  ],
+  "download": "/partage/api/jobs/af0566e430cb4a418a87186955d1ef54/audio"
+}

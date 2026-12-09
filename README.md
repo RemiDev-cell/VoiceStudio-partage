@@ -14,6 +14,8 @@ Les profils anglais sont nommés **John - eng** et **Lucy - eng**. Les anciens n
 
 Linux x86_64/glibc dispose de ses propres lanceurs et d’un diagnostic CPU/NVIDIA CUDA. Depuis un clone de la branche `main`, lancer `bash Installer-Linux.sh`, puis `bash Demarrer-Linux.sh`. Consulter [les instructions Linux](docs/LINUX.md) pour les prérequis et le mode sans navigateur. L’archive rc.3 ci-dessus conserve son contenu Windows/Mac.
 
+La génération réelle sur **Ubuntu 24.04 / CPU** a réussi avec les six voix : trois MP3 et l’équilibrage Luis–Alicia sont [conservés avec leurs mesures](validation/linux-cpu-20261209/README.md). Le calcul CPU est lent sur une petite machine. L’accélération NVIDIA sous Linux reste à qualifier en synthèse réelle.
+
 ## Installer
 
 1. Obtenir l’accès à ce dépôt privé, puis le cloner ou télécharger **Code → Download ZIP** et extraire l’archive dans un dossier permanent.

@@ -1,0 +1,49 @@
+{
+  "model": "Systran/faster-whisper-tiny",
+  "compute_type": "int8",
+  "asr_checks": [
+    {
+      "voice": "John - eng",
+      "language": "en",
+      "expected": "How could we make this explanation clearer?",
+      "recognized": "How could we make this explanation clearer?",
+      "word_similarity": 1.0
+    },
+    {
+      "voice": "Lucy - eng",
+      "language": "en",
+      "expected": "Let me think about that for a moment.",
+      "recognized": "Let me think about that for a moment.",
+      "word_similarity": 1.0
+    },
+    {
+      "voice": "Luis - esp",
+      "language": "es",
+      "expected": "Déjame pensar un momento en esta pregunta.",
+      "recognized": "Déjame pensar un momento en esta pregunta.",
+      "word_similarity": 1.0
+    },
+    {
+      "voice": "Alicia - esp",
+      "language": "es",
+      "expected": "Ahora lo entiendo. Este ejemplo es mucho más claro.",
+      "recognized": "Ahora lo entiendo. Este ejemplo es mucho más claro.",
+      "word_similarity": 1.0
+    },
+    {
+      "voice": "Violetta - it",
+      "language": "it",
+      "expected": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?",
+      "recognized": "ma allora mi viene un'alto adumanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso in verso.",
+      "word_similarity": 0.851
+    },
+    {
+      "voice": "Marco - it",
+      "language": "it",
+      "expected": "Mi incuriosisce una cosa. Come fanno un pianoforte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?",
+      "recognized": "mi incuriosissiona cosa. Come fanno un piano forte un violino a suonare la stessa nota e ad avere comunque un timbro così diverso.",
+      "word_similarity": 0.851
+    }
+  ],
+  "asr_is_not_listening_approval": true
+}

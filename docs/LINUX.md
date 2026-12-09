@@ -4,7 +4,7 @@ Le support Linux est disponible dans la branche `main`. La dernière archive pub
 
 ## Machine et prérequis
 
-Linux **x86_64** avec **glibc 2.28 ou ultérieur**, par exemple une distribution Ubuntu récente. Le parcours de dépendances et d’import est contrôlé sur **Ubuntu 24.04** en CI. Linux ARM, Linux 32 bits et Alpine/musl sont arrêtés avant téléchargement. Prévoir au moins **16 Go de RAM** et **35 Go libres** ; 32 Go de RAM sont conseillés. Le diagnostic tient compte des limites mémoire usuelles des conteneurs.
+Linux **x86_64** avec **glibc 2.28 ou ultérieur**, par exemple une distribution Ubuntu récente. Les dépendances, le démarrage et une génération réelle avec les six voix ont été vérifiés sur **Ubuntu 24.04 / CPU**, le 9 décembre 2026. Linux ARM, Linux 32 bits et Alpine/musl sont arrêtés avant téléchargement. Prévoir au moins **16 Go de RAM** et **35 Go libres** ; 32 Go de RAM sont conseillés. Le diagnostic tient compte des limites mémoire usuelles des conteneurs.
 
 Le lanceur nécessite Bash, curl, tar et les outils GNU usuels : getconf, realpath, df, awk, sort, head, grep, find, cat et sha256sum. Il signale les outils manquants ; il ne lance aucune installation système avec sudo. Python et uv sont gérés dans le dossier propre à cette instance.
 
@@ -13,7 +13,9 @@ Deux modes sont proposés après diagnostic :
 - **CUDA** : NVIDIA détecté par `nvidia-smi`, au moins environ 6 Go de mémoire vidéo, architecture compatible avec les roues CUDA 12.4 retenues et pilote au moins 550.54.14 selon le seuil conservateur de cette distribution.
 - **CPU** : proposé si cette configuration NVIDIA n’est pas détectée ; le calcul est annoncé comme nettement plus lent. L’accélération ROCm/AMD n’est pas configurée par cette édition.
 
-Le pilote NVIDIA n’est jamais installé ni modifié par le lanceur. La génération complète sur une machine Linux CPU/CUDA destinataire reste à qualifier à l’écoute ; la CI contrôle les dépendances, les profils et le démarrage sans télécharger les modèles TTS. Les prises peuvent différer entre matériels.
+Le pilote NVIDIA n’est jamais installé ni modifié par le lanceur. La synthèse **CPU** a produit trois MP3 réels avec John - eng, Lucy - eng, Luis - esp, Alicia - esp, Violetta - it et Marco - it ; les [audios, mesures et conditions du test](../validation/linux-cpu-20261209/README.md) sont conservés. Le mode **Linux/NVIDIA CUDA reste à tester en génération réelle**. Les prises peuvent différer entre matériels ; l’accent, le timbre et la prosodie restent des critères d’écoute.
+
+Sur le petit serveur de test à deux processeurs logiques, les trois demandes ont pris environ **6 min 18 s pour 26,49 s d’audio**, avec le premier chargement du modèle, hors installation et téléchargement. Le mode CPU fonctionne pour une production différée et peut être lent ; ces temps ne constituent pas une promesse pour un autre ordinateur. Le workflow manuel `Linux — generation audio reelle` télécharge les modèles et produit ces audios ; le workflow de contrôle courant garde ses tests légers sans synthèse.
 
 ## Installation
 

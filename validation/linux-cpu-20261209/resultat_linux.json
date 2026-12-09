@@ -1,0 +1,159 @@
+{
+  "head": "db1e5411cb141fc10242b6761478b1a2d4671fb8",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "kernel": "7.0.0-1020-azure",
+  "device": "cpu",
+  "hardware": {
+    "hardware": {
+      "system": "Linux",
+      "architecture": "x86_64",
+      "os_version": "#21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:36:36 UTC 2026",
+      "ram_gib": 7.75,
+      "free_disk_gib": 8.63,
+      "destination": "/tmp/VoiceStudio partage ci",
+      "gpus": [],
+      "libc_name": "glibc",
+      "libc_version": "2.39"
+    },
+    "status": "blocked",
+    "errors": [
+      "Prévoir au moins 35 Go libres pour les environnements, les modèles et les téléchargements temporaires.",
+      "Au moins 16 Go de mémoire physique sont requis pour cette distribution."
+    ],
+    "warnings": [
+      "La configuration CUDA de référence ne peut pas être reproduite : le calcul CPU sera nettement plus lent.",
+      "La machine dispose de moins de 32 Go : fermer les applications lourdes et commencer par un essai court."
+    ],
+    "device_choices": [
+      "cpu"
+    ],
+    "recommended_device": "cpu",
+    "cuda_device_index": null,
+    "downloads_estimate": "environ 6 à 12 Go selon la plateforme ; aucun compte ni abonnement requis"
+  },
+  "cpu_description": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cpu_count": 2,
+  "thread_limit": "2",
+  "cases": [
+    {
+      "name": "validation_linux_anglais",
+      "voices": [
+        "John - eng",
+        "Lucy - eng"
+      ],
+      "voice_ids": [
+        "f121b871",
+        "8fa0d721"
+      ],
+      "audio": "validation_linux_anglais.mp3",
+      "sha256": "ac49ce10649178009bd29d95cb3f8ef93ac7bf20f7e080ca1d7ff83421b2b6e0",
+      "metrics": {
+        "sample_rate": 24000,
+        "channels": 1,
+        "duration_s": 4.81,
+        "rms": 0.0963020771741867,
+        "peak": 0.6880694627761841
+      },
+      "elapsed_s": 151.39,
+      "real_time_factor": 31.47,
+      "dialogue_processing": null
+    },
+    {
+      "name": "validation_linux_espagnol",
+      "voices": [
+        "Luis - esp",
+        "Alicia - esp"
+      ],
+      "voice_ids": [
+        "6da72fc6",
+        "c867fcac"
+      ],
+      "audio": "validation_linux_espagnol.mp3",
+      "sha256": "081ed110816298b629b63fc0d4f6cb1f505accd03045a8f9b1d0ee95cab5786e",
+      "metrics": {
+        "sample_rate": 24000,
+        "channels": 1,
+        "duration_s": 5.79,
+        "rms": 0.0694168359041214,
+        "peak": 0.7628923654556274
+      },
+      "elapsed_s": 75.49,
+      "real_time_factor": 13.04,
+      "dialogue_processing": {
+        "recipe_id": "luis-alicia-es-419",
+        "recipe_version": 1,
+        "balance": {
+          "method": "match_to_quietest_integrated_lufs",
+          "input_levels_lufs": {
+            "6da72fc6": -19.99,
+            "c867fcac": -23.02
+          },
+          "target_lufs": -23.02,
+          "voice_gain_db": {
+            "6da72fc6": -3.03,
+            "c867fcac": 0.0
+          },
+          "recalculated_for_this_text": true
+        }
+      }
+    },
+    {
+      "name": "validation_linux_italien",
+      "voices": [
+        "Violetta - it",
+        "Marco - it"
+      ],
+      "voice_ids": [
+        "96d03129",
+        "8d449edc"
+      ],
+      "audio": "validation_linux_italien.mp3",
+      "sha256": "a06df453a3936998cf35e3a3452e1a7c715261de17a25f7702c7d6e6bb237096",
+      "metrics": {
+        "sample_rate": 24000,
+        "channels": 1,
+        "duration_s": 15.89,
+        "rms": 0.09789291024208069,
+        "peak": 0.7641893625259399
+      },
+      "elapsed_s": 150.56,
+      "real_time_factor": 9.48,
+      "dialogue_processing": null
+    }
+  ],
+  "success": true,
+  "model_files": [
+    {
+      "name": "Cangjie5_TC.json",
+      "sha256": "7073fd9de919443ae88e0bd2449917a65fe54898a4413ed1edcc4b67f28bce8c"
+    },
+    {
+      "name": "conds.pt",
+      "sha256": "6552d70568833628ba019c6b03459e77fe71ca197d5c560cef9411bee9d87f4e"
+    },
+    {
+      "name": "grapheme_mtl_merged_expanded_v1.json",
+      "sha256": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf"
+    },
+    {
+      "name": "README.md",
+      "sha256": "6ac86d5ec7e85a9cf6566a34c6aae60ac1d50a6fceccade4c2aa57cfa6f590b4"
+    },
+    {
+      "name": "s3gen.pt",
+      "sha256": "9b9ff07e60b20c136e2b1b3d7563a24604e8d2c4c267888d1ee929dd0151d2a3"
+    },
+    {
+      "name": "t3_mtl23ls_v3.safetensors",
+      "sha256": "5abca8321ede76f8e61f1cc0d19aea6c946b28871017ce8726f8a69203f05953"
+    },
+    {
+      "name": "ve.pt",
+      "sha256": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1"
+    }
+  ],
+  "server_stopped": true,
+  "total_elapsed_s": 387.53,
+  "workflow_run": "https://github.com/RemiDev-cell/VoiceStudio-partage/actions/runs/48256515568",
+  "qualification_scope": "Real HTTP generation and MP3 decoding on Ubuntu 24.04 x86_64 CPU; not a Linux CUDA test or a listening approval."
+}
