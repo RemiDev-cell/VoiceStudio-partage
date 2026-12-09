@@ -14,7 +14,7 @@ Les profils anglais sont nommés **John - eng** et **Lucy - eng**. Les anciens n
 
 Linux x86_64/glibc dispose de ses propres lanceurs et d’un diagnostic CPU/NVIDIA CUDA. Depuis un clone de la branche `main`, lancer `bash Installer-Linux.sh`, puis `bash Demarrer-Linux.sh`. Consulter [les instructions Linux](docs/LINUX.md) pour les prérequis et le mode sans navigateur. L’archive rc.3 ci-dessus conserve son contenu Windows/Mac.
 
-La génération réelle sur **Ubuntu 24.04 / CPU** a réussi avec les six voix : trois MP3 et l’équilibrage Luis–Alicia sont [conservés avec leurs mesures](validation/linux-cpu-20261209/README.md). Le calcul CPU est lent sur une petite machine. L’accélération NVIDIA sous Linux reste à qualifier en synthèse réelle.
+La génération réelle sur **Ubuntu 24.04 / CPU** a réussi avec les six voix : trois MP3 et l’équilibrage Luis–Alicia sont [conservés avec leurs mesures](validation/linux-cpu-20261209/README.md). Le calcul CPU est lent sur une petite machine. Un second essai a réussi avec **CUDA 12.4 dans un conteneur Ubuntu sous WSL2**, sur NVIDIA 6 Go : [audios et mesures GPU](validation/linux-cuda-wsl2-20261209/README.md). Le logiciel et les bibliothèques exécutés sont Linux ; Docker a servi uniquement au banc d’essai, pas à l’installation proposée aux collègues. Un ordinateur démarrant directement sous Linux/NVIDIA reste à qualifier séparément.
 
 ## Installer
 
@@ -37,7 +37,7 @@ Si macOS bloque l’ouverture d’un fichier téléchargé, examiner son origine
 | Mac Apple Silicon, macOS 13.3 ou ultérieur | MPS ou CPU ; qualification audio Mac encore requise |
 | Mac Intel, moins de 16 Go de RAM ou moins de 35 Go libres | Arrêt avant téléchargement |
 
-32 Go de RAM sont conseillés pour se rapprocher de la machine de référence. Une machine de 16 Go reçoit un avertissement. L’installation télécharge environ 6 à 12 Go selon le mode, dont environ 3,2 Go de modèles vérifiés par SHA-256. Internet est nécessaire pendant l’installation ; la génération des voix livrées utilise ensuite les fichiers locaux. Les téléchargements interrompus peuvent être relancés avec le même installateur.
+32 Go de RAM sont conseillés pour se rapprocher de la machine de référence. Une machine de 16 Go reçoit un avertissement. L’installation télécharge environ 6 à 12 Go selon le mode, dont environ 3,2 Go de modèles vérifiés par SHA-256. Internet est nécessaire pendant l’installation ; la génération des voix livrées utilise ensuite les fichiers locaux. Les transferts de modèles interrompus sont retentés jusqu’à quatre fois, avec reprise HTTP si le serveur la permet ; relancer le même installateur permet aussi de réutiliser les données partielles. Les tailles, plages de reprise et empreintes restent contrôlées ; un fichier final différent n’est jamais écrasé automatiquement.
 
 Les paramètres vocaux restent identiques sur les modes proposés. Les prises et les temps de calcul peuvent varier entre GPU, CPU et MPS : une graine fixe ne promet pas un MP3 identique bit pour bit. Si le mode choisi échoue, l’application signale l’erreur ; elle ne change pas silencieusement de moteur ou de voix.
 

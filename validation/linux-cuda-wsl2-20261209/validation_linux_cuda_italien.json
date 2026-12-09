@@ -1,0 +1,39 @@
+{
+  "id": "341419fe06e4406bb76adfbffa2bacb0",
+  "status": "done",
+  "progress": 2,
+  "total": 2,
+  "filename": "validation_linux_cuda_italien.txt",
+  "rows": [
+    {
+      "voice_id": "96d03129",
+      "style": "curieux",
+      "text": "Ma allora mi viene un'altra domanda. Se possiamo combinare onde semplici per costruire un suono complesso, possiamo anche fare il percorso inverso?"
+    },
+    {
+      "voice_id": "8d449edc",
+      "style": "curieux",
+      "text": "Mi incuriosisce una cosa. Come fanno un pianoforte e un violino a suonare la stessa nota e ad avere comunque un timbro così diverso?"
+    }
+  ],
+  "created_at": 1796805911.515436,
+  "duration_s": 15.04,
+  "output": "validation_linux_cuda_italien.mp3",
+  "timeline": [
+    {
+      "voice": "Violetta - it",
+      "style": "curieux",
+      "start_s": 0.0,
+      "end_s": 7.83,
+      "pause_after_s": 0.22
+    },
+    {
+      "voice": "Marco - it",
+      "style": "curieux",
+      "start_s": 8.05,
+      "end_s": 15.04,
+      "pause_after_s": 0
+    }
+  ],
+  "download": "/partage/api/jobs/341419fe06e4406bb76adfbffa2bacb0/audio"
+}

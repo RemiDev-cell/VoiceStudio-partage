@@ -1,0 +1,15 @@
+      Built chatterbox-tts @ file:///qualification/instance/engines/chatterbox
+Prepared 1 package in 1.12s
+Uninstalled 1 package in 2ms
+Installed 1 package in 1ms
+ ~ chatterbox-tts==0.1.7 (from file:///qualification/instance/engines/chatterbox)
+Téléchargement : t3_mtl23ls_v3.safetensors
+Transfert interrompu ; nouvelle tentative 2/4 (742391808 octets conservés).
+Téléchargement : ve.pt
+> /qualification/instance/envs/backend/bin/python -m partage.manage --root /qualification/instance import
+Profils disponibles : Lucy - eng, John - eng, Luis - esp, Alicia - esp, Violetta - it, Marco - it
+> /qualification/instance/envs/engine/bin/python -m partage.worker --check --root /qualification/instance
+Environnement moteur prêt : cuda
+Installation terminée. Lancer Demarrer-Windows.cmd, Demarrer-Mac.command ou Demarrer-Linux.sh.
+Installation terminee. Lancer bash Demarrer-Linux.sh.
+PASS: full Linux installer completed in CUDA mode

@@ -1,0 +1,29 @@
+{
+  "head": "829cbc18740ac3e329b5d7431fdf4421f1188c42",
+  "sha256": {
+    "Installer-Linux.sh": "550fdaf62d5643ccf0f3e8b54bcecd04a32ceb9da852cc1fef27726f664a7131",
+    "Demarrer-Linux.sh": "5e07d4fece776a1a3c1f94dc6d80629103f1adc67910add599adfb5535a68105",
+    "installer/qualify_linux_audio.py": "cd61022065e0640bc2c95cc1f978be4cf1d216a9ac21e1ac85cf20a6c349577c",
+    "distribution.json": "7efcf5f2960434a7da9b0a97c0b3e2739783df83ed1352daf0765ba82f895cff",
+    "projet.json": "8993c84462e2f502b1c812480e0dfa214b94fd8c2bf66036dfb108a504324667",
+    "catalogue_voix.json": "ddda37c2533e9d2fb0f074b718cf4933a66c06d5e34f46722db76044ba92bded",
+    "installer/requirements-backend.txt": "0cbdb08df6c9682201b989b7fcecabd17ec9e8b09363b681294a3add6b68d846",
+    "installer/requirements-engine.txt": "fd6c691b0f655d27069a0982dbb757efa652d8f96b866882e21062c0eda36f72",
+    "partage/app.py": "b002a8e2b896b51c37bcb4e7ac3a938534fa35deeff55a7d9af79168e2cead0d",
+    "partage/audio.py": "e3af3151d336aee5001a179015cc1fb326cffef50a2f6b10326a14a3a8879fcd",
+    "partage/catalogue.py": "56ccdf39a84bf383c5f55df86e605ee60576b8f52aa1eff585da5a5ed1fed8b9",
+    "partage/common.py": "f04d164bb33d143bcebb1a701ed98e0caf0b579978298855b2abd058953cd2b3",
+    "partage/dialogue.py": "86f21dd5a8dc8855968a42daa07ba75f902220a21d89992e1c081af4836a447d",
+    "partage/engine_adapter.py": "476334b55569b1e64be645b7ce6d16e6c17d916585c592f896afcfd2dd1d8925",
+    "partage/generation.py": "cc1bcf5ef8941ceb8f08bf7c0f3eeb44877882e94cf002b0f8ecba2247860630",
+    "partage/install.py": "d3e21d3d5d3f2a6df922473c7804bdaea0cf85568d0eaeef0b2a6517be44bfb9",
+    "partage/jobs.py": "7f1af47f6278b285a3aa610fc6aea54c53682317e306a74c425875ae6a23acbf",
+    "partage/manage.py": "7ec62bdb332a47578717627c3cf3c2ad4f703bbe4a5b6a2f33ccc4141224865d",
+    "partage/preflight.py": "cc69f4fbdd011fc6fe731ea4ef9c2ca0f05124c530df309877642230c41db584",
+    "partage/run.py": "938e99a9606c743d986ccf638b57a03bfbe96be9d68ee1ec8a205704e225e69f",
+    "partage/sidecar_entry.py": "7113bb2de16ce78c6fe27f72c933c5dc6bd430770529d6bb11aba67901836043",
+    "partage/text.py": "a17a105e0b8089c66542797f1e40b2ca00f51a92d129a5e2578622517970b653",
+    "partage/worker.py": "c5a371b126487315dcc28049fd393cf9772d5e500ecb913b6971700cae42e888",
+    "partage/__init__.py": "5f1e9609b0688cd1b0925cd1f3c66e782f19accbf6c912e955a92776772bbeae"
+  }
+}

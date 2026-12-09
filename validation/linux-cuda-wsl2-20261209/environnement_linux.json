@@ -1,0 +1,14 @@
+{
+  "system": "linux",
+  "python": "3.11.16 (main, Sep 29 2026, 14:59:26) [Clang 22.1.3 ]",
+  "executable": "/qualification/instance/envs/engine/bin/python",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "torch_version": "2.6.0+cu124",
+  "torch_extension": "/qualification/instance/envs/engine/lib/python3.11/site-packages/torch/_C.cpython-311-x86_64-linux-gnu.so",
+  "cuda_version": "12.4",
+  "cudnn_version": 90100,
+  "torchaudio": "2.6.0+cu124",
+  "transformers": "5.2.0",
+  "image": "ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391",
+  "scope": "Ubuntu Linux container on Docker Desktop / WSL2; Windows-host NVIDIA driver, not a Linux bare-metal driver test"
+}

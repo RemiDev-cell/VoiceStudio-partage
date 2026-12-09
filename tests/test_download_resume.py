@@ -18,7 +18,9 @@ def server(mode,requests):
                 start=int(header.removeprefix('bytes=').removesuffix('-')) if mode!='wrong' else 0
                 self.send_response(206);self.send_header('Content-Range',f'bytes {start}-{len(DATA)-1}/{len(DATA)}')
             else:start=0;self.send_response(200)
-            self.send_header('Content-Length',str(len(DATA)-start));self.end_headers();self.wfile.write(DATA[start:])
+            self.send_header('Content-Length',str(len(DATA)-start));self.end_headers()
+            if mode=='wrong':self.close_connection=True;return
+            self.wfile.write(DATA[start:])
     instance=http.server.ThreadingHTTPServer(('127.0.0.1',0),Handler)
     thread=threading.Thread(target=instance.serve_forever,daemon=True);thread.start()
     try:yield f'http://127.0.0.1:{instance.server_port}/model'

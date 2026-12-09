@@ -1,0 +1,39 @@
+{
+  "id": "7f5a79fc3f4145f8b1290fc2da7aaa1a",
+  "status": "done",
+  "progress": 2,
+  "total": 2,
+  "filename": "validation_linux_cuda_anglais.txt",
+  "rows": [
+    {
+      "voice_id": "f121b871",
+      "style": "curieux",
+      "text": "How could we make this explanation clearer?"
+    },
+    {
+      "voice_id": "8fa0d721",
+      "style": "reflexion",
+      "text": "Let me think about that for a moment."
+    }
+  ],
+  "created_at": 1796805858.9713957,
+  "duration_s": 4.73,
+  "output": "validation_linux_cuda_anglais.mp3",
+  "timeline": [
+    {
+      "voice": "John - eng",
+      "style": "curieux",
+      "start_s": 0.0,
+      "end_s": 2.45,
+      "pause_after_s": 0.22
+    },
+    {
+      "voice": "Lucy - eng",
+      "style": "reflexion",
+      "start_s": 2.67,
+      "end_s": 4.73,
+      "pause_after_s": 0
+    }
+  ],
+  "download": "/partage/api/jobs/7f5a79fc3f4145f8b1290fc2da7aaa1a/audio"
+}

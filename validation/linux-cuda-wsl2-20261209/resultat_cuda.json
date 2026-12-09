@@ -1,0 +1,607 @@
+{
+  "head": "829cbc18740ac3e329b5d7431fdf4421f1188c42",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "device": "cuda",
+  "hardware": {
+    "hardware": {
+      "system": "Linux",
+      "architecture": "x86_64",
+      "os_version": "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+      "ram_gib": 15.35,
+      "free_disk_gib": 940.62,
+      "destination": "/qualification/instance",
+      "gpus": [
+        {
+          "index": 0,
+          "name": "NVIDIA RTX 1000 Ada Generation Laptop GPU",
+          "vram_gib": 6.0,
+          "compute_capability": "8.9",
+          "driver": "597.16"
+        }
+      ],
+      "libc_name": "glibc",
+      "libc_version": "2.39"
+    },
+    "status": "adaptation_required",
+    "errors": [],
+    "warnings": [
+      "La machine dispose de moins de 32 Go : fermer les applications lourdes et commencer par un essai court."
+    ],
+    "device_choices": [
+      "cuda",
+      "cpu"
+    ],
+    "recommended_device": "cuda",
+    "cuda_device_index": 0,
+    "downloads_estimate": "environ 6 à 12 Go selon la plateforme ; aucun compte ni abonnement requis"
+  },
+  "container": true,
+  "wsl_kernel": true,
+  "cpu_description": "Intel(R) Core(TM) Ultra 7 155H",
+  "cpu_count": 22,
+  "thread_limit": "4",
+  "cases": [
+    {
+      "name": "validation_linux_cuda_anglais",
+      "voices": [
+        "John - eng",
+        "Lucy - eng"
+      ],
+      "voice_ids": [
+        "f121b871",
+        "8fa0d721"
+      ],
+      "audio": "validation_linux_cuda_anglais.mp3",
+      "sha256": "d6c460f890e734815025a6eecaf2aca86475c3173ec971d9a7297a9474497c51",
+      "metrics": {
+        "sample_rate": 24000,
+        "channels": 1,
+        "duration_s": 4.73,
+        "rms": 0.09648231416940689,
+        "peak": 0.7267027497291565
+      },
+      "elapsed_s": 41.49,
+      "real_time_factor": 8.77,
+      "dialogue_processing": null
+    },
+    {
+      "name": "validation_linux_cuda_espagnol",
+      "voices": [
+        "Luis - esp",
+        "Alicia - esp"
+      ],
+      "voice_ids": [
+        "6da72fc6",
+        "c867fcac"
+      ],
+      "audio": "validation_linux_cuda_espagnol.mp3",
+      "sha256": "f187451ffdcf962a3c83ccff6c9272c7c25e92d2ea3bfa5cb1966e38aad72306",
+      "metrics": {
+        "sample_rate": 24000,
+        "channels": 1,
+        "duration_s": 6.46,
+        "rms": 0.09193925559520721,
+        "peak": 0.7871650457382202
+      },
+      "elapsed_s": 11.0,
+      "real_time_factor": 1.7,
+      "dialogue_processing": {
+        "recipe_id": "luis-alicia-es-419",
+        "recipe_version": 1,
+        "balance": {
+          "method": "match_to_quietest_integrated_lufs",
+          "input_levels_lufs": {
+            "6da72fc6": -19.99,
+            "c867fcac": -20.67
+          },
+          "target_lufs": -20.67,
+          "voice_gain_db": {
+            "6da72fc6": -0.68,
+            "c867fcac": 0.0
+          },
+          "recalculated_for_this_text": true
+        }
+      }
+    },
+    {
+      "name": "validation_linux_cuda_italien",
+      "voices": [
+        "Violetta - it",
+        "Marco - it"
+      ],
+      "voice_ids": [
+        "96d03129",
+        "8d449edc"
+      ],
+      "audio": "validation_linux_cuda_italien.mp3",
+      "sha256": "98a1731f0b948ebc5682273503646a94c07a28cac2946eff05b7300950a9797a",
+      "metrics": {
+        "sample_rate": 24000,
+        "channels": 1,
+        "duration_s": 15.04,
+        "rms": 0.09489662200212479,
+        "peak": 0.7935225963592529
+      },
+      "elapsed_s": 23.86,
+      "real_time_factor": 1.59,
+      "dialogue_processing": null
+    }
+  ],
+  "success": true,
+  "model_files": [
+    {
+      "name": "Cangjie5_TC.json",
+      "sha256": "7073fd9de919443ae88e0bd2449917a65fe54898a4413ed1edcc4b67f28bce8c"
+    },
+    {
+      "name": "conds.pt",
+      "sha256": "6552d70568833628ba019c6b03459e77fe71ca197d5c560cef9411bee9d87f4e"
+    },
+    {
+      "name": "grapheme_mtl_merged_expanded_v1.json",
+      "sha256": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf"
+    },
+    {
+      "name": "README.md",
+      "sha256": "6ac86d5ec7e85a9cf6566a34c6aae60ac1d50a6fceccade4c2aa57cfa6f590b4"
+    },
+    {
+      "name": "s3gen.pt",
+      "sha256": "9b9ff07e60b20c136e2b1b3d7563a24604e8d2c4c267888d1ee929dd0151d2a3"
+    },
+    {
+      "name": "t3_mtl23ls_v3.safetensors",
+      "sha256": "5abca8321ede76f8e61f1cc0d19aea6c946b28871017ce8726f8a69203f05953"
+    },
+    {
+      "name": "ve.pt",
+      "sha256": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1"
+    }
+  ],
+  "torch_probe": {
+    "torch_version": "2.6.0+cu124",
+    "cuda_version": "12.4",
+    "tensor_device": "cuda:0",
+    "checksum": 357389824.0,
+    "cuda_available": true,
+    "gpu_name": "NVIDIA RTX 1000 Ada Generation Laptop GPU",
+    "compute_capability": [
+      8,
+      9
+    ]
+  },
+  "gpu_samples": [
+    {
+      "time": 1796805849.9044256,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 0, 0"
+      ]
+    },
+    {
+      "time": 1796805860.6527007,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 0, 0"
+      ]
+    },
+    {
+      "time": 1796805861.9513662,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 0, 0"
+      ]
+    },
+    {
+      "time": 1796805863.552318,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 0, 0"
+      ]
+    },
+    {
+      "time": 1796805865.152021,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 0, 0"
+      ]
+    },
+    {
+      "time": 1796805866.735054,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 0, 0"
+      ]
+    },
+    {
+      "time": 1796805868.3271089,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 0, 0"
+      ]
+    },
+    {
+      "time": 1796805869.9019623,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 0, 0"
+      ]
+    },
+    {
+      "time": 1796805870.9360633,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 121, 0"
+      ]
+    },
+    {
+      "time": 1796805871.9723847,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 121, 0"
+      ]
+    },
+    {
+      "time": 1796805873.010682,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 121, 0"
+      ]
+    },
+    {
+      "time": 1796805874.0463755,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 121, 0"
+      ]
+    },
+    {
+      "time": 1796805875.0840957,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 1489, 69"
+      ]
+    },
+    {
+      "time": 1796805876.1172667,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 2179, 0"
+      ]
+    },
+    {
+      "time": 1796805877.150271,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 2675, 42"
+      ]
+    },
+    {
+      "time": 1796805878.199869,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 44"
+      ]
+    },
+    {
+      "time": 1796805879.2359467,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805880.2742093,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805881.309625,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805882.3419466,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805883.3717263,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805884.4065568,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805885.444347,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805886.4751952,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805887.51012,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3189, 0"
+      ]
+    },
+    {
+      "time": 1796805888.5464628,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3191, 2"
+      ]
+    },
+    {
+      "time": 1796805889.5839436,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3519, 51"
+      ]
+    },
+    {
+      "time": 1796805890.6234066,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3527, 0"
+      ]
+    },
+    {
+      "time": 1796805891.6789737,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3561, 13"
+      ]
+    },
+    {
+      "time": 1796805892.7341247,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3577, 55"
+      ]
+    },
+    {
+      "time": 1796805893.777751,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3577, 60"
+      ]
+    },
+    {
+      "time": 1796805894.8168194,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3707, 91"
+      ]
+    },
+    {
+      "time": 1796805895.8480103,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3709, 83"
+      ]
+    },
+    {
+      "time": 1796805896.8946385,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3847, 81"
+      ]
+    },
+    {
+      "time": 1796805897.933834,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3847, 62"
+      ]
+    },
+    {
+      "time": 1796805898.970669,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3899, 93"
+      ]
+    },
+    {
+      "time": 1796805900.0035858,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3899, 0"
+      ]
+    },
+    {
+      "time": 1796805900.5405655,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3899, 1"
+      ]
+    },
+    {
+      "time": 1796805901.585907,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3903, 57"
+      ]
+    },
+    {
+      "time": 1796805902.6291497,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3903, 64"
+      ]
+    },
+    {
+      "time": 1796805903.6730855,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3903, 46"
+      ]
+    },
+    {
+      "time": 1796805904.732588,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3959, 94"
+      ]
+    },
+    {
+      "time": 1796805905.7671764,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3959, 70"
+      ]
+    },
+    {
+      "time": 1796805906.8146555,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3959, 53"
+      ]
+    },
+    {
+      "time": 1796805907.863781,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 3959, 49"
+      ]
+    },
+    {
+      "time": 1796805908.909569,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 68"
+      ]
+    },
+    {
+      "time": 1796805909.9462736,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 94"
+      ]
+    },
+    {
+      "time": 1796805910.9878993,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 0"
+      ]
+    },
+    {
+      "time": 1796805911.5730395,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 0"
+      ]
+    },
+    {
+      "time": 1796805912.626543,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 42"
+      ]
+    },
+    {
+      "time": 1796805913.6706443,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 58"
+      ]
+    },
+    {
+      "time": 1796805914.733238,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 63"
+      ]
+    },
+    {
+      "time": 1796805915.7830644,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 43"
+      ]
+    },
+    {
+      "time": 1796805916.8291018,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 54"
+      ]
+    },
+    {
+      "time": 1796805917.8922982,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 58"
+      ]
+    },
+    {
+      "time": 1796805918.9467251,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 41"
+      ]
+    },
+    {
+      "time": 1796805919.995971,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4023, 43"
+      ]
+    },
+    {
+      "time": 1796805921.0534286,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 70"
+      ]
+    },
+    {
+      "time": 1796805922.1004558,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 95"
+      ]
+    },
+    {
+      "time": 1796805923.1553254,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 51"
+      ]
+    },
+    {
+      "time": 1796805924.214087,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 44"
+      ]
+    },
+    {
+      "time": 1796805925.27639,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 55"
+      ]
+    },
+    {
+      "time": 1796805926.3294857,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 40"
+      ]
+    },
+    {
+      "time": 1796805927.3871372,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 45"
+      ]
+    },
+    {
+      "time": 1796805928.4427128,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 42"
+      ]
+    },
+    {
+      "time": 1796805929.5015213,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 45"
+      ]
+    },
+    {
+      "time": 1796805930.554525,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 43"
+      ]
+    },
+    {
+      "time": 1796805931.6070864,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 54"
+      ]
+    },
+    {
+      "time": 1796805932.6546626,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 95"
+      ]
+    },
+    {
+      "time": 1796805933.6980956,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 94"
+      ]
+    },
+    {
+      "time": 1796805934.7377706,
+      "rows": [
+        "0, NVIDIA RTX 1000 Ada Generation Laptop GPU, 4131, 0"
+      ]
+    }
+  ],
+  "server_stopped": true,
+  "total_elapsed_s": 85.46,
+  "observed_peak_gpu_memory_mib": 4131,
+  "observed_peak_gpu_utilization_percent": 95,
+  "qualification_scope": "Linux CUDA in Ubuntu container on Docker Desktop / WSL2. No native Linux host NVIDIA driver qualification."
+}
