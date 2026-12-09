@@ -1,6 +1,6 @@
 """Install into an isolated, user-owned directory after hardware approval."""
 from __future__ import annotations
-import argparse,json,os,pathlib,platform,shutil,subprocess,sys,time,urllib.request,uuid
+import argparse,http.client,json,os,pathlib,platform,re,shutil,subprocess,sys,time,urllib.error,urllib.request,uuid
 from .common import REPO,read,write,digest,extract,runtime_env
 from .preflight import inspect,summary
 
@@ -20,11 +20,37 @@ def fetch(item,dest):
         return
     partial=dest.with_name(dest.name+'.part');dest.parent.mkdir(parents=True,exist_ok=True)
     print('Téléchargement :',dest.name,flush=True)
-    with urllib.request.urlopen(item['url'],timeout=120) as response,partial.open('wb') as output:
-        for data in iter(lambda:response.read(4*1024*1024),b''):output.write(data)
-    if item.get('bytes') and partial.stat().st_size!=item['bytes']:raise ValueError('Taille incorrecte : '+dest.name)
-    if digest(partial)!=item['sha256']:raise ValueError('Empreinte incorrecte : '+dest.name)
-    os.replace(partial,dest)
+    expected=item.get('bytes')
+    for attempt in range(4):
+        offset=partial.stat().st_size if partial.exists() else 0
+        if expected and offset>=expected:
+            if offset==expected and digest(partial)==item['sha256']:
+                os.replace(partial,dest);return
+            offset=0  # Incomplete-file debris may be discarded; final files never are.
+        request=urllib.request.Request(item['url'],headers={'Range':f'bytes={offset}-'} if offset else {})
+        try:
+            with urllib.request.urlopen(request,timeout=120) as response:
+                status=response.status
+                if status==206:
+                    match=re.fullmatch(r'bytes (\d+)-(\d+)/(\d+)',response.headers.get('Content-Range',''))
+                    if not match or int(match[1])!=offset or not offset<=int(match[2])<int(match[3]) or (expected and int(match[3])!=expected):
+                        raise ValueError('Reprise HTTP incohérente : '+dest.name)
+                    mode='ab' if offset else 'wb'
+                elif status==200:mode='wb'  # A server ignoring Range sends the full file.
+                else:raise ValueError('Réponse HTTP inattendue : '+str(status))
+                with partial.open(mode) as output:
+                    for data in iter(lambda:response.read(4*1024*1024),b''):output.write(data)
+            size=partial.stat().st_size
+            if expected and size<expected:raise OSError('Transfert interrompu : '+dest.name)
+            if expected and size!=expected:raise ValueError('Taille incorrecte : '+dest.name)
+            if digest(partial)!=item['sha256']:raise ValueError('Empreinte incorrecte : '+dest.name)
+            os.replace(partial,dest);return
+        except (OSError,http.client.IncompleteRead) as exc:
+            if isinstance(exc,urllib.error.HTTPError) and exc.code not in (408,429,500,502,503,504):raise
+            if attempt==3:raise
+            kept=partial.stat().st_size if partial.exists() else 0
+            print(f'Transfert interrompu ; nouvelle tentative {attempt+2}/4 ({kept} octets conservés).',flush=True)
+            time.sleep(min(2**attempt,8))
 def install(args):
     root=pathlib.Path(args.root).expanduser().resolve();report=inspect(root)
     print(summary(report),flush=True)
