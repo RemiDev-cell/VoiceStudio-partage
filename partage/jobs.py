@@ -47,9 +47,9 @@ def render(root,job,voices,folder):
     if not BUSY.acquire(blocking=False):job.update(status='error',error='Une génération est déjà en cours. Réessayer ensuite.');write(folder/'job.json',job);return
     try:
         import numpy as np
-        from .audio import process_segment,pause_after,export_mp3
-        from .dialogue import recipe_for,pause_for,align_levels
-        from .engine_adapter import chunks
+        from .audio import process_voice_segment,pause_after,export_mp3
+        from .dialogue import recipe_for,pause_for,align_levels,calibrated_levels
+        from .text import chunks
         from services.tts_backend import get_engine_instance_for
         backend=get_engine_instance_for('chatterbox-partage');clips=[];parts=[];timeline=[];cursor=0
         job['status']='running'
@@ -59,17 +59,20 @@ def render(root,job,voices,folder):
                 raw=backend.generate_raw(text,ref_audio=voice['styles'][row['style']],language=voice['language'],
                                          seed=int(voice['generation'].get('seed',20261204))+index+subindex)
                 if chunks_audio:chunks_audio.append(np.zeros(4320,dtype=np.float32))
-                chunks_audio.append(process_segment(raw.squeeze().numpy(),24000))
+                chunks_audio.append(process_voice_segment(raw.squeeze().numpy(),voice,row['style'],24000))
             clips.append(np.concatenate(chunks_audio))
             job['progress']=index+1;write(folder/'job.json',job)
         recipe=recipe_for(job['rows'],voices)
         if recipe:
-            clips,balance=align_levels(clips,[row['voice_id'] for row in job['rows']])
+            if recipe['volume_alignment']['method']=='match_to_quietest_integrated_lufs':
+                clips,balance=align_levels(clips,[row['voice_id'] for row in job['rows']])
+            else:balance=calibrated_levels(clips,[row['voice_id'] for row in job['rows']])
             job['dialogue_processing']={'recipe_id':recipe['id'],'recipe_version':recipe['version'],'balance':balance}
         for index,(row,samples) in enumerate(zip(job['rows'],clips)):
             voice=voices[row['voice_id']];parts.append(samples)
             next_style=job['rows'][index+1]['style'] if index+1<len(job['rows']) else None
-            pause=pause_for(recipe,row['style'],next_style) if recipe else pause_after(row['style'],next_style)
+            next_voice_id=job['rows'][index+1]['voice_id'] if index+1<len(job['rows']) else None
+            pause=pause_for(recipe,row['style'],next_style,row['voice_id'],next_voice_id) if recipe else pause_after(row['style'],next_style)
             timeline.append({'voice':voice['name'],'style':row['style'],'start_s':round(cursor/24000,3),'end_s':round((cursor+len(samples))/24000,3),'pause_after_s':pause})
             cursor+=len(samples)
             if pause:parts.append(np.zeros(round(pause*24000),dtype=np.float32));cursor+=round(pause*24000)

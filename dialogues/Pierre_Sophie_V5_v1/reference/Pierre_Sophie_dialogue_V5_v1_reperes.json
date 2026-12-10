@@ -1,0 +1,274 @@
+{
+  "status": "accepted",
+  "duration_s": 42.3,
+  "timeline": [
+    {
+      "index": 1,
+      "speaker": "Pierre",
+      "voice_id": "51a5f653",
+      "source_profile_version": "Pierre_v5",
+      "style": "curieux",
+      "text": "Sophie, tu reconnais cet air ? Il me semble familier, mais je n’arrive pas à retrouver son titre.",
+      "file": "reference_validee/01_Pierre_curieux.wav",
+      "seed": 20261204,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261204
+      },
+      "reference": "voix/Pierre_v5/references/curieux.wav",
+      "reference_sha256": "097ac22138a39f1e4bf5aba13942c882ee5f4ee5c814b1d547a8f89cbe98f4c0",
+      "duration_s": 5.32,
+      "sha256": "a5cb4b02ed8624ae6e23b771200be217b0188cbc3f11e81280b4cf03c60dd132",
+      "voice": "Pierre - fr",
+      "start_s": 0,
+      "end_s": 4.78,
+      "pause_after_s": 0.26
+    },
+    {
+      "index": 2,
+      "speaker": "Sophie",
+      "voice_id": "806f8426",
+      "source_profile_version": "Sophie_v5",
+      "style": "reflexion",
+      "text": "Attends, laisse-moi réfléchir… Je crois que nous l’avons entendu hier, en passant devant le petit café.",
+      "file": "reference_validee/02_Sophie_reflexion.wav",
+      "seed": 20261205,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261205
+      },
+      "reference": "voix/Sophie_v5/references/reflexion.wav",
+      "reference_sha256": "9e570d41cd72f64613d1a04d15520a2e1cf7859f81a9b812c2549d72fe0e61df",
+      "duration_s": 5.64,
+      "sha256": "7c3f373b26dc70fe869155f9a4382cfa04a26121beff5cd249fcbe5bd78242ab",
+      "voice": "Sophie - fr",
+      "start_s": 5.04,
+      "end_s": 10.18,
+      "pause_after_s": 0.22
+    },
+    {
+      "index": 3,
+      "speaker": "Pierre",
+      "voice_id": "51a5f653",
+      "source_profile_version": "Pierre_v5",
+      "style": "reflexion",
+      "text": "Ah oui, près de la rivière. On entendait très bien le piano, pourtant je n’ai vu aucun musicien.",
+      "file": "reference_validee/03_Pierre_reflexion.wav",
+      "seed": 20261206,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261206
+      },
+      "reference": "voix/Pierre_v5/references/reflexion.wav",
+      "reference_sha256": "678116736a0833fbb936a841ca09eb5a60736c9dfdfcda586ed06ad9ca5d1bb3",
+      "duration_s": 5.04,
+      "sha256": "ed1755481cee767b85a5c3a4829a7734338e7df756e8c98cb299f053ef385b36",
+      "voice": "Pierre - fr",
+      "start_s": 10.4,
+      "end_s": 14.91,
+      "pause_after_s": 0.28
+    },
+    {
+      "index": 4,
+      "speaker": "Sophie",
+      "voice_id": "806f8426",
+      "source_profile_version": "Sophie_v5",
+      "style": "curieux",
+      "text": "Alors, d’où venait cette musique ? Peut-être d’une autre salle, ou de la terrasse derrière le café ?",
+      "file": "reference_validee/04_Sophie_curieux.wav",
+      "seed": 20261207,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261207
+      },
+      "reference": "voix/Sophie_v5/references/curieux.wav",
+      "reference_sha256": "18623e57044bd8dc4b3f1684f9c94f8fd6b654d6525d79c1447116bb2a1020b9",
+      "duration_s": 5.64,
+      "sha256": "429c3b5ced4d872742d76eb8ae987a93234404dc16de2ca3f75e2411fa687157",
+      "voice": "Sophie - fr",
+      "start_s": 15.19,
+      "end_s": 20.33,
+      "pause_after_s": 0.22
+    },
+    {
+      "index": 5,
+      "speaker": "Pierre",
+      "voice_id": "51a5f653",
+      "source_profile_version": "Pierre_v5",
+      "style": "satisfaction",
+      "text": "J’ai trouvé ! Une fenêtre était ouverte au premier étage. Le musicien jouait sans doute dans l’appartement au-dessus.",
+      "file": "reference_validee/05_Pierre_satisfaction.wav",
+      "seed": 20261208,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261208
+      },
+      "reference": "voix/Pierre_v5/references/satisfaction.wav",
+      "reference_sha256": "1060a38cf5ef316bbcd345ef770b8548ec914480693afa68b7df35d84e59f383",
+      "duration_s": 6.44,
+      "sha256": "dfde135e176aa79c349e662bd7a9cf13d5c88db9cc24030dba85b20427c5b86c",
+      "voice": "Pierre - fr",
+      "start_s": 20.55,
+      "end_s": 26.49,
+      "pause_after_s": 0.24
+    },
+    {
+      "index": 6,
+      "speaker": "Sophie",
+      "voice_id": "806f8426",
+      "source_profile_version": "Sophie_v5",
+      "style": "satisfaction",
+      "text": "Mais oui ! Cela explique tout. Le son descendait vers la rue, et nous cherchions le piano au mauvais endroit !",
+      "file": "reference_validee/06_Sophie_satisfaction.wav",
+      "seed": 20261209,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261209
+      },
+      "reference": "voix/Sophie_v5/references/satisfaction.wav",
+      "reference_sha256": "51d7f51e4e053a61b074afe353202193de94b1d927197501e1dc6df64e2db9dd",
+      "duration_s": 6.4,
+      "sha256": "1c2aa500278f31f9b4a8be255634a7b7c301a713a50dccb66f581da57b238ee1",
+      "voice": "Sophie - fr",
+      "start_s": 26.73,
+      "end_s": 32.62,
+      "pause_after_s": 0.3
+    },
+    {
+      "index": 7,
+      "speaker": "Pierre",
+      "voice_id": "51a5f653",
+      "source_profile_version": "Pierre_v5",
+      "style": "curieux",
+      "text": "On repasse devant le café demain ? Avec un peu de chance, nous entendrons la suite.",
+      "file": "reference_validee/07_Pierre_curieux.wav",
+      "seed": 20261210,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261210
+      },
+      "reference": "voix/Pierre_v5/references/curieux.wav",
+      "reference_sha256": "097ac22138a39f1e4bf5aba13942c882ee5f4ee5c814b1d547a8f89cbe98f4c0",
+      "duration_s": 4.76,
+      "sha256": "8b6176e60b32af98d5496e92d1473617448efedceacbc70bf99ae2ee8e0f7f43",
+      "voice": "Pierre - fr",
+      "start_s": 32.92,
+      "end_s": 37.19,
+      "pause_after_s": 0.24
+    },
+    {
+      "index": 8,
+      "speaker": "Sophie",
+      "voice_id": "806f8426",
+      "source_profile_version": "Sophie_v5",
+      "style": "satisfaction",
+      "text": "Avec plaisir. Cette fois, nous saurons où regarder… après avoir pris le temps d’écouter !",
+      "file": "reference_validee/08_Sophie_satisfaction.wav",
+      "seed": 20261211,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261211
+      },
+      "reference": "voix/Sophie_v5/references/satisfaction.wav",
+      "reference_sha256": "51d7f51e4e053a61b074afe353202193de94b1d927197501e1dc6df64e2db9dd",
+      "duration_s": 5.36,
+      "sha256": "ed1c10ab13e47eabc76fec0bd7e9493097c673a4608a73cf0115740748a784c2",
+      "voice": "Sophie - fr",
+      "start_s": 37.43,
+      "end_s": 42.3,
+      "pause_after_s": 0
+    }
+  ],
+  "loudness": {
+    "input_i": "-20.55",
+    "input_tp": "-2.94",
+    "input_lra": "1.70",
+    "input_thresh": "-30.96",
+    "output_i": "-20.04",
+    "output_tp": "-2.39",
+    "output_lra": "1.60",
+    "output_thresh": "-30.48",
+    "normalization_type": "dynamic",
+    "target_offset": "0.04"
+  },
+  "decoded_segments": [
+    {
+      "index": 1,
+      "speaker": "Pierre",
+      "style": "curieux",
+      "lufs": -20.45,
+      "true_peak_dbtp": -3.76
+    },
+    {
+      "index": 2,
+      "speaker": "Sophie",
+      "style": "reflexion",
+      "lufs": -20.48,
+      "true_peak_dbtp": -2.94
+    },
+    {
+      "index": 3,
+      "speaker": "Pierre",
+      "style": "reflexion",
+      "lufs": -20.51,
+      "true_peak_dbtp": -2.94
+    },
+    {
+      "index": 4,
+      "speaker": "Sophie",
+      "style": "curieux",
+      "lufs": -20.52,
+      "true_peak_dbtp": -2.95
+    },
+    {
+      "index": 5,
+      "speaker": "Pierre",
+      "style": "satisfaction",
+      "lufs": -20.45,
+      "true_peak_dbtp": -2.94
+    },
+    {
+      "index": 6,
+      "speaker": "Sophie",
+      "style": "satisfaction",
+      "lufs": -20.44,
+      "true_peak_dbtp": -4.04
+    },
+    {
+      "index": 7,
+      "speaker": "Pierre",
+      "style": "curieux",
+      "lufs": -20.44,
+      "true_peak_dbtp": -2.94
+    },
+    {
+      "index": 8,
+      "speaker": "Sophie",
+      "style": "satisfaction",
+      "lufs": -20.45,
+      "true_peak_dbtp": -3.98
+    }
+  ],
+  "speaker_lufs": {
+    "Pierre": -20.55,
+    "Sophie": -20.51
+  },
+  "speaker_lufs_difference": 0.03999999999999915,
+  "segment_lufs_spread": 0.0799999999999983
+}

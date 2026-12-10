@@ -1,0 +1,456 @@
+{
+  "status": "accepted",
+  "duration_s": 53.62,
+  "timeline": [
+    {
+      "index": 1,
+      "style": "curieux",
+      "text": "Une chose m’intrigue. Comment un piano et un violon peuvent-ils jouer la même note, tout en produisant des sons aussi différents ?",
+      "file": "reference_validee/01_curieux.wav",
+      "reference_used": "references/curieux.wav",
+      "seed": 20261204,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261204
+      },
+      "duration_s": 7,
+      "sha256": "dcf62201612d3cb1ab3ed47d62041e23527056b7ea179ed76bcb00c62e36e7b1",
+      "start_s": 0,
+      "end_s": 6.61,
+      "pause_after_s": 0.22,
+      "mastering": {
+        "before": {
+          "input_i": "-24.67",
+          "input_tp": "-7.77",
+          "input_lra": "1.60",
+          "input_thresh": "-34.95",
+          "output_i": "-20.32",
+          "output_tp": "-3.75",
+          "output_lra": "0.90",
+          "output_thresh": "-30.60",
+          "normalization_type": "dynamic",
+          "target_offset": "0.32"
+        },
+        "after": {
+          "input_i": "-20.00",
+          "input_tp": "-3.10",
+          "input_lra": "1.60",
+          "input_thresh": "-30.28",
+          "output_i": "-20.32",
+          "output_tp": "-3.75",
+          "output_lra": "0.90",
+          "output_thresh": "-30.60",
+          "normalization_type": "dynamic",
+          "target_offset": "0.32"
+        },
+        "calibration": [
+          {
+            "gain_db": 4.670000000000002,
+            "lufs": -20,
+            "true_peak_dbtp": -3.1
+          }
+        ],
+        "linear_gain_db": 4.670000000000002,
+        "estimated_peak_reduction_db": 0
+      },
+      "equalization": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          -0.02352838777947643,
+          0.4585109454058297,
+          0.42615194736890577,
+          0.09471089942739908,
+          -0.2699487619553152
+        ],
+        "q": 0.7,
+        "max_response_db": 0.7149051002734162,
+        "partial_matching_strength": 0.6
+      }
+    },
+    {
+      "index": 2,
+      "style": "reflexion",
+      "text": "Essayons de comprendre. La note principale ne représente peut-être qu’une partie du son. Chaque instrument ajoute d’autres vibrations, qui lui donnent sa couleur particulière.",
+      "file": "reference_validee/02_reflexion.wav",
+      "reference_used": "references/reflexion.wav",
+      "seed": 20261205,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.5,
+        "temperature": 0.65,
+        "seed": 20261205
+      },
+      "duration_s": 9.88,
+      "sha256": "46c17d422f843a1deae3b9bf5ad561b97e830fbf2b333359351028d4fc866317",
+      "start_s": 6.83,
+      "end_s": 16.18,
+      "pause_after_s": 0.18,
+      "mastering": {
+        "before": {
+          "input_i": "-24.81",
+          "input_tp": "-7.60",
+          "input_lra": "2.20",
+          "input_thresh": "-35.19",
+          "output_i": "-20.63",
+          "output_tp": "-3.85",
+          "output_lra": "1.10",
+          "output_thresh": "-31.03",
+          "normalization_type": "dynamic",
+          "target_offset": "0.63"
+        },
+        "after": {
+          "input_i": "-20.00",
+          "input_tp": "-2.79",
+          "input_lra": "2.20",
+          "input_thresh": "-30.37",
+          "output_i": "-20.63",
+          "output_tp": "-3.85",
+          "output_lra": "1.10",
+          "output_thresh": "-31.03",
+          "normalization_type": "dynamic",
+          "target_offset": "0.63"
+        },
+        "calibration": [
+          {
+            "gain_db": 4.809999999999999,
+            "lufs": -20,
+            "true_peak_dbtp": -2.79
+          }
+        ],
+        "linear_gain_db": 4.809999999999999,
+        "estimated_peak_reduction_db": 0
+      },
+      "equalization": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 0.7,
+        "max_response_db": 3.857309866213149e-15,
+        "partial_matching_strength": 0.6
+      }
+    },
+    {
+      "index": 3,
+      "style": "satisfaction",
+      "text": "Ah ! Je comprends mieux. C’est cette combinaison qui permet de reconnaître chaque instrument. Avec un exemple concret, cette idée devient beaucoup plus claire.",
+      "file": "reference_validee/03_satisfaction.wav",
+      "reference_used": "references/satisfaction.wav",
+      "seed": 20261206,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261206
+      },
+      "duration_s": 9.44,
+      "sha256": "384376831043fdb169c1e0391900579f37763c524b05dafe721c394960dd688d",
+      "start_s": 16.36,
+      "end_s": 25.77,
+      "pause_after_s": 0.24,
+      "mastering": {
+        "before": {
+          "input_i": "-23.92",
+          "input_tp": "0.20",
+          "input_lra": "4.90",
+          "input_thresh": "-34.47",
+          "output_i": "-21.29",
+          "output_tp": "-1.50",
+          "output_lra": "3.10",
+          "output_thresh": "-31.70",
+          "normalization_type": "dynamic",
+          "target_offset": "1.29"
+        },
+        "after": {
+          "input_i": "-20.05",
+          "input_tp": "-2.47",
+          "input_lra": "5.10",
+          "input_thresh": "-30.60",
+          "output_i": "-21.28",
+          "output_tp": "-3.14",
+          "output_lra": "3.10",
+          "output_thresh": "-31.69",
+          "normalization_type": "dynamic",
+          "target_offset": "1.28"
+        },
+        "calibration": [
+          {
+            "gain_db": 3.9200000000000017,
+            "lufs": -20.05,
+            "true_peak_dbtp": -2.47
+          }
+        ],
+        "linear_gain_db": 3.9200000000000017,
+        "estimated_peak_reduction_db": 6.620000000000002
+      },
+      "equalization": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0.4085996260710364,
+          -0.3438377351147107,
+          -0.6696710821076439,
+          -0.2957230054998273,
+          0.1774165941841705
+        ],
+        "q": 0.7,
+        "max_response_db": 0.8991794308457988,
+        "partial_matching_strength": 0.6
+      }
+    },
+    {
+      "index": 4,
+      "style": "curieux",
+      "text": "Mais alors, une autre question se pose. Si nous pouvons combiner des ondes simples pour construire un son complexe, pouvons-nous aussi faire le chemin inverse ?",
+      "file": "reference_validee/04_curieux.wav",
+      "reference_used": "references/curieux.wav",
+      "seed": 20261207,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261207
+      },
+      "duration_s": 9.2,
+      "sha256": "bd83509a7bc0f8ff28a8658c4ca30f46c7fdc21129140473b9b32cf0d6d913f1",
+      "start_s": 26.01,
+      "end_s": 34.68,
+      "pause_after_s": 0.22,
+      "mastering": {
+        "before": {
+          "input_i": "-24.78",
+          "input_tp": "-6.21",
+          "input_lra": "2.10",
+          "input_thresh": "-35.25",
+          "output_i": "-19.34",
+          "output_tp": "-1.50",
+          "output_lra": "1.90",
+          "output_thresh": "-29.80",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.66"
+        },
+        "after": {
+          "input_i": "-20.03",
+          "input_tp": "-2.50",
+          "input_lra": "2.10",
+          "input_thresh": "-30.49",
+          "output_i": "-19.28",
+          "output_tp": "-1.50",
+          "output_lra": "1.80",
+          "output_thresh": "-29.74",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.72"
+        },
+        "calibration": [
+          {
+            "gain_db": 4.780000000000001,
+            "lufs": -20.03,
+            "true_peak_dbtp": -2.5
+          }
+        ],
+        "linear_gain_db": 4.780000000000001,
+        "estimated_peak_reduction_db": 1.0700000000000012
+      },
+      "equalization": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          -0.02352838777947643,
+          0.4585109454058297,
+          0.42615194736890577,
+          0.09471089942739908,
+          -0.2699487619553152
+        ],
+        "q": 0.7,
+        "max_response_db": 0.7149051002734162,
+        "partial_matching_strength": 0.6
+      }
+    },
+    {
+      "index": 5,
+      "style": "reflexion",
+      "text": "Nous pourrions sans doute comparer ce son à différentes oscillations régulières. Certaines contribueraient beaucoup, et d’autres très peu. Ce serait une façon d’en découvrir les ingrédients.",
+      "file": "reference_validee/05_reflexion.wav",
+      "reference_used": "references/reflexion.wav",
+      "seed": 20261208,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261208
+      },
+      "duration_s": 9.8,
+      "sha256": "637bae9d710bdf55a7315feda496d00bda66ec3d231ed10e1614f595e2f54880",
+      "start_s": 34.9,
+      "end_s": 44.14,
+      "pause_after_s": 0.18,
+      "mastering": {
+        "before": {
+          "input_i": "-24.51",
+          "input_tp": "-8.74",
+          "input_lra": "2.30",
+          "input_thresh": "-34.78",
+          "output_i": "-20.31",
+          "output_tp": "-5.12",
+          "output_lra": "1.90",
+          "output_thresh": "-30.62",
+          "normalization_type": "dynamic",
+          "target_offset": "0.31"
+        },
+        "after": {
+          "input_i": "-19.99",
+          "input_tp": "-4.23",
+          "input_lra": "2.30",
+          "input_thresh": "-30.26",
+          "output_i": "-20.31",
+          "output_tp": "-5.12",
+          "output_lra": "1.90",
+          "output_thresh": "-30.62",
+          "normalization_type": "dynamic",
+          "target_offset": "0.31"
+        },
+        "calibration": [
+          {
+            "gain_db": 4.510000000000002,
+            "lufs": -19.99,
+            "true_peak_dbtp": -4.23
+          }
+        ],
+        "linear_gain_db": 4.510000000000002,
+        "estimated_peak_reduction_db": 0
+      },
+      "equalization": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 0.7,
+        "max_response_db": 3.857309866213149e-15,
+        "partial_matching_strength": 0.6
+      }
+    },
+    {
+      "index": 6,
+      "style": "satisfaction",
+      "text": "Oui, tout se tient maintenant. Nous pouvons analyser un son pour comprendre sa composition. J’aime ce lien entre la musique, les mathématiques et notre expérience quotidienne.",
+      "file": "reference_validee/06_satisfaction.wav",
+      "reference_used": "references/satisfaction.wav",
+      "seed": 20261209,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261209
+      },
+      "duration_s": 9.8,
+      "sha256": "365e539df1b2e76cc9cca504fde17987b4dcb2126784bd5ce24a1fd3cbef2b1f",
+      "start_s": 44.32,
+      "end_s": 53.62,
+      "pause_after_s": 0,
+      "mastering": {
+        "before": {
+          "input_i": "-24.86",
+          "input_tp": "-7.93",
+          "input_lra": "1.60",
+          "input_thresh": "-34.97",
+          "output_i": "-20.30",
+          "output_tp": "-3.48",
+          "output_lra": "1.20",
+          "output_thresh": "-30.44",
+          "normalization_type": "dynamic",
+          "target_offset": "0.30"
+        },
+        "after": {
+          "input_i": "-20.01",
+          "input_tp": "-3.08",
+          "input_lra": "1.60",
+          "input_thresh": "-30.12",
+          "output_i": "-20.29",
+          "output_tp": "-3.47",
+          "output_lra": "1.20",
+          "output_thresh": "-30.43",
+          "normalization_type": "dynamic",
+          "target_offset": "0.29"
+        },
+        "calibration": [
+          {
+            "gain_db": 4.859999999999999,
+            "lufs": -20.01,
+            "true_peak_dbtp": -3.08
+          }
+        ],
+        "linear_gain_db": 4.859999999999999,
+        "estimated_peak_reduction_db": 0
+      },
+      "equalization": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0.4085996260710364,
+          -0.3438377351147107,
+          -0.6696710821076439,
+          -0.2957230054998273,
+          0.1774165941841705
+        ],
+        "q": 0.7,
+        "max_response_db": 0.8991794308457988,
+        "partial_matching_strength": 0.6
+      }
+    }
+  ],
+  "loudness": {
+    "input_i": "-20.37",
+    "input_tp": "-2.93",
+    "input_lra": "3.50",
+    "input_thresh": "-30.76",
+    "output_i": "-20.20",
+    "output_tp": "-2.80",
+    "output_lra": "3.20",
+    "output_thresh": "-30.62",
+    "normalization_type": "dynamic",
+    "target_offset": "0.20"
+  }
+}

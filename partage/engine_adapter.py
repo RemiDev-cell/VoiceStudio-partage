@@ -26,13 +26,15 @@ class SharedBackend(SubprocessBackend):
     def generate_raw(self,text,**kwargs):return super().generate(text,**kwargs)
     def generate(self,text,**kwargs):
         import torch
-        from .audio import process_segment
-        reference_settings(pathlib.Path(os.environ['VOICE_SHARED_ROOT']),kwargs['ref_audio'])
+        from .audio import process_voice_segment
+        voice=reference_settings(pathlib.Path(os.environ['VOICE_SHARED_ROOT']),kwargs['ref_audio'])
+        reference=pathlib.Path(kwargs['ref_audio']).resolve()
+        style=next((key for key,path in voice['styles'].items() if pathlib.Path(path).resolve()==reference),voice['default_style'])
         output=[]
         for index,chunk in enumerate(chunks(text)):
             parameters=dict(kwargs)
             if parameters.get('seed') is not None:parameters['seed']=int(parameters['seed'])+index
             audio=self.generate_raw(chunk,**parameters).squeeze().numpy()
             if output:output.append(torch.zeros(4320))
-            output.append(torch.from_numpy(process_segment(audio,24000)))
+            output.append(torch.from_numpy(process_voice_segment(audio,voice,style,24000)))
         return torch.cat(output).unsqueeze(0)

@@ -1,0 +1,17 @@
+{
+  "id": "806f8426",
+  "name": "Sophie - fr",
+  "kind": "clone",
+  "language": "French",
+  "ref_audio_path": "806f8426.wav",
+  "ref_text": "",
+  "instruct": "",
+  "seed": 20261204,
+  "is_locked": 0,
+  "locked_audio_path": "",
+  "description": "Profil français partagé, V5 validée à l’écoute le 10 décembre 2026.",
+  "verified_own_voice": 0,
+  "consent_text": "",
+  "consent_audio_path": "",
+  "consent_recorded_at": null
+}

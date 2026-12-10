@@ -30,6 +30,12 @@ def process_segment(samples,sr=24000):
 def pause_after(style,next_style):
     if next_style is None:return 0
     return {('curieux','reflexion'):.22,('reflexion','satisfaction'):.18,('satisfaction','curieux'):.24}.get((style,next_style),.22)
+
+def process_voice_segment(samples,voice,style,sr=24000):
+    settings=voice.get('postprocessing')
+    if not settings:return process_segment(samples,sr)
+    from .voice_processing import process_expressive_segment
+    return process_expressive_segment(samples,settings,style,sr)
 def export_mp3(samples,target,sr=24000):
     target=pathlib.Path(target)
     if target.exists():raise FileExistsError('Cet export existe déjà : choisir un autre nom')

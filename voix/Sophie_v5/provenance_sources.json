@@ -1,0 +1,42 @@
+{
+  "provided_by": "Propriétaire du projet",
+  "source_kind": "Cinq fichiers audio français fournis pour ce personnage ; procédé de création initial et licence des enregistrements non documentés.",
+  "source_count": 5,
+  "reference_count": 8,
+  "sources": [
+    {
+      "file": "sources_integrales/1.wav",
+      "sha256": "d1ceceb7aed37323c8b15ad058964164c59c6906a2af04a0eedff0bd22ab574a",
+      "script": "[curious] Pourquoi reconnaît-on immédiatement une voix familière, même au téléphone ? Qu’est-ce qui nous permet de la distinguer parmi toutes les autres ? [thoughtful] La hauteur ne suffit sûrement pas. Il doit aussi y avoir le rythme, les petites pauses et la manière de prononcer certains mots."
+    },
+    {
+      "file": "sources_integrales/2.wav",
+      "sha256": "f6bd67b4b1ea0710b0a8f98626eb4a0ab9ee8590b8bccd0678ceee9aa8952bfb",
+      "script": "[confused] Attends, quelque chose ne va pas. Nous avions douze places, et maintenant tu m’annonces qu’il en manque deux ? [hesitant] J’ai peut-être compté une rangée deux fois… [sighs] Oui, voilà mon erreur. Reprenons tranquillement depuis le début, ce sera plus simple."
+    },
+    {
+      "file": "sources_integrales/3.wav",
+      "sha256": "fa8631eeceb36f1fa5e40bf8bd71e95f87bc09e91a648743657cfea1d685a6b6",
+      "script": "[surprised] Oh ! La lumière traverse la goutte et se sépare en plusieurs couleurs ! [excited] Regarde, on distingue même le violet, juste au bord ! [happy] Cette fois, je comprends comment apparaît un arc-en-ciel. Avec une expérience aussi simple, tout devient beaucoup plus clair."
+    },
+    {
+      "file": "sources_integrales/4.wav",
+      "sha256": "351a10afc60f8851d4b440f839ecc7920e3cece2fb0fcbae99590b802614c187",
+      "script": "Nous avons encore quelques minutes avant de partir. Le chemin longe la rivière, puis traverse le village. [thoughtful] En passant par le petit pont, nous éviterions sans doute la circulation… [hesitant] À moins qu’il soit toujours fermé pour les travaux. Je vais vérifier avant de choisir."
+    },
+    {
+      "file": "sources_integrales/5.wav",
+      "sha256": "e4a55e51a14f921e8cb320ec4ec09c5f7e72d92ddc2dd0d72db95e6194d1ff16",
+      "script": "[laughs] Tu avais caché les biscuits derrière le dictionnaire ? Voilà donc pourquoi tu proposais toujours de chercher les mots ! [playfully] Quelle remarquable passion pour la langue française… [happy] Allez, prépare le thé. Cette découverte mérite bien une petite pause ensemble."
+    }
+  ],
+  "user_authorization": "Le dialogue me convient. Valide Pierre - fr et Sophie - fr avec les réglages V5 et prépare leur intégration à la version partagée, sans publier ni modifier mon installation personnelle.",
+  "recording_license": "Non spécifiée ; aucune licence libre attribuée aux enregistrements.",
+  "public_distribution_rights": "Publication sur le dépôt GitHub public explicitement demandée et autorisée par le propriétaire du projet le 10 décembre 2026. La licence initiale des enregistrements et le service de création ne sont pas communiqués ; aucune licence libre supplémentaire n’est attribuée.",
+  "personal_profiles_included": false,
+  "publication_authorization": {
+    "date": "2026-12-10",
+    "scope": "Publication des profils, références, sources, réglages et audios dans VoiceStudio-partage, dépôt public.",
+    "user_request": "Je veux que ces deux profils de voix figurent à la fois sur mon instance locale, mais également sur la distribution qui se trouve sur GitHub, que tu mets toi à jour et tu ajoutes donc ces personnages et cette langue supplémentaire."
+  }
+}

@@ -15,6 +15,9 @@ def generation_settings(voice,text,reference,seed=None):
     for rule in rules:
         if rule['language']!=voice['language'] or rule['style'] not in styles:continue
         if _text(rule['text'])!=_text(text):continue
+        if rule.get('reference_sha256'):
+            from .common import digest
+            if digest(ref)!=rule['reference_sha256']:continue
         override=rule['generation']
         if set(override)-{'exaggeration','cfg_weight','temperature','seed'}:
             raise ValueError('Paramètre de correction vocale non pris en charge')

@@ -28,5 +28,6 @@ write(root/'diagnostic.json',{'qualification':'CI imports only; no model synthes
 run([python_in(root/'envs/backend'),'-m','partage.manage','--root',root,'import'])
 run([python_in(root/'envs/engine'),'-m','partage.worker','--check','--root',root])
 run([python_in(root/'envs/backend'),REPO/'installer/ci_api.py'])
+run([python_in(root/'envs/backend'),'-m','unittest','discover','-s','tests','-p','test_french_processing.py','-v'])
 driver=subprocess.check_output([uv,'python','find','--managed-python',d['python']],env=env,text=True).strip()
 run([driver,REPO/'installer/ci_launcher.py','--root',root,*(['--linux-shell'] if platform.system()=='Linux' else [])])

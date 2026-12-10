@@ -1,0 +1,98 @@
+[
+  {
+    "index": 1,
+    "style": "curieux",
+    "text": "Une chose m’intrigue. Comment un piano et un violon peuvent-ils jouer la même note, tout en produisant des sons aussi différents ?",
+    "file": "reference_validee/01_curieux.wav",
+    "reference_used": "references/curieux.wav",
+    "seed": 20261204,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "duration_s": 7,
+    "sha256": "dcf62201612d3cb1ab3ed47d62041e23527056b7ea179ed76bcb00c62e36e7b1"
+  },
+  {
+    "index": 2,
+    "style": "reflexion",
+    "text": "Essayons de comprendre. La note principale ne représente peut-être qu’une partie du son. Chaque instrument ajoute d’autres vibrations, qui lui donnent sa couleur particulière.",
+    "file": "reference_validee/02_reflexion.wav",
+    "reference_used": "references/reflexion.wav",
+    "seed": 20261205,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.5,
+      "temperature": 0.65,
+      "seed": 20261205
+    },
+    "duration_s": 9.88,
+    "sha256": "46c17d422f843a1deae3b9bf5ad561b97e830fbf2b333359351028d4fc866317"
+  },
+  {
+    "index": 3,
+    "style": "satisfaction",
+    "text": "Ah ! Je comprends mieux. C’est cette combinaison qui permet de reconnaître chaque instrument. Avec un exemple concret, cette idée devient beaucoup plus claire.",
+    "file": "reference_validee/03_satisfaction.wav",
+    "reference_used": "references/satisfaction.wav",
+    "seed": 20261206,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261206
+    },
+    "duration_s": 9.44,
+    "sha256": "384376831043fdb169c1e0391900579f37763c524b05dafe721c394960dd688d"
+  },
+  {
+    "index": 4,
+    "style": "curieux",
+    "text": "Mais alors, une autre question se pose. Si nous pouvons combiner des ondes simples pour construire un son complexe, pouvons-nous aussi faire le chemin inverse ?",
+    "file": "reference_validee/04_curieux.wav",
+    "reference_used": "references/curieux.wav",
+    "seed": 20261207,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261207
+    },
+    "duration_s": 9.2,
+    "sha256": "bd83509a7bc0f8ff28a8658c4ca30f46c7fdc21129140473b9b32cf0d6d913f1"
+  },
+  {
+    "index": 5,
+    "style": "reflexion",
+    "text": "Nous pourrions sans doute comparer ce son à différentes oscillations régulières. Certaines contribueraient beaucoup, et d’autres très peu. Ce serait une façon d’en découvrir les ingrédients.",
+    "file": "reference_validee/05_reflexion.wav",
+    "reference_used": "references/reflexion.wav",
+    "seed": 20261208,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261208
+    },
+    "duration_s": 9.8,
+    "sha256": "637bae9d710bdf55a7315feda496d00bda66ec3d231ed10e1614f595e2f54880"
+  },
+  {
+    "index": 6,
+    "style": "satisfaction",
+    "text": "Oui, tout se tient maintenant. Nous pouvons analyser un son pour comprendre sa composition. J’aime ce lien entre la musique, les mathématiques et notre expérience quotidienne.",
+    "file": "reference_validee/06_satisfaction.wav",
+    "reference_used": "references/satisfaction.wav",
+    "seed": 20261209,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261209
+    },
+    "duration_s": 9.8,
+    "sha256": "365e539df1b2e76cc9cca504fde17987b4dcb2126784bd5ce24a1fd3cbef2b1f"
+  }
+]

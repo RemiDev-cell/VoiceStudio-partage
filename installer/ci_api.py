@@ -21,6 +21,7 @@ with TestClient(partage.app.app,base_url='http://127.0.0.1:3916') as client:
         assert set(actual[key]['styles'])==set(voice['styles'])
         assert imported[key]['generation']==voice['generation']
         assert imported[key].get('generation_overrides',[])==voice.get('generation_overrides',[])
+        assert imported[key].get('postprocessing')==voice.get('postprocessing')
     assert client.get('/partage').status_code==200
     assert client.get('/').status_code==200
     print('All bundled profiles, references and corrected generation settings imported:',len(expected),flush=True)

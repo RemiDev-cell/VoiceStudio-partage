@@ -1,6 +1,14 @@
 # Qualification de la distribution
 
-État au 9 décembre 2026.
+État au 10 décembre 2026 ; les preuves historiques datées restent inchangées.
+
+## Voix françaises V5 — mise à jour rc.4
+
+Rémi a accepté Pierre - fr, Sophie - fr, les réglages V5 et le dialogue de 42,3 secondes le 10 décembre 2026. Les identifiants `51a5f653` et `806f8426`, les huit références par voix, les sources intégrales, les prises brutes et les MP3/TXT de référence sont conservés. Les trois intentions éprouvées sont curiosité, réflexion et satisfaction. La V4 à identité neutre fixe est écartée pour manque d’expressivité.
+
+Le traitement V5 est préparé pour le rendu de l’application : corrections spectrales légères par voix/intention et niveau recalculé par réplique. Les tests locaux vérifient ce chemin sur les huit prises du dialogue accepté et préservent les branches audio des six profils antérieurs. La recette française reste indépendante de Luis–Alicia. Les droits non documentés des enregistrements sont décrits dans `LICENSES.md`.
+
+Le propriétaire a ensuite demandé explicitement leur ajout à son instance locale et la publication GitHub. La rc.4 ajoute ces profils et conserve les versions précédentes. Les notes de publication identifient le commit exact et sa CI ; une configuration de workflow seule ne prouve pas sa réussite. Les qualifications Mac/MPS, Linux/CPU et Linux/NVIDIA historiques ne sont pas étendues par les nouveaux tests de traitement local.
 
 ## Dialogues Luis–Alicia
 

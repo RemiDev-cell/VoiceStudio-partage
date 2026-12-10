@@ -1,0 +1,345 @@
+{
+  "schema": "voicestudio-portable-reference-library/v1",
+  "name": "Sophie - fr",
+  "profile_file": "profil_Sophie.json",
+  "language_id": "fr",
+  "locale": "fr-FR",
+  "gender": "female",
+  "target_accent": "Français natif demandé ; rendu V5 accepté à l’écoute par le propriétaire du projet.",
+  "status": "accepted_for_future_shared_instance",
+  "engine": "chatterbox-local",
+  "model_family": "ChatterboxMultilingualTTS",
+  "model_variant": "v3",
+  "default_style": "neutre",
+  "generation": {
+    "exaggeration": 0.4,
+    "cfg_weight": 0.35,
+    "temperature": 0.65,
+    "seed": 20261204
+  },
+  "styles": [
+    {
+      "style": "neutre",
+      "index": 1,
+      "reference": "references/neutre.wav",
+      "source_file": "01_neutre.wav",
+      "source_sha256": "8ed06f4a63a9fd68d013eb7915eecd4becf9f7d2a5ca0b5df1ff012f06bd4a9d",
+      "reference_sha256": "7f56dd3551cbee38141c0ba944570875af3eb968a5ec47ae43d17e2814b52831",
+      "source_duration_s": 5.795,
+      "reference_duration_s": 5.62,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -1.9331869788808294,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "4.wav",
+        "start_s": 0,
+        "end_s": 5.795,
+        "text": "Nous avons encore quelques minutes avant de partir. Le chemin longe la rivière, puis traverse le village.",
+        "tags": [],
+        "origin_source_sha256": "351a10afc60f8851d4b440f839ecc7920e3cece2fb0fcbae99590b802614c187",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "start_20ms_rms": 0.0008001442765817046,
+        "end_20ms_rms": 0.000050636423111427575
+      }
+    },
+    {
+      "style": "curieux",
+      "index": 2,
+      "reference": "references/curieux.wav",
+      "source_file": "02_curieux.wav",
+      "source_sha256": "66243de3d7f6380b274e0448c4c58caf7faffbe9464829e4840698dc82632aff",
+      "reference_sha256": "18623e57044bd8dc4b3f1684f9c94f8fd6b654d6525d79c1447116bb2a1020b9",
+      "source_duration_s": 7.12,
+      "reference_duration_s": 6.96,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -0.9525438639190049,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "1.wav",
+        "start_s": 0,
+        "end_s": 7.12,
+        "text": "Pourquoi reconnaît-on immédiatement une voix familière, même au téléphone ? Qu’est-ce qui nous permet de la distinguer parmi toutes les autres ?",
+        "tags": [
+          "curious"
+        ],
+        "origin_source_sha256": "d1ceceb7aed37323c8b15ad058964164c59c6906a2af04a0eedff0bd22ab574a",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "start_20ms_rms": 0.000060098129324615,
+        "end_20ms_rms": 0.00004532913226285018
+      }
+    },
+    {
+      "style": "reflexion",
+      "index": 3,
+      "reference": "references/reflexion.wav",
+      "source_file": "03_reflexion.wav",
+      "source_sha256": "fa7608ef7bbf673281c62f3afcd3f52c9942de72d3552698c0d4690d82a7b335",
+      "reference_sha256": "9e570d41cd72f64613d1a04d15520a2e1cf7859f81a9b812c2549d72fe0e61df",
+      "source_duration_s": 7.36,
+      "reference_duration_s": 7.14,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0.1,
+      "gain_db": -0.6844402465698413,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "1.wav",
+        "start_s": 7.12,
+        "end_s": 14.48,
+        "text": "La hauteur ne suffit sûrement pas. Il doit aussi y avoir le rythme, les petites pauses et la manière de prononcer certains mots.",
+        "tags": [
+          "thoughtful"
+        ],
+        "origin_source_sha256": "d1ceceb7aed37323c8b15ad058964164c59c6906a2af04a0eedff0bd22ab574a",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "start_20ms_rms": 0.000048842030082596466,
+        "end_20ms_rms": 0.000042932999349432066
+      }
+    },
+    {
+      "style": "surprise",
+      "index": 4,
+      "reference": "references/surprise.wav",
+      "source_file": "04_surprise.wav",
+      "source_sha256": "ca7b09611503e0c7eb336193decb5a7b04efa05869f85537750b837c84e408cf",
+      "reference_sha256": "18aeabcb089a80840ff5a4cac66697fcbc5e3b0e1eeddccea635aaa45737339c",
+      "source_duration_s": 6.92,
+      "reference_duration_s": 6.82,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -3.3490546967085075,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "3.wav",
+        "start_s": 0,
+        "end_s": 6.92,
+        "text": "Oh ! La lumière traverse la goutte et se sépare en plusieurs couleurs ! Regarde, on distingue même le violet, juste au bord !",
+        "tags": [
+          "surprised",
+          "excited"
+        ],
+        "origin_source_sha256": "fa8631eeceb36f1fa5e40bf8bd71e95f87bc09e91a648743657cfea1d685a6b6",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "start_20ms_rms": 0.0000641428996459581,
+        "end_20ms_rms": 0.00004497461850405671
+      }
+    },
+    {
+      "style": "confusion",
+      "index": 5,
+      "reference": "references/confusion.wav",
+      "source_file": "05_confusion.wav",
+      "source_sha256": "71ddee8c357c1fa6dc77e6db9037a99dc4a5bf6ca327119645e78e0e3a24a845",
+      "reference_sha256": "d89ff91f45eb1dee764433bfd37f1463cf21dc2025a29f787bff88121db3e82d",
+      "source_duration_s": 5.715,
+      "reference_duration_s": 5.54,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -0.8888641817614948,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "2.wav",
+        "start_s": 0,
+        "end_s": 5.715,
+        "text": "Attends, quelque chose ne va pas. Nous avions douze places, et maintenant tu m’annonces qu’il en manque deux ?",
+        "tags": [
+          "confused"
+        ],
+        "origin_source_sha256": "f6bd67b4b1ea0710b0a8f98626eb4a0ab9ee8590b8bccd0678ceee9aa8952bfb",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "start_20ms_rms": 0.000059047768445452675,
+        "end_20ms_rms": 0.00005227666406426579
+      }
+    },
+    {
+      "style": "correction",
+      "index": 6,
+      "reference": "references/correction.wav",
+      "source_file": "06_correction.wav",
+      "source_sha256": "419d470efff37f51eed6dacd565ada889bd8392931405077b0b55ca576e6878c",
+      "reference_sha256": "2d78f603227f4ac6a150147d28240904265f18089ad99efc72ce3660d9d49685",
+      "source_duration_s": 8.365,
+      "reference_duration_s": 8.14,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0.16,
+      "gain_db": 0.2610168396204294,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "2.wav",
+        "start_s": 5.715,
+        "end_s": 14.08,
+        "text": "J’ai peut-être compté une rangée deux fois… Oui, voilà mon erreur. Reprenons tranquillement depuis le début, ce sera plus simple.",
+        "tags": [
+          "hesitant",
+          "sighs"
+        ],
+        "origin_source_sha256": "f6bd67b4b1ea0710b0a8f98626eb4a0ab9ee8590b8bccd0678ceee9aa8952bfb",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "start_20ms_rms": 0.000051829370931955054,
+        "end_20ms_rms": 0.00005532407158170827
+      }
+    },
+    {
+      "style": "satisfaction",
+      "index": 7,
+      "reference": "references/satisfaction.wav",
+      "source_file": "07_satisfaction.wav",
+      "source_sha256": "c85f746754e71863e642e52d5eb9e1596f57abb554b6db9f2561a80f0f6ab83f",
+      "reference_sha256": "51d7f51e4e053a61b074afe353202193de94b1d927197501e1dc6df64e2db9dd",
+      "source_duration_s": 6.92,
+      "reference_duration_s": 6.74,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0.12,
+      "gain_db": -1.475693227931763,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "3.wav",
+        "start_s": 6.92,
+        "end_s": 13.84,
+        "text": "Cette fois, je comprends comment apparaît un arc-en-ciel. Avec une expérience aussi simple, tout devient beaucoup plus clair.",
+        "tags": [
+          "happy"
+        ],
+        "origin_source_sha256": "fa8631eeceb36f1fa5e40bf8bd71e95f87bc09e91a648743657cfea1d685a6b6",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "start_20ms_rms": 0.0000505021343997214,
+        "end_20ms_rms": 0.000034585653338581324
+      }
+    },
+    {
+      "style": "amusement",
+      "index": 8,
+      "reference": "references/amusement.wav",
+      "source_file": "08_amusement.wav",
+      "source_sha256": "39039fd883ec4c1e9b0f748455af842f663245467b00759ed2497c15b2292f26",
+      "reference_sha256": "66e8271129098d831de50fc244cbb275ad1e41b596465f1647d8c55a59ae66ab",
+      "source_duration_s": 9.585,
+      "reference_duration_s": 9.5,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -0.9209473685904448,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "5.wav",
+        "start_s": 0,
+        "end_s": 9.585,
+        "text": "Tu avais caché les biscuits derrière le dictionnaire ? Voilà donc pourquoi tu proposais toujours de chercher les mots ! Quelle remarquable passion pour la langue française…",
+        "tags": [
+          "laughs",
+          "playfully"
+        ],
+        "origin_source_sha256": "e4a55e51a14f921e8cb320ec4ec09c5f7e72d92ddc2dd0d72db95e6194d1ff16",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "start_20ms_rms": 0.000060963586292928085,
+        "end_20ms_rms": 0.000043838601413881406
+      }
+    }
+  ],
+  "generation_overrides": [
+    {
+      "id": "sophie-fr-draft-reflexion-guidance-comparison",
+      "language": "fr",
+      "style": "reflexion",
+      "text": "Essayons de comprendre. La note principale ne représente peut-être qu’une partie du son. Chaque instrument ajoute d’autres vibrations, qui lui donnent sa couleur particulière.",
+      "reference_sha256": "9e570d41cd72f64613d1a04d15520a2e1cf7859f81a9b812c2549d72fe0e61df",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.5,
+        "temperature": 0.65,
+        "seed": 20261205
+      },
+      "status": "awaiting_listening_validation"
+    }
+  ],
+  "postprocessing": {
+    "schema": "voicestudio-expressive-postprocessing/v1",
+    "target_segment_lufs": -20,
+    "peak_limiter_dbfs": -2.5,
+    "limiter_attack_ms": 5,
+    "limiter_release_ms": 100,
+    "oversampling_factor": 4,
+    "calibration_tolerance_lu": 0.2,
+    "equalization_by_style": {
+      "curieux": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          -0.02352838777947643,
+          0.4585109454058297,
+          0.42615194736890577,
+          0.09471089942739908,
+          -0.2699487619553152
+        ],
+        "q": 0.7,
+        "max_response_db": 0.7149051002734162,
+        "partial_matching_strength": 0.6
+      },
+      "reflexion": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "q": 0.7,
+        "max_response_db": 3.857309866213149e-15,
+        "partial_matching_strength": 0.6
+      },
+      "satisfaction": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0.4085996260710364,
+          -0.3438377351147107,
+          -0.6696710821076439,
+          -0.2957230054998273,
+          0.1774165941841705
+        ],
+        "q": 0.7,
+        "max_response_db": 0.8991794308457988,
+        "partial_matching_strength": 0.6
+      }
+    },
+    "missing_style_equalization": "none",
+    "keep_margin_ms": 60,
+    "edge_fade_ms": 4,
+    "frame_ms": 10,
+    "rms_threshold": 0.00316,
+    "pitch_shift": false,
+    "formant_warp": false,
+    "tempo_change": false,
+    "denoising": false,
+    "ambience_added": false,
+    "recalculate_gain_for_each_new_text": true
+  },
+  "accepted_on": "2026-12-10",
+  "validation_scope": "Profil V5 et réglages acceptés après écoute du dialogue Pierre–Sophie ; curiosité, réflexion et satisfaction éprouvées. Cinq autres références conservées.",
+  "provenance_file": "provenance_sources.json"
+}

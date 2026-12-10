@@ -103,19 +103,45 @@
       "slug": "Marco",
       "profile_file": "profil_Marco.json",
       "expressions_file": "Marco_expressions.json"
+    },
+    {
+      "id": "51a5f653",
+      "name": "Pierre - fr",
+      "language": "fr",
+      "locale": "fr-FR",
+      "gender": "male",
+      "version": 5,
+      "status": "accepted",
+      "path": "voix/Pierre_v5",
+      "settings": "voix/Pierre_v5/reglages_valides.json",
+      "audition": "voix/Pierre_v5/essai/Pierre_essai_v5.mp3",
+      "slug": "Pierre",
+      "profile_file": "profil_Pierre.json",
+      "expressions_file": "Pierre_expressions.json",
+      "aliases": [
+        "Pierre"
+      ]
+    },
+    {
+      "id": "806f8426",
+      "name": "Sophie - fr",
+      "language": "fr",
+      "locale": "fr-FR",
+      "gender": "female",
+      "version": 5,
+      "status": "accepted",
+      "path": "voix/Sophie_v5",
+      "settings": "voix/Sophie_v5/reglages_valides.json",
+      "audition": "voix/Sophie_v5/essai/Sophie_essai_v5.mp3",
+      "slug": "Sophie",
+      "profile_file": "profil_Sophie.json",
+      "expressions_file": "Sophie_expressions.json",
+      "aliases": [
+        "Sophie"
+      ]
     }
   ],
   "pending": [
-    {
-      "language": "fr",
-      "gender": "male",
-      "status": "awaiting_user_samples"
-    },
-    {
-      "language": "fr",
-      "gender": "female",
-      "status": "awaiting_user_samples"
-    },
     {
       "language": "de",
       "gender": "male",

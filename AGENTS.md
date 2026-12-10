@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt public contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et six voix validées : Lucy - eng, John - eng, Luis - esp, Alicia - esp (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées). Les huit autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
+Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt public contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et huit voix validées : Lucy - eng, John - eng, Luis - esp, Alicia - esp (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées), Pierre - fr et Sophie - fr (français, V5). Les six autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
 
 ## Sources de référence
 
@@ -77,3 +77,11 @@ La reprise des modèles dans `partage/install.py` conserve les fragments `.part`
 ## Noms des profils anglais
 
 `f121b871` porte le nom `John - eng` et `8fa0d721` le nom `Lucy - eng`. Conserver les anciens noms avec `(eng)` et les prénoms seuls comme alias d’import, les identifiants, les fichiers et tous les réglages validés. La migration des anciens noms suit le même mécanisme que pour les profils espagnols.
+
+## Français V5 — rc.4 du 10 décembre 2026
+
+Pierre - fr (`51a5f653`) et Sophie - fr (`806f8426`) sont acceptés par Rémi avec les réglages V5 et leur dialogue de 42,3 secondes. Conserver `voix/Pierre_v5`, `voix/Sophie_v5` et `dialogues/Pierre_Sophie_V5_v1`. La publication de la rc.4 avec huit voix est explicitement demandée le 10 décembre 2026, ainsi que l’ajout ciblé des deux profils dans l’instance locale du propriétaire. Conserver les archives rc.1 à rc.3 ; les autres profils locaux restent inchangés.
+
+Préserver les références expressives originales et le post-traitement V5 dans `partage/voice_processing.py`, relayé par le catalogue, les jobs et le backend. Les gains sont recalculés pour les nouveaux textes ; les égalisations légères par intention sont conservées. Ne pas reprendre le conditionnement neutre fixe de la V4, rejetée pour manque d’expressivité. Le guidage 0,5 de Sophie concerne une seule phrase et sa référence exacte, pas les autres textes. La recette française est sélectionnée par les deux identifiants en français ; ne pas modifier la recette espagnole.
+
+Les tests `test_french_processing.py` vérifient le catalogue, le réimport, les exceptions et le rejeu réel du dialogue accepté dans le chemin de rendu partagé, à partir de ses prises brutes. Sans dépendances audio, seuls les tests DSP sont ignorés ; `installer/ci_smoke.py` les exécute après installation du backend. Une preuve locale de traitement ne qualifie pas de nouvelles synthèses sur Mac ou Linux. La demande explicite de publication publique est enregistrée dans les provenances des sources. Le service de création et la licence d’origine restent non communiqués ; aucune licence libre des enregistrements n’est inventée.

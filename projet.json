@@ -63,18 +63,19 @@
     "Luis - esp",
     "Alicia - esp",
     "Violetta - it",
-    "Marco - it"
+    "Marco - it",
+    "Pierre - fr",
+    "Sophie - fr"
   ],
-  "remaining_voice_slots": 8,
+  "remaining_voice_slots": 6,
   "software_distribution_complete": true,
   "voice_strategy": "Separate profiles per language, based on user-supplied references.",
   "qualification": "Windows CUDA synthesis verified; Mac native imports CI and physical MPS listening pending",
   "dialogue_settings": [
-    "dialogues/Luis_Alicia_v1/reglages_valides.json"
+    "dialogues/Luis_Alicia_v1/reglages_valides.json",
+    "dialogues/Pierre_Sophie_V5_v1/reglages_valides.json"
   ],
-  "distribution_version": "1.0.0-rc.3",
+  "distribution_version": "1.0.0-rc.4",
   "unreleased_accepted_voices": [],
-  "unreleased_platforms": [
-    "linux-x64"
-  ]
+  "unreleased_platforms": []
 }

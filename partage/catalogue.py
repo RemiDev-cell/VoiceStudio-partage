@@ -22,6 +22,10 @@ def bundled(repo=REPO):
         if item.get('aliases'):result[-1]['aliases']=item['aliases']
         if spec.get('generation_overrides'):
             result[-1]['generation_overrides']=spec['generation_overrides']
+        if spec.get('postprocessing'):
+            from .voice_processing import validate_processing
+            validate_processing(spec['postprocessing'])
+            result[-1]['postprocessing']=spec['postprocessing']
     if len({v['id'] for v in result})!=len(result):raise ValueError('Identifiants de voix en double')
     return result
 def installed(root):return read(pathlib.Path(root)/'data/shared-catalogue.json')['voices']

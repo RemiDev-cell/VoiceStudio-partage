@@ -1,0 +1,603 @@
+{
+  "schema": "voicestudio-shared-voice-settings/v1",
+  "name": "Pierre - fr",
+  "status": "accepted_for_future_shared_instance",
+  "version": 5,
+  "profile_id": "51a5f653",
+  "engine": "chatterbox-local",
+  "model": "ChatterboxMultilingualTTS",
+  "t3_model": "v3",
+  "language_id": "fr",
+  "locale": "fr-FR",
+  "generation": {
+    "exaggeration": 0.4,
+    "cfg_weight": 0.35,
+    "temperature": 0.65,
+    "seed": 20261204
+  },
+  "generation_overrides": [],
+  "postprocessing": {
+    "schema": "voicestudio-expressive-postprocessing/v1",
+    "target_segment_lufs": -20,
+    "peak_limiter_dbfs": -2.5,
+    "limiter_attack_ms": 5,
+    "limiter_release_ms": 100,
+    "oversampling_factor": 4,
+    "calibration_tolerance_lu": 0.2,
+    "equalization_by_style": {
+      "curieux": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          -0.5089153444475881,
+          0.12296770417345396,
+          0.7747791584240246,
+          0.45181052402793814,
+          -0.16527373660475556
+        ],
+        "q": 0.7,
+        "max_response_db": 0.9819107963379875,
+        "partial_matching_strength": 0.6
+      },
+      "reflexion": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          -0.009955200853394745,
+          -0.0792563528304627,
+          -0.037450433532749614,
+          0.017247717943859903,
+          0.04853800093618559
+        ],
+        "q": 0.7,
+        "max_response_db": 0.09910215233018624,
+        "partial_matching_strength": 0.6
+      },
+      "satisfaction": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0.560739155796492,
+          0.38111013432665763,
+          -0.1922495139412781,
+          -0.490054945916239,
+          -0.3138129075791187
+        ],
+        "q": 0.7,
+        "max_response_db": 0.7144522388795509,
+        "partial_matching_strength": 0.6
+      }
+    },
+    "missing_style_equalization": "none",
+    "keep_margin_ms": 60,
+    "edge_fade_ms": 4,
+    "frame_ms": 10,
+    "rms_threshold": 0.00316,
+    "pitch_shift": false,
+    "formant_warp": false,
+    "tempo_change": false,
+    "denoising": false,
+    "ambience_added": false,
+    "recalculate_gain_for_each_new_text": true
+  },
+  "composition": {
+    "style_order": [
+      "curieux",
+      "reflexion",
+      "satisfaction",
+      "curieux",
+      "reflexion",
+      "satisfaction"
+    ],
+    "pause_after_seconds": [
+      0.22,
+      0.18,
+      0.24,
+      0.22,
+      0.18,
+      0
+    ],
+    "edge_fade_ms": 4,
+    "keep_margin_ms": 60,
+    "gain_policy": "Calibrage LUFS recalculé pour chaque nouvelle réplique, crêtes limitées seulement si nécessaire.",
+    "conditioning": "Une référence expressive par réplique ; aucun verrouillage neutre de la V4.",
+    "ambience_added": false,
+    "tempo_change": false,
+    "denoising": false
+  },
+  "export": {
+    "format": "mp3",
+    "bitrate_kbps": 192,
+    "sample_rate_hz": 24000,
+    "channels": 1,
+    "filename_policy": "Same basename as input text; never overwrite an existing export."
+  },
+  "references": [
+    {
+      "style": "neutre",
+      "index": 1,
+      "reference": "references/neutre.wav",
+      "source_file": "01_neutre.wav",
+      "source_sha256": "0308d777da03d138f0714011e1b8f4bf3dd52ec14776ca1a1a76e7c2e1f5fd75",
+      "reference_sha256": "8c945212c3a018806fdb9df28117c3adcbcd1a39cc7c05683ff230800d0c309a",
+      "source_duration_s": 5.89,
+      "reference_duration_s": 5.6,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -7.332919556385022,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "4.wav",
+        "start_s": 0,
+        "end_s": 5.89,
+        "text": "Nous avons encore quelques minutes avant de partir. Le chemin longe la rivière, puis traverse le village.",
+        "tags": [],
+        "origin_source_sha256": "138723e79c2a67998602c901b34ccd0b1e7855f68be45983b731a3818c0eeabb",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue."
+      }
+    },
+    {
+      "style": "curieux",
+      "index": 2,
+      "reference": "references/curieux.wav",
+      "source_file": "02_curieux.wav",
+      "source_sha256": "4fb38cfff59b56470850e6c89ab9b9f7f42cb8b5bbf32f20ef837d545a0df8ff",
+      "reference_sha256": "097ac22138a39f1e4bf5aba13942c882ee5f4ee5c814b1d547a8f89cbe98f4c0",
+      "source_duration_s": 7.01,
+      "reference_duration_s": 6.64,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -6.410177582684168,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "1.wav",
+        "start_s": 0,
+        "end_s": 7.01,
+        "text": "Pourquoi reconnaît-on immédiatement une voix familière, même au téléphone ? Qu’est-ce qui nous permet de la distinguer parmi toutes les autres ?",
+        "tags": [
+          "curious"
+        ],
+        "origin_source_sha256": "d87d25bf163624ab4a8b8701e7f390389258b3e07a483daf60638357d63fd0ae",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue."
+      }
+    },
+    {
+      "style": "reflexion",
+      "index": 3,
+      "reference": "references/reflexion.wav",
+      "source_file": "03_reflexion.wav",
+      "source_sha256": "f0b573b61c5aebfd676066b40a284f7f69dc4fea6fccfc6c3f67e83ff71523ce",
+      "reference_sha256": "678116736a0833fbb936a841ca09eb5a60736c9dfdfcda586ed06ad9ca5d1bb3",
+      "source_duration_s": 6.83,
+      "reference_duration_s": 6.78,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -6.13541527599756,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "1.wav",
+        "start_s": 7.01,
+        "end_s": 13.84,
+        "text": "La hauteur ne suffit sûrement pas. Il doit aussi y avoir le rythme, les petites pauses et la manière de prononcer certains mots.",
+        "tags": [
+          "thoughtful"
+        ],
+        "origin_source_sha256": "d87d25bf163624ab4a8b8701e7f390389258b3e07a483daf60638357d63fd0ae",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue."
+      }
+    },
+    {
+      "style": "surprise",
+      "index": 4,
+      "reference": "references/surprise.wav",
+      "source_file": "04_surprise.wav",
+      "source_sha256": "a93ca41265b0888007c85b935c2d4b5f41f1ccc011079ccafd5458082c035fc9",
+      "reference_sha256": "07f9a177febe548e1a1f6729b94c0ea1d14a5d73dea763052e89fc437eedec05",
+      "source_duration_s": 7.05,
+      "reference_duration_s": 6.92,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -6.3701221655350535,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "3.wav",
+        "start_s": 0,
+        "end_s": 7.05,
+        "text": "Oh ! La lumière traverse la goutte et se sépare en plusieurs couleurs ! Regarde, on distingue même le violet, juste au bord !",
+        "tags": [
+          "surprised",
+          "excited"
+        ],
+        "origin_source_sha256": "9a62a6fe165d85bf450162675c42ff1dea005e5afca82a89206265a0524e19e2",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "boundary_refinement": "Recalage au silence mesuré en RMS avant l’attaque de Cette."
+      }
+    },
+    {
+      "style": "confusion",
+      "index": 5,
+      "reference": "references/confusion.wav",
+      "source_file": "05_confusion.wav",
+      "source_sha256": "ab8fb1bdaeb12c6fdae5c6dd6ac304197aa1feb36164ed8c0578003a355584f4",
+      "reference_sha256": "c4ad2a5bfe455dbf5f97cfa4a4c9ef056585fe768d77de71a2dc061d6986744d",
+      "source_duration_s": 5.66,
+      "reference_duration_s": 5.24,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0.1,
+      "gain_db": -4.708047585350327,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "2.wav",
+        "start_s": 0,
+        "end_s": 5.66,
+        "text": "Attends, quelque chose ne va pas. Nous avions douze places, et maintenant tu m’annonces qu’il en manque deux ?",
+        "tags": [
+          "confused"
+        ],
+        "origin_source_sha256": "5602a67f9f589b7748e1bc688b26702b48d01b0b0fcc03191891416ad5a0cf01",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue."
+      }
+    },
+    {
+      "style": "correction",
+      "index": 6,
+      "reference": "references/correction.wav",
+      "source_file": "06_correction.wav",
+      "source_sha256": "b60d0e5c631edfc27439da2f31ae214b8781a9f772b0fdde6329f035388b7b29",
+      "reference_sha256": "39653b9efa24ae4bd6ebc89a2a7e7e33a2dfe9863806df42b98b5d0f0bf0796e",
+      "source_duration_s": 8.26,
+      "reference_duration_s": 8.16,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -3.5403874883981596,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "2.wav",
+        "start_s": 5.66,
+        "end_s": 13.92,
+        "text": "J’ai peut-être compté une rangée deux fois… Oui, voilà mon erreur. Reprenons tranquillement depuis le début, ce sera plus simple.",
+        "tags": [
+          "hesitant",
+          "sighs"
+        ],
+        "origin_source_sha256": "5602a67f9f589b7748e1bc688b26702b48d01b0b0fcc03191891416ad5a0cf01",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue."
+      }
+    },
+    {
+      "style": "satisfaction",
+      "index": 7,
+      "reference": "references/satisfaction.wav",
+      "source_file": "07_satisfaction.wav",
+      "source_sha256": "ca1d3f6c5f3c320f94c0b155286d275b2d577cfc251fe06101c9b566d4536686",
+      "reference_sha256": "1060a38cf5ef316bbcd345ef770b8548ec914480693afa68b7df35d84e59f383",
+      "source_duration_s": 6.47,
+      "reference_duration_s": 6.42,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0.02,
+      "gain_db": -5.569268675043302,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "3.wav",
+        "start_s": 7.05,
+        "end_s": 13.52,
+        "text": "Cette fois, je comprends comment apparaît un arc-en-ciel. Avec une expérience aussi simple, tout devient beaucoup plus clair.",
+        "tags": [
+          "happy"
+        ],
+        "origin_source_sha256": "9a62a6fe165d85bf450162675c42ff1dea005e5afca82a89206265a0524e19e2",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue.",
+        "boundary_refinement": "Début avancé de 130 ms dans le silence ; première consonne préservée."
+      }
+    },
+    {
+      "style": "amusement",
+      "index": 8,
+      "reference": "references/amusement.wav",
+      "source_file": "08_amusement.wav",
+      "source_sha256": "f142e3f2dcb1542c7fd45899af0acc6a0cf8662cfa6e555af06e5e1930b00cb8",
+      "reference_sha256": "8709c607973b4120f6a93a2cd1f41ef120cee7117144e2c4b737d3439e5b6ba1",
+      "source_duration_s": 8.84,
+      "reference_duration_s": 8.68,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -5.661601405127353,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "5.wav",
+        "start_s": 0,
+        "end_s": 8.84,
+        "text": "Tu avais caché les biscuits derrière le dictionnaire ? Voilà donc pourquoi tu proposais toujours de chercher les mots ! Quelle remarquable passion pour la langue française…",
+        "tags": [
+          "laughs",
+          "playfully"
+        ],
+        "origin_source_sha256": "b4c6dedec9ddf68907ad36dbdd04576c0aeb48f3a9f9b4177851740ea62c4c1b",
+        "selection_basis": "Extrait préparé dans une phrase complète ; bibliothèque acceptée avec les réglages V5, trois intentions éprouvées en dialogue."
+      }
+    }
+  ],
+  "approved_expressive_styles": [
+    "curieux",
+    "reflexion",
+    "satisfaction"
+  ],
+  "other_references_preserved": [
+    "neutre",
+    "surprise",
+    "confusion",
+    "correction",
+    "amusement"
+  ],
+  "approved_reference": "essai/Pierre_essai_v5.mp3",
+  "approved_reference_sha256": "7b8176ebea0db875dbf2e2394d3ec6cfb960e6f4c38c122314a26aa8d8968118",
+  "approved_duration_s": 48.14,
+  "accepted_on": "2026-12-10",
+  "user_approval": "Le dialogue me convient. Valide Pierre - fr et Sophie - fr avec les réglages V5 et prépare leur intégration à la version partagée, sans publier ni modifier mon installation personnelle.",
+  "acceptance_dialogue": "dialogues/Pierre_Sophie_V5_v1/reference/Pierre_Sophie_dialogue_V5_v1.mp3",
+  "acceptance_dialogue_sha256": "3d82a415ed5740c328d27f422364a1ce705098de4a8f318001199cc22ee92555",
+  "reference_measurements_only": {
+    "decoded_segment_lufs_spread": 0.11999999999999744,
+    "segment_controls": [
+      {
+        "index": 1,
+        "style": "curieux",
+        "envelope_correlation": 0.9994742621556637,
+        "before": {
+          "input_i": "-22.40",
+          "input_tp": "-6.39",
+          "input_lra": "1.50",
+          "input_thresh": "-32.55",
+          "output_i": "-20.42",
+          "output_tp": "-4.66",
+          "output_lra": "0.20",
+          "output_thresh": "-30.66",
+          "normalization_type": "dynamic",
+          "target_offset": "0.42"
+        },
+        "after": {
+          "input_i": "-20.00",
+          "input_tp": "-3.98",
+          "input_lra": "1.50",
+          "input_thresh": "-30.15",
+          "output_i": "-20.42",
+          "output_tp": "-4.66",
+          "output_lra": "0.20",
+          "output_thresh": "-30.66",
+          "normalization_type": "dynamic",
+          "target_offset": "0.42"
+        },
+        "calibration": [
+          {
+            "gain_db": 2.3999999999999986,
+            "lufs": -20,
+            "true_peak_dbtp": -3.98
+          }
+        ],
+        "linear_gain_db": 2.3999999999999986,
+        "estimated_peak_reduction_db": 0
+      },
+      {
+        "index": 2,
+        "style": "reflexion",
+        "envelope_correlation": 0.9986265599235657,
+        "before": {
+          "input_i": "-22.49",
+          "input_tp": "-1.81",
+          "input_lra": "1.00",
+          "input_thresh": "-32.78",
+          "output_i": "-20.27",
+          "output_tp": "-1.50",
+          "output_lra": "1.00",
+          "output_thresh": "-30.67",
+          "normalization_type": "dynamic",
+          "target_offset": "0.27"
+        },
+        "after": {
+          "input_i": "-20.07",
+          "input_tp": "-2.49",
+          "input_lra": "1.10",
+          "input_thresh": "-30.36",
+          "output_i": "-20.27",
+          "output_tp": "-2.61",
+          "output_lra": "0.90",
+          "output_thresh": "-30.67",
+          "normalization_type": "dynamic",
+          "target_offset": "0.27"
+        },
+        "calibration": [
+          {
+            "gain_db": 2.4899999999999984,
+            "lufs": -20.26,
+            "true_peak_dbtp": -2.49
+          },
+          {
+            "gain_db": 2.75,
+            "lufs": -20.07,
+            "true_peak_dbtp": -2.49
+          }
+        ],
+        "linear_gain_db": 2.75,
+        "estimated_peak_reduction_db": 3.44
+      },
+      {
+        "index": 3,
+        "style": "satisfaction",
+        "envelope_correlation": 0.9988313782081404,
+        "before": {
+          "input_i": "-21.96",
+          "input_tp": "-3.23",
+          "input_lra": "3.10",
+          "input_thresh": "-32.05",
+          "output_i": "-21.19",
+          "output_tp": "-2.55",
+          "output_lra": "2.40",
+          "output_thresh": "-31.31",
+          "normalization_type": "dynamic",
+          "target_offset": "1.19"
+        },
+        "after": {
+          "input_i": "-20.10",
+          "input_tp": "-2.49",
+          "input_lra": "3.00",
+          "input_thresh": "-30.19",
+          "output_i": "-21.12",
+          "output_tp": "-3.48",
+          "output_lra": "2.30",
+          "output_thresh": "-31.25",
+          "normalization_type": "dynamic",
+          "target_offset": "1.12"
+        },
+        "calibration": [
+          {
+            "gain_db": 1.9600000000000009,
+            "lufs": -20.1,
+            "true_peak_dbtp": -2.49
+          }
+        ],
+        "linear_gain_db": 1.9600000000000009,
+        "estimated_peak_reduction_db": 1.2300000000000009
+      },
+      {
+        "index": 4,
+        "style": "curieux",
+        "envelope_correlation": 0.999359432879462,
+        "before": {
+          "input_i": "-23.03",
+          "input_tp": "-5.40",
+          "input_lra": "1.70",
+          "input_thresh": "-33.38",
+          "output_i": "-19.63",
+          "output_tp": "-1.86",
+          "output_lra": "1.70",
+          "output_thresh": "-30.05",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.37"
+        },
+        "after": {
+          "input_i": "-20.01",
+          "input_tp": "-2.49",
+          "input_lra": "1.70",
+          "input_thresh": "-30.36",
+          "output_i": "-19.62",
+          "output_tp": "-1.97",
+          "output_lra": "1.70",
+          "output_thresh": "-30.04",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.38"
+        },
+        "calibration": [
+          {
+            "gain_db": 3.030000000000001,
+            "lufs": -20.01,
+            "true_peak_dbtp": -2.49
+          }
+        ],
+        "linear_gain_db": 3.030000000000001,
+        "estimated_peak_reduction_db": 0.13000000000000078
+      },
+      {
+        "index": 5,
+        "style": "reflexion",
+        "envelope_correlation": 0.9998958779303523,
+        "before": {
+          "input_i": "-23.62",
+          "input_tp": "-5.32",
+          "input_lra": "1.40",
+          "input_thresh": "-33.85",
+          "output_i": "-19.75",
+          "output_tp": "-1.50",
+          "output_lra": "1.20",
+          "output_thresh": "-30.01",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.25"
+        },
+        "after": {
+          "input_i": "-20.04",
+          "input_tp": "-2.49",
+          "input_lra": "1.40",
+          "input_thresh": "-30.27",
+          "output_i": "-19.76",
+          "output_tp": "-2.11",
+          "output_lra": "1.20",
+          "output_thresh": "-30.02",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.24"
+        },
+        "calibration": [
+          {
+            "gain_db": 3.620000000000001,
+            "lufs": -20.04,
+            "true_peak_dbtp": -2.49
+          }
+        ],
+        "linear_gain_db": 3.620000000000001,
+        "estimated_peak_reduction_db": 0.8000000000000007
+      },
+      {
+        "index": 6,
+        "style": "satisfaction",
+        "envelope_correlation": 0.9990879828331741,
+        "before": {
+          "input_i": "-22.85",
+          "input_tp": "-4.40",
+          "input_lra": "1.70",
+          "input_thresh": "-33.09",
+          "output_i": "-19.85",
+          "output_tp": "-1.55",
+          "output_lra": "1.40",
+          "output_thresh": "-30.18",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.15"
+        },
+        "after": {
+          "input_i": "-20.08",
+          "input_tp": "-2.50",
+          "input_lra": "1.50",
+          "input_thresh": "-30.36",
+          "output_i": "-19.88",
+          "output_tp": "-2.35",
+          "output_lra": "1.30",
+          "output_thresh": "-30.21",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.12"
+        },
+        "calibration": [
+          {
+            "gain_db": 2.8500000000000014,
+            "lufs": -20.08,
+            "true_peak_dbtp": -2.5
+          }
+        ],
+        "linear_gain_db": 2.8500000000000014,
+        "estimated_peak_reduction_db": 0.9500000000000011
+      }
+    ]
+  },
+  "native_personal_installation_modified": false,
+  "public_publication_performed_at_acceptance": false,
+  "publication_authorized_on": "2026-12-10"
+}

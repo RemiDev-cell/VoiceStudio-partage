@@ -1,8 +1,10 @@
-# VoiceStudio partagé — 1.0.0-rc.3
+# VoiceStudio partagé — 1.0.0-rc.4
 
-Une instance locale de VoiceStudio avec **John - eng**, **Lucy - eng**, **Luis - esp**, **Alicia - esp**, **Violetta - it** et **Marco - it**. Ces six voix validées couvrent l’anglais, l’espagnol d’Amérique latine et l’italien. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+> **Mise à jour rc.4 — 10 décembre 2026 :** Pierre - fr et Sophie - fr, réglages V5, portent le catalogue à huit voix acceptées. Leur dialogue de validation est conservé sous [`dialogues/Pierre_Sophie_V5_v1`](dialogues/Pierre_Sophie_V5_v1/README.md). Les archives rc.1 à rc.3 sont conservées intactes.
 
-[Télécharger la version installable 1.0.0-rc.3](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.3) : archive commune pour Windows x64 et Mac Apple Silicon, diagnostic matériel et réglages automatiques. Les [archives précédentes](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) restent disponibles.
+Une instance locale de VoiceStudio avec **John - eng**, **Lucy - eng**, **Luis - esp**, **Alicia - esp**, **Violetta - it**, **Marco - it**, **Pierre - fr** et **Sophie - fr**. Ces huit voix validées couvrent l’anglais, l’espagnol d’Amérique latine, l’italien et le français. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+
+[Télécharger la version installable 1.0.0-rc.4](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.4) : archive commune avec lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, diagnostic matériel et réglages automatiques. Les [archives précédentes](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) restent disponibles.
 
 Les corrections italiennes validées sont reprises pour les textes et références concernés ; les autres prises et profils gardent leurs réglages. Les dialogues Luis–Alicia conservent leur équilibrage recalculé et leurs raccords validés. Ajouter d’autres voix et langues reste possible. L’installation utilise un dossier distinct et ne modifie pas une autre instance de VoiceStudio.
 
@@ -10,9 +12,9 @@ Dans `main`, les profils espagnols sont nommés **Luis - esp** et **Alicia - esp
 
 Les profils anglais sont nommés **John - eng** et **Lucy - eng**. Les anciens noms `John (eng)`, `Lucy (eng)`, `John` et `Lucy` restent acceptés dans les textes importés ; seuls les noms affichés changent.
 
-## Linux — branche main
+## Linux — main et archive rc.4
 
-Linux x86_64/glibc dispose de ses propres lanceurs et d’un diagnostic CPU/NVIDIA CUDA. Depuis un clone de la branche `main`, lancer `bash Installer-Linux.sh`, puis `bash Demarrer-Linux.sh`. Consulter [les instructions Linux](docs/LINUX.md) pour les prérequis et le mode sans navigateur. L’archive rc.3 ci-dessus conserve son contenu Windows/Mac.
+Linux x86_64/glibc dispose de ses propres lanceurs et d’un diagnostic CPU/NVIDIA CUDA. Depuis un clone de la branche `main`, lancer `bash Installer-Linux.sh`, puis `bash Demarrer-Linux.sh`. Consulter [les instructions Linux](docs/LINUX.md) pour les prérequis et le mode sans navigateur. L’archive historique rc.3 conserve son contenu Windows/Mac ; la rc.4 inclut les lanceurs Linux déjà qualifiés dans main.
 
 La génération réelle sur **Ubuntu 24.04 / CPU** a réussi avec les six voix : trois MP3 et l’équilibrage Luis–Alicia sont [conservés avec leurs mesures](validation/linux-cpu-20261209/README.md). Le calcul CPU est lent sur une petite machine. Un second essai a réussi avec **CUDA 12.4 dans un conteneur Ubuntu sous WSL2**, sur NVIDIA 6 Go : [audios et mesures GPU](validation/linux-cuda-wsl2-20261209/README.md). Le logiciel et les bibliothèques exécutés sont Linux ; Docker a servi uniquement au banc d’essai, pas à l’installation proposée aux collègues. Un ordinateur démarrant directement sous Linux/NVIDIA reste à qualifier séparément.
 
@@ -65,7 +67,7 @@ Dans l’espace partagé, ouvrir **Ajouter une voix dans une autre langue**. Don
 
 Les profils sont ajoutés sans remplacer John ou Lucy. Un nouvel import du catalogue livré conserve les voix locales. Le moteur reconnaît notamment français, anglais, espagnol, allemand, italien, japonais et chinois ; choisir des échantillons natifs de la langue concernée et valider un essai à l’écoute. Pour certaines langues, les traitements linguistiques optionnels du moteur peuvent demander une qualification complémentaire.
 
-Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Huit emplacements restent en attente après validation de Violetta et Marco pour les deux voix italiennes ; le nombre total de profils n’est pas limité à quatorze.
+Les ajouts locaux ne sont pas publiés automatiquement. Pour les partager avec les collègues, suivre [AJOUTER_UNE_VOIX.md](docs/AJOUTER_UNE_VOIX.md) et enregistrer leur validation dans une nouvelle version du catalogue. Dans le catalogue préparé après validation des deux voix françaises, six emplacements restent en attente (allemand, japonais et chinois, homme et femme) ; le nombre total de profils n’est pas limité à quatorze.
 
 ## Dossiers et mises à jour
 
@@ -88,7 +90,7 @@ python scripts/verifier_catalogue.py
 python -m unittest discover -s tests -v
 ```
 
-Ces contrôles de catalogue et de logique utilisent seulement la bibliothèque standard de Python. Les versions principales des dépendances sont figées dans `installer/requirements-*.txt` ; leurs dépendances transitives restent résolues par plateforme. La CI teste aussi leurs imports natifs. Pour reconstruire l’interface : extraire les sources, utiliser Bun 1.4.2, puis dans `frontend`, `bun install --frozen-lockfile --ignore-scripts` et `bun run build`.
+Le catalogue et les tests généraux utilisent la bibliothèque standard de Python. Les tests de rejeu audio français sont ignorés si les dépendances natives manquent ; la CI les exécute ensuite dans le backend installé, sans télécharger de modèle TTS. Les versions principales des dépendances sont figées dans `installer/requirements-*.txt` ; leurs dépendances transitives restent résolues par plateforme. La CI teste aussi leurs imports natifs. Pour reconstruire l’interface : extraire les sources, utiliser Bun 1.4.2, puis dans `frontend`, `bun install --frozen-lockfile --ignore-scripts` et `bun run build`.
 
 Voir [AGENTS.md](AGENTS.md) pour la reprise par un agent, [LICENSES.md](LICENSES.md) pour les licences et droits, et les [réglages Lucy](voix/Lucy_v1/reglages_valides.json) / [John](voix/John_v1/reglages_valides.json) pour les rendus approuvés.
 
@@ -111,3 +113,11 @@ Le profil italien féminin `96d03129`, ses huit références, son [essai corrig�
 ## Marco - it — version corrigée acceptée
 
 Le profil italien masculin `8d449edc`, ses huit références, son [essai accepté de 57,31 secondes](voix/Marco_v2/essai/Marco_essai_v2.mp3) et ses paramètres sont conservés dans `voix/Marco_v2/`. L’ouverture corrigée est reprise automatiquement pour ce texte et sa référence de curiosité ; les autres prises et profils sont préservés. L’installation personnelle et l’archive publiée 1.0.0-rc.2 restent inchangées.
+
+## Français — Pierre et Sophie V5
+
+Les profils **Pierre - fr** (`51a5f653`) et **Sophie - fr** (`806f8426`) ont été acceptés à l’écoute le 10 décembre 2026, après un dialogue de 42,3 secondes. Les huit références par personnage, les cinq sources intégrales, les prises brutes, les essais et les paramètres sont conservés sous `voix/Pierre_v5` et `voix/Sophie_v5`. Curiosité, réflexion et satisfaction ont été éprouvées en dialogue ; les cinq autres références sont préservées.
+
+Le traitement V5 utilise les références expressives originales, une égalisation légère par intention et un calibrage à −20 LUFS par réplique avec contrôle des crêtes. Les gains sont recalculés pour chaque nouveau texte. Aucun conditionnement neutre fixe de la V4, changement de hauteur, transformation de formants, étirement temporel, débruitage ou fond sonore n’est appliqué. Les six voix précédentes conservent leur traitement antérieur.
+
+La recette de dialogue française sélectionne les deux identifiants en français et reprend les raccords acceptés. Elle est distincte de Luis–Alicia. Les enregistrements n’acquièrent pas la licence du logiciel : leur provenance et les droits restant à documenter figurent dans les dossiers des voix et dans [LICENSES.md](LICENSES.md). La mise à jour de la distribution ne modifie pas une autre installation personnelle ; un import local reste une action distincte.
