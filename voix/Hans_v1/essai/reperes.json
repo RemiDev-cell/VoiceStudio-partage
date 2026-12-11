@@ -1,0 +1,313 @@
+{
+  "status": "awaiting_listening_validation",
+  "duration_s": 52.55,
+  "timeline": [
+    {
+      "index": 1,
+      "style": "curieux",
+      "reference_used": "references/curieux.wav",
+      "text": "Eine Frage beschäftigt mich. Warum klingen ein Klavier und eine Geige so unterschiedlich, obwohl sie denselben Ton spielen? Woran erkennen wir das Instrument?",
+      "file": "01_curieux.wav",
+      "seed": 20261204,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261204
+      },
+      "duration_s": 8.52,
+      "sha256": "08f0c1c8ab1852c3e8184ea706ea88316e5c9f2c42f2fd8ce2c73949ef196852",
+      "elapsed_s": 16.296999999991385,
+      "start_s": 0.0,
+      "end_s": 8.21,
+      "pause_after_s": 0.22,
+      "trim_start_s": 0.02,
+      "trim_end_s": 8.23,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.25119616896542024,
+          0.11707920453896098,
+          -0.03922041484775972,
+          -0.15986109372173196,
+          -0.1752118896082805
+        ],
+        "q": 0.7,
+        "max_response_db": 0.2990343107479952,
+        "partial_matching_strength": 0.6
+      },
+      "envelope_correlation": 0.9997401341637184
+    },
+    {
+      "index": 2,
+      "style": "reflexion",
+      "reference_used": "references/reflexion.wav",
+      "text": "Vielleicht besteht ein Ton aus mehreren Schwingungen. Wir hören einen Grundton, aber auch höhere Töne. Ihre Mischung gibt jedem Instrument seinen eigenen Klang.",
+      "file": "02_reflexion.wav",
+      "seed": 20261205,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261205
+      },
+      "duration_s": 10.36,
+      "sha256": "207af65bcb61100fdc8cd93fa6918da4aae095b7ee92a73dbf80f5e3319a4804",
+      "elapsed_s": 14.171999999991385,
+      "start_s": 8.43,
+      "end_s": 18.22,
+      "pause_after_s": 0.18,
+      "trim_start_s": 0.1,
+      "trim_end_s": 9.89,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          -0.23279961735004018,
+          -0.07750045527448252,
+          0.08814172437928852,
+          0.1335308846567996,
+          0.13267556060656355
+        ],
+        "q": 0.7,
+        "max_response_db": 0.25416950397836097,
+        "partial_matching_strength": 0.6
+      },
+      "envelope_correlation": 0.9998690130755082
+    },
+    {
+      "index": 3,
+      "style": "satisfaction",
+      "reference_used": "references/satisfaction.wav",
+      "text": "Jetzt wird es klar. Wir erkennen also nicht nur die Tonhöhe, sondern auch diese besondere Mischung. Das erklärt den Unterschied zwischen den beiden Instrumenten.",
+      "file": "03_satisfaction.wav",
+      "seed": 20261206,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261206
+      },
+      "duration_s": 8.0,
+      "sha256": "40489c98bffdaf02972d8273f300cffac89426978604a4d05e854f5cd458527d",
+      "elapsed_s": 12.469000000011874,
+      "start_s": 18.4,
+      "end_s": 25.93,
+      "pause_after_s": 0.24,
+      "trim_start_s": 0.03,
+      "trim_end_s": 7.56,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": 0.7,
+        "max_response_db": 3.857309866213149e-15,
+        "partial_matching_strength": 0.6
+      },
+      "envelope_correlation": 0.9991984428261445
+    },
+    {
+      "index": 4,
+      "style": "curieux",
+      "reference_used": "references/curieux.wav",
+      "text": "Aber lässt sich ein komplexer Klang auch wieder in einfache Schwingungen zerlegen? Können wir herausfinden, welche Anteile besonders stark sind und welche kaum beitragen?",
+      "file": "04_curieux.wav",
+      "seed": 20261207,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261207
+      },
+      "duration_s": 8.32,
+      "sha256": "fd96ea5f2d24aa0915cccfa95ae7023f679dd54da5b77cda5568adc3bcba2a4e",
+      "elapsed_s": 19.64100000000326,
+      "start_s": 26.17,
+      "end_s": 33.97,
+      "pause_after_s": 0.22,
+      "trim_start_s": 0.04,
+      "trim_end_s": 7.84,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.25119616896542024,
+          0.11707920453896098,
+          -0.03922041484775972,
+          -0.15986109372173196,
+          -0.1752118896082805
+        ],
+        "q": 0.7,
+        "max_response_db": 0.2990343107479952,
+        "partial_matching_strength": 0.6
+      },
+      "envelope_correlation": 0.9997359813184621
+    },
+    {
+      "index": 5,
+      "style": "reflexion",
+      "reference_used": "references/reflexion.wav",
+      "text": "Wir könnten den Klang mit regelmäßigen Schwingungen vergleichen. Dabei würden wir für jede Frequenz prüfen, wie gut sie zum ursprünglichen Signal passt.",
+      "file": "05_reflexion.wav",
+      "seed": 20261208,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261208
+      },
+      "duration_s": 8.68,
+      "sha256": "c8202ca719c3a0d5daba278d1792357e02a968fd03c4d6bf64e4d7839b0ebedc",
+      "elapsed_s": 18.60899999999674,
+      "start_s": 34.19,
+      "end_s": 42.58,
+      "pause_after_s": 0.18,
+      "trim_start_s": 0.03,
+      "trim_end_s": 8.42,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          -0.23279961735004018,
+          -0.07750045527448252,
+          0.08814172437928852,
+          0.1335308846567996,
+          0.13267556060656355
+        ],
+        "q": 0.7,
+        "max_response_db": 0.25416950397836097,
+        "partial_matching_strength": 0.6
+      },
+      "envelope_correlation": 0.9994917337941172
+    },
+    {
+      "index": 6,
+      "style": "satisfaction",
+      "reference_used": "references/satisfaction.wav",
+      "text": "Ja, so ergibt alles einen Sinn. Wir können einen Klang untersuchen und seine Zusammensetzung beschreiben. Mir gefällt, wie sich Musik, Mathematik und Hören hier verbinden.",
+      "file": "06_satisfaction.wav",
+      "seed": 20261209,
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261209
+      },
+      "duration_s": 10.08,
+      "sha256": "c2788caf5f60dc54f81b59158f7416023cc9798442b99da16907aa5f66891072",
+      "elapsed_s": 18.046000000002095,
+      "start_s": 42.76,
+      "end_s": 52.55,
+      "pause_after_s": 0,
+      "trim_start_s": 0.0,
+      "trim_end_s": 9.79,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": 0.7,
+        "max_response_db": 3.857309866213149e-15,
+        "partial_matching_strength": 0.6
+      },
+      "envelope_correlation": 0.9998180736947903
+    }
+  ],
+  "loudness": {
+    "input_i": "-20.44",
+    "input_tp": "-2.91",
+    "input_lra": "2.30",
+    "input_thresh": "-30.72",
+    "output_i": "-20.12",
+    "output_tp": "-2.48",
+    "output_lra": "2.40",
+    "output_thresh": "-30.41",
+    "normalization_type": "dynamic",
+    "target_offset": "0.12"
+  },
+  "decoded_segments": [
+    {
+      "index": 1,
+      "style": "curieux",
+      "lufs": -20.45,
+      "true_peak_dbtp": -2.92
+    },
+    {
+      "index": 2,
+      "style": "reflexion",
+      "lufs": -20.45,
+      "true_peak_dbtp": -3.55
+    },
+    {
+      "index": 3,
+      "style": "satisfaction",
+      "lufs": -20.54,
+      "true_peak_dbtp": -2.91
+    },
+    {
+      "index": 4,
+      "style": "curieux",
+      "lufs": -20.44,
+      "true_peak_dbtp": -2.91
+    },
+    {
+      "index": 5,
+      "style": "reflexion",
+      "lufs": -20.5,
+      "true_peak_dbtp": -2.93
+    },
+    {
+      "index": 6,
+      "style": "satisfaction",
+      "lufs": -20.5,
+      "true_peak_dbtp": -2.92
+    }
+  ],
+  "segment_lufs_spread": 0.09999999999999787,
+  "ambience_added": false,
+  "tempo_change": false,
+  "pitch_shift": false,
+  "denoising": false
+}

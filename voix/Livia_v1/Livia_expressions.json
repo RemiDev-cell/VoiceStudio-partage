@@ -1,0 +1,393 @@
+{
+  "schema": "voicestudio-portable-reference-library/v1",
+  "name": "Livia - all",
+  "profile_file": "profil_Livia.json",
+  "language_id": "de",
+  "locale": "de-DE",
+  "gender": "female",
+  "target_accent": "Allemand ; rendu accepté à l’écoute par Rémi le 11 décembre 2026.",
+  "status": "accepted",
+  "engine": "chatterbox-local",
+  "model_family": "ChatterboxMultilingualTTS",
+  "model_variant": "v3",
+  "default_style": "neutre",
+  "generation": {
+    "exaggeration": 0.4,
+    "cfg_weight": 0.35,
+    "temperature": 0.65,
+    "seed": 20261204
+  },
+  "styles": [
+    {
+      "style": "neutre",
+      "index": 1,
+      "reference": "references/neutre.wav",
+      "source_file": "01_neutre.wav",
+      "source_sha256": "62db5bf4217358f7e7cbe68a26081f1f1a241cd0a87f57d8dec1306f7f70ba91",
+      "reference_sha256": "5e0d85c9963902fcdf487397ea4b5f2f05cefb85889bb98bb92d585bb5faece5",
+      "source_duration_s": 6.99,
+      "reference_duration_s": 6.84,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -1.0940106502302265,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "4.wav",
+        "start_s": 0,
+        "end_s": 6.99,
+        "text": "Wir haben noch ein paar Minuten, bevor wir losgehen. Der Weg führt am Fluss entlang und dann durch das Dorf.",
+        "tags": [],
+        "origin_source_sha256": "3ca49340c30466ad087600866ba6f863965527906a9401f2f076e03e17c1c461",
+        "selection_basis": "Balises du script et repères automatiques, frontière recalée sur un silence RMS ; écoute à valider",
+        "start_20ms_rms": 0.0022581613156944513,
+        "end_20ms_rms": 0.00004381646431284025
+      }
+    },
+    {
+      "style": "curieux",
+      "index": 2,
+      "reference": "references/curieux.wav",
+      "source_file": "02_curieux.wav",
+      "source_sha256": "5c9aba2e20c7ab2c9a0bb318e445c05578d1a8b604abbdb5e717793b3173bb94",
+      "reference_sha256": "07bf22fda5ec5858103dcb64dfc67a620c60e6f1f87f9bf238355e01e7c64aa6",
+      "source_duration_s": 7.715,
+      "reference_duration_s": 7.56,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -0.9602914510744693,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "1.wav",
+        "start_s": 0,
+        "end_s": 7.715,
+        "text": "Warum erkennen wir eine vertraute Stimme sofort, sogar am Telefon? Was unterscheidet sie von all den anderen Stimmen?",
+        "tags": [
+          "curious"
+        ],
+        "origin_source_sha256": "398da400239139d489e4cb393d343c78395e204ec85529dd26db7b7df5bdca2d",
+        "selection_basis": "Balises du script et repères automatiques, frontière recalée sur un silence RMS ; écoute à valider",
+        "start_20ms_rms": 0.0000607643487455789,
+        "end_20ms_rms": 0.00004237577741150744
+      }
+    },
+    {
+      "style": "reflexion",
+      "index": 3,
+      "reference": "references/reflexion.wav",
+      "source_file": "03_reflexion.wav",
+      "source_sha256": "e326abe42933a4fc09ca54b521a505ffc13a6edf20aef7aa65458d329d1bca49",
+      "reference_sha256": "672c657297533135166a85734d624352df247c000c93ae7bf26113e9e245842b",
+      "source_duration_s": 8.925,
+      "reference_duration_s": 8.74,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0.1,
+      "gain_db": -1.271885822837572,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "1.wav",
+        "start_s": 7.715,
+        "end_s": 16.64,
+        "text": "Die Tonhöhe allein kann es wohl nicht sein. Bestimmt spielen auch der Rhythmus, die kleinen Pausen und die Aussprache bestimmter Wörter eine Rolle.",
+        "tags": [
+          "thoughtful"
+        ],
+        "origin_source_sha256": "398da400239139d489e4cb393d343c78395e204ec85529dd26db7b7df5bdca2d",
+        "selection_basis": "Balises du script et repères automatiques, frontière recalée sur un silence RMS ; écoute à valider",
+        "start_20ms_rms": 0.00004745172554976307,
+        "end_20ms_rms": 0.00004146162245888263
+      }
+    },
+    {
+      "style": "surprise",
+      "index": 4,
+      "reference": "references/surprise.wav",
+      "source_file": "04_surprise.wav",
+      "source_sha256": "c329425e6b5367d25b77886b841aa9cce4d5046b8baf135a5b0ed2d7fc4b2fc8",
+      "reference_sha256": "20c93b39dbeabbc297f9c490d60254a92dfcdee024bbd29fdae9a70fc9b6e230",
+      "source_duration_s": 8.515,
+      "reference_duration_s": 8.515,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -2.6158624599954496,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "3.wav",
+        "start_s": 0,
+        "end_s": 8.515,
+        "text": "Oh! Das Licht fällt durch den Tropfen und teilt sich in mehrere Farben auf! Schau mal, ganz am Rand kann man sogar Violett erkennen!",
+        "tags": [
+          "surprised",
+          "excited"
+        ],
+        "origin_source_sha256": "064b2bf8625b709f45c0f3bcd087ff254b01d06eff00038773bfcfb5b4f46bc9",
+        "selection_basis": "Balises du script et repères automatiques, frontière recalée sur un silence RMS ; écoute à valider",
+        "start_20ms_rms": 0.000060291527915978804,
+        "end_20ms_rms": 0.00037881307071074843
+      }
+    },
+    {
+      "style": "confusion",
+      "index": 5,
+      "reference": "references/confusion.wav",
+      "source_file": "05_confusion.wav",
+      "source_sha256": "2503bea8a46092fa5335f660e222e9e3725601cf27666a0b8c1d421fd102976e",
+      "reference_sha256": "55f1ea1d2f4911e8094a3638a6b306d9e5eda959a142c88900f58d6056b96b12",
+      "source_duration_s": 6.175,
+      "reference_duration_s": 5.96,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0.04,
+      "gain_db": 1.6231682097436206,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "2.wav",
+        "start_s": 2.255,
+        "end_s": 8.43,
+        "text": "Da stimmt etwas nicht. Wir hatten zwölf Plätze, und jetzt fehlen plötzlich zwei?",
+        "tags": [
+          "confused"
+        ],
+        "origin_source_sha256": "da91a456645c0269ecb50db20c9f8a2ca1e84b50c69374c47b0ee891d8f5ba76",
+        "selection_basis": "Début à 2,255 s dans le silence RMS 2,12–2,39 s ; retrait du préambule identifié automatiquement comme « Confused. Moment. », source originale intacte. Confirmation d’écoute requise.",
+        "start_20ms_rms": 0.00005534160300157964,
+        "end_20ms_rms": 0.0001326396013610065
+      }
+    },
+    {
+      "style": "correction",
+      "index": 6,
+      "reference": "references/correction.wav",
+      "source_file": "06_correction.wav",
+      "source_sha256": "3eeaf3b87e9a3dc0c1b1b0b94d8cc46033015bb9761f0093e058440ad2f2f94c",
+      "reference_sha256": "e71dc5bc0884031c63b4f1747688ef0e8cbc60522e72fec7f544627cce44ee84",
+      "source_duration_s": 11.41,
+      "reference_duration_s": 11.28,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0.06,
+      "gain_db": 0.13479260683526345,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "2.wav",
+        "start_s": 8.43,
+        "end_s": 19.84,
+        "text": "Vielleicht habe ich eine Reihe doppelt gezählt … Ja, da liegt mein Fehler. Fangen wir noch einmal ganz in Ruhe von vorne an. So behalten wir leichter den Überblick.",
+        "tags": [
+          "hesitant",
+          "sighs"
+        ],
+        "origin_source_sha256": "da91a456645c0269ecb50db20c9f8a2ca1e84b50c69374c47b0ee891d8f5ba76",
+        "selection_basis": "Balises du script et repères automatiques, frontière recalée sur un silence RMS ; écoute à valider",
+        "start_20ms_rms": 0.00005758382030762732,
+        "end_20ms_rms": 0.000042398663936182857
+      }
+    },
+    {
+      "style": "satisfaction",
+      "index": 7,
+      "reference": "references/satisfaction.wav",
+      "source_file": "07_satisfaction.wav",
+      "source_sha256": "4b74c81ab0816301a521dc652213d584c26db2ec95b65f8260dfc96f3e50f799",
+      "reference_sha256": "3d142004c57dc281ea89305358faf33827b57c826bc96bd7192358cc61c78673",
+      "source_duration_s": 6.685,
+      "reference_duration_s": 6.66,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -1.3131707725598318,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "3.wav",
+        "start_s": 8.515,
+        "end_s": 15.2,
+        "text": "Jetzt verstehe ich, wie ein Regenbogen entsteht. Mit so einem einfachen Experiment wird alles viel anschaulicher.",
+        "tags": [
+          "happy"
+        ],
+        "origin_source_sha256": "064b2bf8625b709f45c0f3bcd087ff254b01d06eff00038773bfcfb5b4f46bc9",
+        "selection_basis": "Balises du script et repères automatiques, frontière recalée sur un silence RMS ; écoute à valider",
+        "start_20ms_rms": 0.0002467040903866291,
+        "end_20ms_rms": 0.00005791978765046224
+      }
+    },
+    {
+      "style": "amusement",
+      "index": 8,
+      "reference": "references/amusement.wav",
+      "source_file": "08_amusement.wav",
+      "source_sha256": "c4825045b5fe69b6236ef26cc4cc0717e55de24edec0682b838a8729e6b69dd5",
+      "reference_sha256": "4089978d49abc87d0870674e9101b8ea5d4957dd14427c0f5ddac1f0662f27f8",
+      "source_duration_s": 12.31,
+      "reference_duration_s": 12.18,
+      "source_sample_rate": 48000,
+      "source_channels": 1,
+      "trim_start_s": 0,
+      "gain_db": -0.16225429591930016,
+      "clipped_samples": 0,
+      "source_excerpt": {
+        "file": "5.wav",
+        "start_s": 0,
+        "end_s": 12.31,
+        "text": "Du hast die Kekse hinter dem Wörterbuch versteckt? Deshalb wolltest du also ständig irgendwelche Wörter nachschlagen! Was für eine bemerkenswerte Begeisterung für die deutsche Sprache …",
+        "tags": [
+          "laughs",
+          "playfully"
+        ],
+        "origin_source_sha256": "b06063b59c0e3a68a9fa084e1f5dfb5c771ad02f57ef8d3cdbb4f4a98f3f61cd",
+        "selection_basis": "Balises du script et repères automatiques, frontière recalée sur un silence RMS ; écoute à valider",
+        "start_20ms_rms": 0.00006413533265003935,
+        "end_20ms_rms": 0.00004938523125019856
+      }
+    }
+  ],
+  "installation_status": "accepted_shared_distribution",
+  "distribution_rights": "Publication publique explicitement demandée par le propriétaire le 11 décembre 2026 ; licence initiale non communiquée.",
+  "reference_mode": "expressive_excerpts",
+  "full_source_count": 5,
+  "parent_version": null,
+  "reference_note": "Méthode V5 Pierre/Sophie adaptée à Livia ; une référence expressive par réplique. Courbes d’égalisation recalculées sur Livia, non copiées des autres voix. Préambule anglais suspecté exclu de la référence de confusion.",
+  "selection_validation": "accepted_with_dialogue_by_user",
+  "postprocessing": {
+    "schema": "voicestudio-expressive-postprocessing/v1",
+    "target_segment_lufs": -20,
+    "peak_limiter_dbfs": -2.5,
+    "limiter_attack_ms": 5,
+    "limiter_release_ms": 100,
+    "oversampling_factor": 4,
+    "calibration_tolerance_lu": 0.2,
+    "equalization_by_style": {
+      "curieux": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0.40338438600766013,
+          0.4135447275245231,
+          0.3902050404360529,
+          0.0580792120025691,
+          -0.537453224186031
+        ],
+        "q": 0.7,
+        "max_response_db": 0.7853440600179963,
+        "partial_matching_strength": 0.6
+      },
+      "reflexion": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          -0.30833127547798406,
+          0.09832313673287009,
+          0.4416039215060989,
+          0.2748542171603671,
+          -0.04537359655221191
+        ],
+        "q": 0.7,
+        "max_response_db": 0.5844572013097964,
+        "partial_matching_strength": 0.6
+      },
+      "satisfaction": {
+        "centers_hz": [
+          315,
+          630,
+          1250,
+          2500,
+          5000
+        ],
+        "gain_db": [
+          0.2994123819443795,
+          -0.055538203184690715,
+          -0.4720738734870478,
+          -0.28414584345024363,
+          0.10018279263054168
+        ],
+        "q": 0.7,
+        "max_response_db": 0.5973942572622339,
+        "partial_matching_strength": 0.6
+      }
+    },
+    "missing_style_equalization": "none",
+    "keep_margin_ms": 60,
+    "edge_fade_ms": 4,
+    "frame_ms": 10,
+    "rms_threshold": 0.00316,
+    "pitch_shift": false,
+    "formant_warp": false,
+    "tempo_change": false,
+    "denoising": false,
+    "ambience_added": false,
+    "recalculate_gain_for_each_new_text": true
+  },
+  "accepted_on": "2026-12-11",
+  "user_approval": "Le dialogue me convient. Valide Hans - all et Livia - all avec ces réglages et prépare leur intégration à la version partagée, ainsi que dans mon installation personnelle",
+  "generation_overrides": [
+    {
+      "id": "accepted-dialogue-2",
+      "language": "de",
+      "style": "reflexion",
+      "text": "Vielleicht liegt es an den zusätzlichen Schwingungen. Der Grundton allein erklärt den Klang noch nicht.",
+      "reference_sha256": "672c657297533135166a85734d624352df247c000c93ae7bf26113e9e245842b",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261212
+      },
+      "reason": "Reproduire la graine exacte de cette réplique acceptée, sans modifier les autres textes."
+    },
+    {
+      "id": "accepted-dialogue-4",
+      "language": "de",
+      "style": "curieux",
+      "text": "Und könnten wir aus diesen einzelnen Schwingungen den ursprünglichen Klang wieder zusammensetzen?",
+      "reference_sha256": "07bf22fda5ec5858103dcb64dfc67a620c60e6f1f87f9bf238355e01e7c64aa6",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261214
+      },
+      "reason": "Reproduire la graine exacte de cette réplique acceptée, sans modifier les autres textes."
+    },
+    {
+      "id": "accepted-dialogue-6",
+      "language": "de",
+      "style": "satisfaction",
+      "text": "Jetzt verstehe ich den Zusammenhang. Die Mathematik macht hörbar, wie ein Instrument klingt.",
+      "reference_sha256": "3d142004c57dc281ea89305358faf33827b57c826bc96bd7192358cc61c78673",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261216
+      },
+      "reason": "Reproduire la graine exacte de cette réplique acceptée, sans modifier les autres textes."
+    },
+    {
+      "id": "accepted-dialogue-8",
+      "language": "de",
+      "style": "satisfaction",
+      "text": "Sehr gern. Mit einem Beispiel können wir unsere Idee direkt überprüfen.",
+      "reference_sha256": "3d142004c57dc281ea89305358faf33827b57c826bc96bd7192358cc61c78673",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261218
+      },
+      "reason": "Reproduire la graine exacte de cette réplique acceptée, sans modifier les autres textes."
+    }
+  ]
+}

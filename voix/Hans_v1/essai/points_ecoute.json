@@ -1,0 +1,49 @@
+[
+  {
+    "index": 1,
+    "start_s": 0.0,
+    "end_s": 8.21,
+    "requested_text": "Eine Frage beschäftigt mich. Warum klingen ein Klavier und eine Geige so unterschiedlich, obwohl sie denselben Ton spielen? Woran erkennen wir das Instrument?",
+    "recognized_text": "Eine Frage beschäftigt mich. Warum klingen ein Klavier und eine Geige so unterschiedlich, obwohl sie den Selbenton spielen? Woher er kennen wir das Instrument?",
+    "differences": [
+      {
+        "operation": "replace",
+        "expected": "denselben ton",
+        "recognized": "den selbenton"
+      },
+      {
+        "operation": "replace",
+        "expected": "woran erkennen",
+        "recognized": "woher er kennen"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "start_s": 8.43,
+    "end_s": 18.22,
+    "requested_text": "Vielleicht besteht ein Ton aus mehreren Schwingungen. Wir hören einen Grundton, aber auch höhere Töne. Ihre Mischung gibt jedem Instrument seinen eigenen Klang.",
+    "recognized_text": "Vielleicht besteht ein Ton aus mehreren Schwingungen. Wir hören einen Grundton, aber auch höher wird Töne. Ihre Mischung gibt jedem Instrument seinen eigenen Klang.",
+    "differences": [
+      {
+        "operation": "replace",
+        "expected": "hohere",
+        "recognized": "hoher wird"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "start_s": 34.19,
+    "end_s": 42.58,
+    "requested_text": "Wir könnten den Klang mit regelmäßigen Schwingungen vergleichen. Dabei würden wir für jede Frequenz prüfen, wie gut sie zum ursprünglichen Signal passt.",
+    "recognized_text": "Wir könnten den Klang mit regelmäßigen Schwingungen vergleichen. Dabei würden wir für jede Frequenz prüchen, wie gut sie zum ursprünglichen Signal passt.",
+    "differences": [
+      {
+        "operation": "replace",
+        "expected": "prufen",
+        "recognized": "pruchen"
+      }
+    ]
+  }
+]

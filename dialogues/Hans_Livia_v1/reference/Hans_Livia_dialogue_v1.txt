@@ -1,0 +1,15 @@
+Hans - all [curieux] : Warum klingt dieselbe Melodie auf einer Geige ganz anders als auf einem Klavier?
+
+Livia - all [reflexion] : Vielleicht liegt es an den zusätzlichen Schwingungen. Der Grundton allein erklärt den Klang noch nicht.
+
+Hans - all [reflexion] : Dann müssten wir untersuchen, welche Frequenzen in jedem Ton enthalten sind.
+
+Livia - all [curieux] : Und könnten wir aus diesen einzelnen Schwingungen den ursprünglichen Klang wieder zusammensetzen?
+
+Hans - all [satisfaction] : Genau! Damit könnten wir nicht nur den Klang erklären, sondern auch neue Klänge erzeugen.
+
+Livia - all [satisfaction] : Jetzt verstehe ich den Zusammenhang. Die Mathematik macht hörbar, wie ein Instrument klingt.
+
+Hans - all [curieux] : Wollen wir es mit einer kurzen Aufnahme ausprobieren?
+
+Livia - all [satisfaction] : Sehr gern. Mit einem Beispiel können wir unsere Idee direkt überprüfen.

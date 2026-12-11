@@ -1,0 +1,68 @@
+[
+  {
+    "index": 1,
+    "start_s": 0.0,
+    "end_s": 8.46,
+    "requested_text": "Eine Frage beschäftigt mich. Warum klingen ein Klavier und eine Geige so unterschiedlich, obwohl sie denselben Ton spielen? Woran erkennen wir das Instrument?",
+    "recognized_text": "Eine Frage beschäftigt mich, warum plingen ein Klavier und eine Geige so unterschiedlich, obwohl sie den selben Ton spielen? Woran erkennen wir das Instrument?",
+    "differences": [
+      {
+        "operation": "replace",
+        "expected": "klingen",
+        "recognized": "plingen"
+      },
+      {
+        "operation": "replace",
+        "expected": "denselben",
+        "recognized": "den selben"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "start_s": 8.68,
+    "end_s": 17.96,
+    "requested_text": "Vielleicht besteht ein Ton aus mehreren Schwingungen. Wir hören einen Grundton, aber auch höhere Töne. Ihre Mischung gibt jedem Instrument seinen eigenen Klang.",
+    "recognized_text": "Vielleicht besteht ein Ton aus mediterem Schwingungen. Wir hören einen Grundton, aber auch höhere Töne. Iler Mischung gibt jedem Instrument seinen eigenen Klang.",
+    "differences": [
+      {
+        "operation": "replace",
+        "expected": "mehreren",
+        "recognized": "mediterem"
+      },
+      {
+        "operation": "replace",
+        "expected": "ihre",
+        "recognized": "iler"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "start_s": 36.51,
+    "end_s": 43.99,
+    "requested_text": "Wir könnten den Klang mit regelmäßigen Schwingungen vergleichen. Dabei würden wir für jede Frequenz prüfen, wie gut sie zum ursprünglichen Signal passt.",
+    "recognized_text": "Wir könnten den Klang mit der segelmäßigen Spingungen vergleichen. Dabei würden wir für jede Frequenz prüfen, wie gut sie zum ursprünglichen Signal passt.",
+    "differences": [
+      {
+        "operation": "replace",
+        "expected": "regelmassigen schwingungen",
+        "recognized": "der segelmassigen spingungen"
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "start_s": 44.17,
+    "end_s": 54.63,
+    "requested_text": "Ja, so ergibt alles einen Sinn. Wir können einen Klang untersuchen und seine Zusammensetzung beschreiben. Mir gefällt, wie sich Musik, Mathematik und Hören hier verbinden.",
+    "recognized_text": "Ja, so ergibt alles einen Sinn. Wir können einen Klang untersuchen und seine Zusammensetzung beschreiben. Eine Gefällt, wie sich Musik, Mathematik und Hören hier verbinden.",
+    "differences": [
+      {
+        "operation": "replace",
+        "expected": "mir",
+        "recognized": "eine"
+      }
+    ]
+  }
+]

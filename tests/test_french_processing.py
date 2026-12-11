@@ -17,6 +17,7 @@ from partage.generation import generation_settings
 from partage.voice_processing import validate_processing
 
 FRENCH = {'51a5f653', '806f8426'}
+LEGACY = {'8fa0d721','f121b871','6da72fc6','c867fcac','96d03129','8d449edc'}
 DIALOGUE = REPO / 'dialogues/Pierre_Sophie_V5_v1'
 DSP = all(importlib.util.find_spec(name) for name in ('numpy', 'scipy', 'soundfile', 'imageio_ffmpeg'))
 
@@ -35,7 +36,7 @@ class FrenchProfiles(unittest.TestCase):
             validate_processing(voice['postprocessing'])
             self.assertEqual(set(voice['postprocessing']['equalization_by_style']), {'curieux', 'reflexion', 'satisfaction'})
         for key, voice in self.voices.items():
-            if key not in FRENCH:
+            if key in LEGACY:
                 self.assertNotIn('postprocessing', voice)
 
     def test_import_keeps_processing_and_unrelated_local_voice(self):
@@ -96,7 +97,7 @@ class FrenchAudioReplay(unittest.TestCase):
         sentinel = object()
         with patch('partage.audio.process_segment', return_value=sentinel) as old:
             for voice in bundled():
-                if voice['id'] not in FRENCH:
+                if voice['id'] in LEGACY:
                     self.assertIs(process_voice_segment([0], voice, 'curieux'), sentinel)
             self.assertEqual(old.call_count, 6)
 

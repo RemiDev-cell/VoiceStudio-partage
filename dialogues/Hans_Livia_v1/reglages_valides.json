@@ -1,0 +1,48 @@
+{
+  "schema": "voicestudio-shared-dialogue-settings/v1",
+  "id": "hans-livia-de-v5",
+  "version": 1,
+  "status": "accepted",
+  "voice_ids": [
+    "b56ff438",
+    "74c4a3a0"
+  ],
+  "voice_names": [
+    "Hans - all",
+    "Livia - all"
+  ],
+  "language_id": "de",
+  "locale": "de-DE",
+  "accepted_on": "2026-12-11",
+  "user_approval": "Le dialogue me convient. Valide Hans - all et Livia - all avec ces réglages et prépare leur intégration à la version partagée, ainsi que dans mon installation personnelle",
+  "volume_alignment": {
+    "method": "calibrated_per_segment_lufs_v5",
+    "target_segment_lufs": -20,
+    "recalculate_for_each_new_text": true,
+    "constant_gain_per_voice": false,
+    "modify_voice_profiles": false
+  },
+  "pauses": {
+    "voice_transitions_seconds": {
+      "b56ff438:curieux->74c4a3a0:reflexion": 0.26,
+      "74c4a3a0:reflexion->b56ff438:reflexion": 0.22,
+      "b56ff438:reflexion->74c4a3a0:curieux": 0.26,
+      "74c4a3a0:curieux->b56ff438:satisfaction": 0.22,
+      "b56ff438:satisfaction->74c4a3a0:satisfaction": 0.24,
+      "74c4a3a0:satisfaction->b56ff438:curieux": 0.28,
+      "b56ff438:curieux->74c4a3a0:satisfaction": 0.24
+    },
+    "transitions_seconds": {},
+    "default_seconds": 0.24,
+    "final_seconds": 0
+  },
+  "edge_fade_ms": 4,
+  "keep_margin_ms": 60,
+  "pitch_shift": false,
+  "tempo_change": false,
+  "ambience_added": false,
+  "denoising": false,
+  "accepted_reference": "reference/Hans_Livia_dialogue_v1.mp3",
+  "accepted_reference_sha256": "ed7395c275bfc64efd1ef52bbe0fe8e831772b1ff0d1c7efde57638860e51127",
+  "accepted_duration_s": 35.64
+}

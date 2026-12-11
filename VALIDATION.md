@@ -71,3 +71,11 @@ Les trois demandes ont pris 76,35 s pour 26,23 s d’audio, premier chargement c
 Le lanceur `Tester-Linux-NVIDIA.sh` orchestre une installation distincte et un test CUDA sans configuration Python manuelle, puis produit une archive contenant les audios et un rapport technique lisible. Il exige un Linux natif et un GPU compatible ; il conserve les résultats partiels et fournit un diagnostic transmissible en cas de refus ou d’échec. La procédure est dans [TEST_LINUX_NVIDIA.md](docs/TEST_LINUX_NVIDIA.md).
 
 La construction du rapport, la confidentialité du contenu empaqueté, les échecs et l’orchestration Bash sont couverts par des tests sans GPU. Le refus Windows et la production d’une archive de diagnostic ont aussi été exécutés dans un HOME de test séparé. La CI vérifie les branches Linux avec des fixtures explicitement synthétiques ; aucune nouvelle validation GPU native n’est revendiquée avant réception des audios réels du collègue.
+
+## Allemand — préparation locale du 11 décembre 2026
+
+Hans - all et Livia - all : essais CUDA réels de 52,55 s et 54,63 s, dialogue de 35,64 s accepté par Rémi. Huit références expressives par voix, traitement V5 calculé pour ces identités, gains par réplique. Intégration préparée hors release ; aucune qualification supplémentaire Mac ou Linux ne résulte de ces essais Windows.
+
+## Publication allemande rc.5 — 11 décembre 2026
+
+Le propriétaire demande la publication des dix voix et l’ajout ciblé de Hans et Livia dans son installation personnelle, avec sauvegarde des données et conservation des dix profils précédents. Les preuves de l’ajout et de la CI du commit exact sont conservées dans le dossier privé de publication. Les qualifications physiques Mac/MPS et Linux/NVIDIA historiques ne sont pas étendues par les nouveaux tests Windows.

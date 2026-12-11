@@ -1,0 +1,112 @@
+{
+  "asr_model": "openai/whisper-base",
+  "purpose": "Repérer omissions et écarts possibles ; ne vaut pas validation d’écoute, d’accent ou de prosodie",
+  "segments": [
+    {
+      "index": 1,
+      "file": "01_curieux.wav",
+      "requested_text": "Eine Frage beschäftigt mich. Warum klingen ein Klavier und eine Geige so unterschiedlich, obwohl sie denselben Ton spielen? Woran erkennen wir das Instrument?",
+      "asr_text": "Eine Frage beschäftigt mich, warum plingen ein Klavier und eine Geige so unterschiedlich, obwohl sie den selben Ton spielen? Woran erkennen wir das Instrument?",
+      "differences": [
+        {
+          "operation": "replace",
+          "expected": "klingen",
+          "recognized": "plingen"
+        },
+        {
+          "operation": "replace",
+          "expected": "denselben",
+          "recognized": "den selben"
+        }
+      ],
+      "duration_s": 8.96,
+      "finite": true,
+      "peak": 0.7159627079963684,
+      "clipped_samples": 0,
+      "listening_validation": false
+    },
+    {
+      "index": 2,
+      "file": "02_reflexion.wav",
+      "requested_text": "Vielleicht besteht ein Ton aus mehreren Schwingungen. Wir hören einen Grundton, aber auch höhere Töne. Ihre Mischung gibt jedem Instrument seinen eigenen Klang.",
+      "asr_text": "Vielleicht besteht ein Ton aus mediterem Schwingungen. Wir hören einen Grundton, aber auch höhere Töne. Iler Mischung gibt jedem Instrument seinen eigenen Klang.",
+      "differences": [
+        {
+          "operation": "replace",
+          "expected": "mehreren",
+          "recognized": "mediterem"
+        },
+        {
+          "operation": "replace",
+          "expected": "ihre",
+          "recognized": "iler"
+        }
+      ],
+      "duration_s": 10.0,
+      "finite": true,
+      "peak": 1.0275886058807373,
+      "clipped_samples": 2,
+      "listening_validation": false
+    },
+    {
+      "index": 3,
+      "file": "03_satisfaction.wav",
+      "requested_text": "Jetzt wird es klar. Wir erkennen also nicht nur die Tonhöhe, sondern auch diese besondere Mischung. Das erklärt den Unterschied zwischen den beiden Instrumenten.",
+      "asr_text": "Jetzt wird es klar. Wir erkennen also nicht nur die Tonhöhe, sondern auch diese besondere Mischung. Das erklärt den Unterschied zwischen den beiden Instrumenten.",
+      "differences": [],
+      "duration_s": 9.76,
+      "finite": true,
+      "peak": 0.8726144433021545,
+      "clipped_samples": 0,
+      "listening_validation": false
+    },
+    {
+      "index": 4,
+      "file": "04_curieux.wav",
+      "requested_text": "Aber lässt sich ein komplexer Klang auch wieder in einfache Schwingungen zerlegen? Können wir herausfinden, welche Anteile besonders stark sind und welche kaum beitragen?",
+      "asr_text": "Aber lässt sich ein komplexer Klang auch wieder in einfache Schwingungen zerlegen? Können wir herausfinden, welche Anteile besonders stark sind und welche kaum beitragen?",
+      "differences": [],
+      "duration_s": 8.8,
+      "finite": true,
+      "peak": 0.5473082661628723,
+      "clipped_samples": 0,
+      "listening_validation": false
+    },
+    {
+      "index": 5,
+      "file": "05_reflexion.wav",
+      "requested_text": "Wir könnten den Klang mit regelmäßigen Schwingungen vergleichen. Dabei würden wir für jede Frequenz prüfen, wie gut sie zum ursprünglichen Signal passt.",
+      "asr_text": "Wir könnten den Klang mit der segelmäßigen Spingungen vergleichen. Dabei würden wir für jede Frequenz prüfen, wie gut sie zum ursprünglichen Signal passt.",
+      "differences": [
+        {
+          "operation": "replace",
+          "expected": "regelmassigen schwingungen",
+          "recognized": "der segelmassigen spingungen"
+        }
+      ],
+      "duration_s": 7.8,
+      "finite": true,
+      "peak": 0.5755795240402222,
+      "clipped_samples": 0,
+      "listening_validation": false
+    },
+    {
+      "index": 6,
+      "file": "06_satisfaction.wav",
+      "requested_text": "Ja, so ergibt alles einen Sinn. Wir können einen Klang untersuchen und seine Zusammensetzung beschreiben. Mir gefällt, wie sich Musik, Mathematik und Hören hier verbinden.",
+      "asr_text": "Ja, so ergibt alles einen Sinn. Wir können einen Klang untersuchen und seine Zusammensetzung beschreiben. Eine Gefällt, wie sich Musik, Mathematik und Hören hier verbinden.",
+      "differences": [
+        {
+          "operation": "replace",
+          "expected": "mir",
+          "recognized": "eine"
+        }
+      ],
+      "duration_s": 10.96,
+      "finite": true,
+      "peak": 0.9471821784973145,
+      "clipped_samples": 0,
+      "listening_validation": false
+    }
+  ]
+}

@@ -139,19 +139,45 @@
       "aliases": [
         "Sophie"
       ]
+    },
+    {
+      "id": "b56ff438",
+      "name": "Hans - all",
+      "language": "de",
+      "locale": "de-DE",
+      "gender": "male",
+      "version": 1,
+      "status": "accepted",
+      "path": "voix/Hans_v1",
+      "settings": "voix/Hans_v1/reglages_valides.json",
+      "audition": "voix/Hans_v1/essai/Hans_essai_v1.mp3",
+      "slug": "Hans",
+      "profile_file": "profil_Hans.json",
+      "expressions_file": "Hans_expressions.json",
+      "aliases": [
+        "Hans"
+      ]
+    },
+    {
+      "id": "74c4a3a0",
+      "name": "Livia - all",
+      "language": "de",
+      "locale": "de-DE",
+      "gender": "female",
+      "version": 1,
+      "status": "accepted",
+      "path": "voix/Livia_v1",
+      "settings": "voix/Livia_v1/reglages_valides.json",
+      "audition": "voix/Livia_v1/essai/Livia_essai_v1.mp3",
+      "slug": "Livia",
+      "profile_file": "profil_Livia.json",
+      "expressions_file": "Livia_expressions.json",
+      "aliases": [
+        "Livia"
+      ]
     }
   ],
   "pending": [
-    {
-      "language": "de",
-      "gender": "male",
-      "status": "awaiting_user_samples"
-    },
-    {
-      "language": "de",
-      "gender": "female",
-      "status": "awaiting_user_samples"
-    },
     {
       "language": "ja",
       "gender": "male",

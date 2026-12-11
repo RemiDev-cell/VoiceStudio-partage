@@ -1,0 +1,104 @@
+[
+  {
+    "index": 1,
+    "style": "curieux",
+    "reference_used": "references/curieux.wav",
+    "text": "Eine Frage beschäftigt mich. Warum klingen ein Klavier und eine Geige so unterschiedlich, obwohl sie denselben Ton spielen? Woran erkennen wir das Instrument?",
+    "file": "reference_validee/01_curieux.wav",
+    "seed": 20261204,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261204
+    },
+    "duration_s": 8.52,
+    "sha256": "08f0c1c8ab1852c3e8184ea706ea88316e5c9f2c42f2fd8ce2c73949ef196852",
+    "elapsed_s": 16.296999999991385
+  },
+  {
+    "index": 2,
+    "style": "reflexion",
+    "reference_used": "references/reflexion.wav",
+    "text": "Vielleicht besteht ein Ton aus mehreren Schwingungen. Wir hören einen Grundton, aber auch höhere Töne. Ihre Mischung gibt jedem Instrument seinen eigenen Klang.",
+    "file": "reference_validee/02_reflexion.wav",
+    "seed": 20261205,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261205
+    },
+    "duration_s": 10.36,
+    "sha256": "207af65bcb61100fdc8cd93fa6918da4aae095b7ee92a73dbf80f5e3319a4804",
+    "elapsed_s": 14.171999999991385
+  },
+  {
+    "index": 3,
+    "style": "satisfaction",
+    "reference_used": "references/satisfaction.wav",
+    "text": "Jetzt wird es klar. Wir erkennen also nicht nur die Tonhöhe, sondern auch diese besondere Mischung. Das erklärt den Unterschied zwischen den beiden Instrumenten.",
+    "file": "reference_validee/03_satisfaction.wav",
+    "seed": 20261206,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261206
+    },
+    "duration_s": 8.0,
+    "sha256": "40489c98bffdaf02972d8273f300cffac89426978604a4d05e854f5cd458527d",
+    "elapsed_s": 12.469000000011874
+  },
+  {
+    "index": 4,
+    "style": "curieux",
+    "reference_used": "references/curieux.wav",
+    "text": "Aber lässt sich ein komplexer Klang auch wieder in einfache Schwingungen zerlegen? Können wir herausfinden, welche Anteile besonders stark sind und welche kaum beitragen?",
+    "file": "reference_validee/04_curieux.wav",
+    "seed": 20261207,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261207
+    },
+    "duration_s": 8.32,
+    "sha256": "fd96ea5f2d24aa0915cccfa95ae7023f679dd54da5b77cda5568adc3bcba2a4e",
+    "elapsed_s": 19.64100000000326
+  },
+  {
+    "index": 5,
+    "style": "reflexion",
+    "reference_used": "references/reflexion.wav",
+    "text": "Wir könnten den Klang mit regelmäßigen Schwingungen vergleichen. Dabei würden wir für jede Frequenz prüfen, wie gut sie zum ursprünglichen Signal passt.",
+    "file": "reference_validee/05_reflexion.wav",
+    "seed": 20261208,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261208
+    },
+    "duration_s": 8.68,
+    "sha256": "c8202ca719c3a0d5daba278d1792357e02a968fd03c4d6bf64e4d7839b0ebedc",
+    "elapsed_s": 18.60899999999674
+  },
+  {
+    "index": 6,
+    "style": "satisfaction",
+    "reference_used": "references/satisfaction.wav",
+    "text": "Ja, so ergibt alles einen Sinn. Wir können einen Klang untersuchen und seine Zusammensetzung beschreiben. Mir gefällt, wie sich Musik, Mathematik und Hören hier verbinden.",
+    "file": "reference_validee/06_satisfaction.wav",
+    "seed": 20261209,
+    "generation": {
+      "exaggeration": 0.4,
+      "cfg_weight": 0.35,
+      "temperature": 0.65,
+      "seed": 20261209
+    },
+    "duration_s": 10.08,
+    "sha256": "c2788caf5f60dc54f81b59158f7416023cc9798442b99da16907aa5f66891072",
+    "elapsed_s": 18.046000000002095
+  }
+]

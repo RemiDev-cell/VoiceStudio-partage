@@ -1,0 +1,17 @@
+{
+  "id": "74c4a3a0",
+  "name": "Livia - all",
+  "kind": "clone",
+  "language": "German",
+  "ref_audio_path": "74c4a3a0.wav",
+  "ref_text": "",
+  "instruct": "",
+  "seed": 20261204,
+  "is_locked": 0,
+  "locked_audio_path": "",
+  "description": "Profil allemand accepté par Rémi le 11 décembre 2026.",
+  "verified_own_voice": 0,
+  "consent_text": "",
+  "consent_audio_path": "",
+  "consent_recorded_at": null
+}

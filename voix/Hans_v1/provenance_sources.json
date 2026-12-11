@@ -1,0 +1,41 @@
+{
+  "provided_by": "Rémi",
+  "source_count": 5,
+  "reference_count": 8,
+  "sources": [
+    {
+      "file": "sources_integrales/1.wav",
+      "sha256": "1a8a87c5190b1eefbe6fcc28b883964dd2327f6504e39b0768dadf02d62d0412",
+      "script": "[curious] Warum erkennen wir eine vertraute Stimme sofort, sogar am Telefon? Was unterscheidet sie von all den anderen Stimmen? [thoughtful] Die Tonhöhe allein kann es wohl nicht sein. Bestimmt spielen auch der Rhythmus, die kleinen Pausen und die Aussprache bestimmter Wörter eine Rolle."
+    },
+    {
+      "file": "sources_integrales/2.wav",
+      "sha256": "7d44da81f25d3ae8d95724d55ff41a595722d7e3bae57d21c37b1a33912839c6",
+      "script": "[confused] Moment, da stimmt etwas nicht. Wir hatten zwölf Plätze, und jetzt fehlen plötzlich zwei? [hesitant] Vielleicht habe ich eine Reihe doppelt gezählt … [sighs] Ja, da liegt mein Fehler. Fangen wir noch einmal ganz in Ruhe von vorne an. So behalten wir leichter den Überblick."
+    },
+    {
+      "file": "sources_integrales/3.wav",
+      "sha256": "4eb44f890261dfce446817648a4ca77126ead87083f05c7610a94fe72117d27d",
+      "script": "[surprised] Oh! Das Licht fällt durch den Tropfen und teilt sich in mehrere Farben auf! [excited] Schau mal, ganz am Rand kann man sogar Violett erkennen! [happy] Jetzt verstehe ich, wie ein Regenbogen entsteht. Mit so einem einfachen Experiment wird alles viel anschaulicher."
+    },
+    {
+      "file": "sources_integrales/4.wav",
+      "sha256": "d6ace40ee26631e88d653da078291442e2e8e41afc45c70aadedcca75a97bf3b",
+      "script": "Wir haben noch ein paar Minuten, bevor wir losgehen. Der Weg führt am Fluss entlang und dann durch das Dorf. [thoughtful] Über die kleine Brücke könnten wir wahrscheinlich dem Verkehr ausweichen … [hesitant] Es sei denn, sie ist wegen der Bauarbeiten noch gesperrt. Ich schaue lieber nach, bevor wir uns entscheiden."
+    },
+    {
+      "file": "sources_integrales/5.wav",
+      "sha256": "b6a1d260320f53e68e86f975a548ea7c731d8fa67bdd801409a3849af16206fd",
+      "script": "[laughs] Du hast die Kekse hinter dem Wörterbuch versteckt? Deshalb wolltest du also ständig irgendwelche Wörter nachschlagen! [playfully] Was für eine bemerkenswerte Begeisterung für die deutsche Sprache … [happy] Na los, setz schon mal den Tee auf. Nach dieser Entdeckung haben wir uns eine kleine gemeinsame Pause verdient."
+    }
+  ],
+  "user_authorization": "Le dialogue me convient. Valide Hans - all et Livia - all avec ces réglages et prépare leur intégration à la version partagée, ainsi que dans mon installation personnelle",
+  "recording_license": "Non communiquée ; aucune licence libre inventée.",
+  "public_distribution_rights": "Publication des profils, sources, références, réglages et audios dans le dépôt GitHub public explicitement demandée par Rémi le 11 décembre 2026 ; licence initiale des enregistrements non communiquée, aucune licence libre supplémentaire attribuée.",
+  "personal_integration": "Ajout explicitement demandé le 11 décembre 2026 ; application avec sauvegarde et préservation des dix profils préexistants.",
+  "publication_authorization": {
+    "date": "2026-12-11",
+    "user_request": "Ajoute maintenant Hans - all et Livia - all à mon installation personnelle et publie la mise à jour de la distribution sur GitHub, en préservant tous les profils existants.",
+    "scope": "Distribution publique GitHub et ajout personnel ciblé des deux profils."
+  }
+}

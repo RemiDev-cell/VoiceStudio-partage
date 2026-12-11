@@ -1,10 +1,12 @@
-# VoiceStudio partagé — 1.0.0-rc.4
+# VoiceStudio partagé — 1.0.0-rc.5
+
+> **Mise à jour rc.5 — 11 décembre 2026 :** Hans - all et Livia - all, méthode V5 et dialogue accepté de 35,64 s, portent le catalogue à dix voix et cinq langues. Les versions rc.1 à rc.4 et les voix précédemment validées sont conservées.
 
 > **Mise à jour rc.4 — 10 décembre 2026 :** Pierre - fr et Sophie - fr, réglages V5, portent le catalogue à huit voix acceptées. Leur dialogue de validation est conservé sous [`dialogues/Pierre_Sophie_V5_v1`](dialogues/Pierre_Sophie_V5_v1/README.md). Les archives rc.1 à rc.3 sont conservées intactes.
 
-Une instance locale de VoiceStudio avec **John - eng**, **Lucy - eng**, **Luis - esp**, **Alicia - esp**, **Violetta - it**, **Marco - it**, **Pierre - fr** et **Sophie - fr**. Ces huit voix validées couvrent l’anglais, l’espagnol d’Amérique latine, l’italien et le français. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
+Une instance locale de VoiceStudio avec **John - eng**, **Lucy - eng**, **Luis - esp**, **Alicia - esp**, **Violetta - it**, **Marco - it**, **Pierre - fr**, **Sophie - fr**, **Hans - all** et **Livia - all**. Ces dix voix validées couvrent l’anglais, l’espagnol d’Amérique latine, l’italien, le français et l’allemand. Leurs huit références respectives, les prises corrigées et les réglages approuvés sont livrés. Cette distribution possède ses propres données, son moteur et ses environnements Python. Elle ouvre une interface dans le navigateur ; aucun abonnement ni clé API n’est nécessaire.
 
-[Télécharger la version installable 1.0.0-rc.4](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.4) : archive commune avec lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, diagnostic matériel et réglages automatiques. Les [archives précédentes](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) restent disponibles.
+[Télécharger la version installable 1.0.0-rc.5](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.5) : archive commune avec lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, diagnostic matériel et réglages automatiques. Les [archives précédentes](https://github.com/RemiDev-cell/VoiceStudio-partage/releases/tag/partage-v1.0.0-rc.2) restent disponibles.
 
 Les corrections italiennes validées sont reprises pour les textes et références concernés ; les autres prises et profils gardent leurs réglages. Les dialogues Luis–Alicia conservent leur équilibrage recalculé et leurs raccords validés. Ajouter d’autres voix et langues reste possible. L’installation utilise un dossier distinct et ne modifie pas une autre instance de VoiceStudio.
 

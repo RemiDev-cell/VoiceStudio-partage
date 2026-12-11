@@ -2,7 +2,7 @@
 
 ## Objectif et état actuel
 
-Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt public contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et huit voix validées : Lucy - eng, John - eng, Luis - esp, Alicia - esp (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées), Pierre - fr et Sophie - fr (français, V5). Les six autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
+Maintenir une distribution isolée de VoiceStudio que les collègues puissent cloner et installer. Ce dépôt public contient les sources archivées, l’interface compilée, les lanceurs Windows x64, Mac Apple Silicon et Linux x86_64/glibc, le diagnostic et dix voix validées : Lucy - eng, John - eng, Luis - esp, Alicia - esp (espagnol d’Amérique latine), Violetta - it et Marco - it (italien, versions corrigées), Pierre - fr et Sophie - fr (français, V5), Hans - all et Livia - all (allemand, méthode V5). Les quatre autres emplacements attendent des échantillons fournis par l’utilisateur. Consulter `VALIDATION.md` pour distinguer les plateformes réellement testées des parcours restant à qualifier.
 
 ## Sources de référence
 
@@ -85,3 +85,11 @@ Pierre - fr (`51a5f653`) et Sophie - fr (`806f8426`) sont acceptés par Rémi av
 Préserver les références expressives originales et le post-traitement V5 dans `partage/voice_processing.py`, relayé par le catalogue, les jobs et le backend. Les gains sont recalculés pour les nouveaux textes ; les égalisations légères par intention sont conservées. Ne pas reprendre le conditionnement neutre fixe de la V4, rejetée pour manque d’expressivité. Le guidage 0,5 de Sophie concerne une seule phrase et sa référence exacte, pas les autres textes. La recette française est sélectionnée par les deux identifiants en français ; ne pas modifier la recette espagnole.
 
 Les tests `test_french_processing.py` vérifient le catalogue, le réimport, les exceptions et le rejeu réel du dialogue accepté dans le chemin de rendu partagé, à partir de ses prises brutes. Sans dépendances audio, seuls les tests DSP sont ignorés ; `installer/ci_smoke.py` les exécute après installation du backend. Une preuve locale de traitement ne qualifie pas de nouvelles synthèses sur Mac ou Linux. La demande explicite de publication publique est enregistrée dans les provenances des sources. Le service de création et la licence d’origine restent non communiqués ; aucune licence libre des enregistrements n’est inventée.
+
+## Allemand accepté — préparation du 11 décembre 2026
+
+Hans - all (`b56ff438`) et Livia - all (`74c4a3a0`) sont acceptés avec leur dialogue de 35,64 s. Préserver `voix/Hans_v1`, `voix/Livia_v1`, `dialogues/Hans_Livia_v1`, les graines exactes par texte/référence et les courbes propres aux deux voix. Réglages V5, gains recalculés. Préparation locale uniquement : aucune publication ni commit demandé à cette étape. L’ajout personnel est préparé et testé sur une copie isolée ; ne pas le considérer appliqué.
+
+## Autorisation de publication allemande — 11 décembre 2026
+
+Rémi demande explicitement l’ajout personnel de Hans - all et Livia - all et la publication de la distribution GitHub. Cette autorisation remplace les restrictions de préparation ci-dessus. La rc.5 comporte dix voix et cinq langues ; conserver rc.1–rc.4, les profils antérieurs, les exceptions italiennes et les dialogues validés espagnol/français. Les références et les prises allemandes acceptées restent identiques.

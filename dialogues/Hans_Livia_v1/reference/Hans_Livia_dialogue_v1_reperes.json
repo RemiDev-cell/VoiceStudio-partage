@@ -1,0 +1,762 @@
+{
+  "status": "accepted",
+  "duration_s": 35.64,
+  "timeline": [
+    {
+      "speaker": "Hans",
+      "style": "curieux",
+      "text": "Warum klingt dieselbe Melodie auf einer Geige ganz anders als auf einem Klavier?",
+      "index": 1,
+      "seed": 20261211,
+      "pause_after_s": 0.26,
+      "voice_id": "b56ff438",
+      "source_profile_version": "Hans_v1",
+      "file": "01_Hans_curieux.wav",
+      "reference_used": "voix/Hans_v1/references/curieux.wav",
+      "reference_sha256": "fb24ac4469fd1b4d44f05d3b0281ffd1418dfa158a8b22555707bf125fa79e4a",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261211
+      },
+      "matched_generation_overrides": [],
+      "duration_s": 4.28,
+      "sha256": "d01913ed348311fc809f718c36c8993ea586b270ee0a82b8c6cf204e97b449b4",
+      "elapsed_s": 7.859000000025844,
+      "start_s": 0.0,
+      "end_s": 3.8,
+      "trim_start_s": 0.0,
+      "trim_end_s": 3.8,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.25119616896542024,
+          0.11707920453896098,
+          -0.03922041484775972,
+          -0.15986109372173196,
+          -0.1752118896082805
+        ],
+        "q": 0.7,
+        "max_response_db": 0.2990343107479952,
+        "partial_matching_strength": 0.6
+      },
+      "mastering": {
+        "before": {
+          "input_i": "-22.66",
+          "input_tp": "-6.76",
+          "input_lra": "0.80",
+          "input_thresh": "-32.66",
+          "output_i": "-20.17",
+          "output_tp": "-4.53",
+          "output_lra": "0.00",
+          "output_thresh": "-30.17",
+          "normalization_type": "dynamic",
+          "target_offset": "0.17"
+        },
+        "after": {
+          "input_i": "-20.00",
+          "input_tp": "-4.10",
+          "input_lra": "0.80",
+          "input_thresh": "-30.00",
+          "output_i": "-20.17",
+          "output_tp": "-4.52",
+          "output_lra": "0.00",
+          "output_thresh": "-30.17",
+          "normalization_type": "dynamic",
+          "target_offset": "0.17"
+        },
+        "calibration": [
+          {
+            "gain_db": 2.66,
+            "lufs": -20.0,
+            "true_peak_dbtp": -4.1
+          }
+        ],
+        "linear_gain_db": 2.66,
+        "estimated_peak_reduction_db": 0
+      },
+      "envelope_correlation": 0.9998204485998243
+    },
+    {
+      "speaker": "Livia",
+      "style": "reflexion",
+      "text": "Vielleicht liegt es an den zusätzlichen Schwingungen. Der Grundton allein erklärt den Klang noch nicht.",
+      "index": 2,
+      "seed": 20261212,
+      "pause_after_s": 0.22,
+      "voice_id": "74c4a3a0",
+      "source_profile_version": "Livia_v1",
+      "file": "02_Livia_reflexion.wav",
+      "reference_used": "voix/Livia_v1/references/reflexion.wav",
+      "reference_sha256": "672c657297533135166a85734d624352df247c000c93ae7bf26113e9e245842b",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261212
+      },
+      "matched_generation_overrides": [],
+      "duration_s": 5.28,
+      "sha256": "6e4f97988c6f0e6dee85df0e7ec2787f5a54e4904e93081152811fd55b3de439",
+      "elapsed_s": 7.062999999994645,
+      "start_s": 4.06,
+      "end_s": 8.92,
+      "trim_start_s": 0.03,
+      "trim_end_s": 4.89,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          -0.30833127547798406,
+          0.09832313673287009,
+          0.4416039215060989,
+          0.2748542171603671,
+          -0.04537359655221191
+        ],
+        "q": 0.7,
+        "max_response_db": 0.5844572013097964,
+        "partial_matching_strength": 0.6
+      },
+      "mastering": {
+        "before": {
+          "input_i": "-23.19",
+          "input_tp": "-0.93",
+          "input_lra": "1.10",
+          "input_thresh": "-34.00",
+          "output_i": "-19.09",
+          "output_tp": "-1.50",
+          "output_lra": "0.10",
+          "output_thresh": "-29.58",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.91"
+        },
+        "after": {
+          "input_i": "-20.03",
+          "input_tp": "-2.47",
+          "input_lra": "0.40",
+          "input_thresh": "-30.77",
+          "output_i": "-19.01",
+          "output_tp": "-1.50",
+          "output_lra": "0.20",
+          "output_thresh": "-29.50",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.99"
+        },
+        "calibration": [
+          {
+            "gain_db": 3.1900000000000013,
+            "lufs": -20.42,
+            "true_peak_dbtp": -2.47
+          },
+          {
+            "gain_db": 3.610000000000003,
+            "lufs": -20.13,
+            "true_peak_dbtp": -2.47
+          },
+          {
+            "gain_db": 3.740000000000002,
+            "lufs": -20.03,
+            "true_peak_dbtp": -2.47
+          }
+        ],
+        "linear_gain_db": 3.740000000000002,
+        "estimated_peak_reduction_db": 5.310000000000002
+      },
+      "envelope_correlation": 0.9962975407347854
+    },
+    {
+      "speaker": "Hans",
+      "style": "reflexion",
+      "text": "Dann müssten wir untersuchen, welche Frequenzen in jedem Ton enthalten sind.",
+      "index": 3,
+      "seed": 20261213,
+      "pause_after_s": 0.26,
+      "voice_id": "b56ff438",
+      "source_profile_version": "Hans_v1",
+      "file": "03_Hans_reflexion.wav",
+      "reference_used": "voix/Hans_v1/references/reflexion.wav",
+      "reference_sha256": "1fdec8f10d9994619262c537c9701999ad385902abfd4d0082fdeb56605919ef",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261213
+      },
+      "matched_generation_overrides": [],
+      "duration_s": 4.6,
+      "sha256": "56e1b1b9f22e23407ab787955b2841918fabd52ac99573bf7e9607320c4576fb",
+      "elapsed_s": 6.155999999988126,
+      "start_s": 9.14,
+      "end_s": 13.3,
+      "trim_start_s": 0.0,
+      "trim_end_s": 4.16,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          -0.23279961735004018,
+          -0.07750045527448252,
+          0.08814172437928852,
+          0.1335308846567996,
+          0.13267556060656355
+        ],
+        "q": 0.7,
+        "max_response_db": 0.25416950397836097,
+        "partial_matching_strength": 0.6
+      },
+      "mastering": {
+        "before": {
+          "input_i": "-23.16",
+          "input_tp": "-5.25",
+          "input_lra": "1.70",
+          "input_thresh": "-33.28",
+          "output_i": "-20.67",
+          "output_tp": "-3.01",
+          "output_lra": "1.20",
+          "output_thresh": "-30.67",
+          "normalization_type": "dynamic",
+          "target_offset": "0.67"
+        },
+        "after": {
+          "input_i": "-20.01",
+          "input_tp": "-2.49",
+          "input_lra": "1.70",
+          "input_thresh": "-30.13",
+          "output_i": "-20.69",
+          "output_tp": "-3.42",
+          "output_lra": "1.20",
+          "output_thresh": "-30.69",
+          "normalization_type": "dynamic",
+          "target_offset": "0.69"
+        },
+        "calibration": [
+          {
+            "gain_db": 3.16,
+            "lufs": -20.01,
+            "true_peak_dbtp": -2.49
+          }
+        ],
+        "linear_gain_db": 3.16,
+        "estimated_peak_reduction_db": 0.41000000000000014
+      },
+      "envelope_correlation": 0.999895511343188
+    },
+    {
+      "speaker": "Livia",
+      "style": "curieux",
+      "text": "Und könnten wir aus diesen einzelnen Schwingungen den ursprünglichen Klang wieder zusammensetzen?",
+      "index": 4,
+      "seed": 20261214,
+      "pause_after_s": 0.22,
+      "voice_id": "74c4a3a0",
+      "source_profile_version": "Livia_v1",
+      "file": "04_Livia_curieux.wav",
+      "reference_used": "voix/Livia_v1/references/curieux.wav",
+      "reference_sha256": "07bf22fda5ec5858103dcb64dfc67a620c60e6f1f87f9bf238355e01e7c64aa6",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261214
+      },
+      "matched_generation_overrides": [],
+      "duration_s": 5.76,
+      "sha256": "7b68b652f06aa683c8dfd54badc2cbe4728f5e91ae69656de2f48cc6cf678d34",
+      "elapsed_s": 7.264999999984866,
+      "start_s": 13.56,
+      "end_s": 18.59,
+      "trim_start_s": 0.28,
+      "trim_end_s": 5.31,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.40338438600766013,
+          0.4135447275245231,
+          0.3902050404360529,
+          0.0580792120025691,
+          -0.537453224186031
+        ],
+        "q": 0.7,
+        "max_response_db": 0.7853440600179963,
+        "partial_matching_strength": 0.6
+      },
+      "mastering": {
+        "before": {
+          "input_i": "-25.01",
+          "input_tp": "-2.98",
+          "input_lra": "2.30",
+          "input_thresh": "-35.01",
+          "output_i": "-20.94",
+          "output_tp": "-1.50",
+          "output_lra": "1.90",
+          "output_thresh": "-30.94",
+          "normalization_type": "dynamic",
+          "target_offset": "0.94"
+        },
+        "after": {
+          "input_i": "-20.08",
+          "input_tp": "-2.49",
+          "input_lra": "2.20",
+          "input_thresh": "-30.08",
+          "output_i": "-20.84",
+          "output_tp": "-3.70",
+          "output_lra": "1.90",
+          "output_thresh": "-30.84",
+          "normalization_type": "dynamic",
+          "target_offset": "0.84"
+        },
+        "calibration": [
+          {
+            "gain_db": 5.010000000000002,
+            "lufs": -20.08,
+            "true_peak_dbtp": -2.49
+          }
+        ],
+        "linear_gain_db": 5.010000000000002,
+        "estimated_peak_reduction_db": 4.530000000000001
+      },
+      "envelope_correlation": 0.9948631169639294
+    },
+    {
+      "speaker": "Hans",
+      "style": "satisfaction",
+      "text": "Genau! Damit könnten wir nicht nur den Klang erklären, sondern auch neue Klänge erzeugen.",
+      "index": 5,
+      "seed": 20261215,
+      "pause_after_s": 0.24,
+      "voice_id": "b56ff438",
+      "source_profile_version": "Hans_v1",
+      "file": "05_Hans_satisfaction.wav",
+      "reference_used": "voix/Hans_v1/references/satisfaction.wav",
+      "reference_sha256": "69212f4f48499bc01f8647d86bcef574236831855a75ce706ee7ec063fee74a0",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261215
+      },
+      "matched_generation_overrides": [],
+      "duration_s": 4.84,
+      "sha256": "d6fd55ad48db6c33b4f9cf5c09ec7133ecf63fc6873bdff973740ceee3605bc5",
+      "elapsed_s": 6.077999999979511,
+      "start_s": 18.81,
+      "end_s": 23.32,
+      "trim_start_s": 0.03,
+      "trim_end_s": 4.54,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q": 0.7,
+        "max_response_db": 3.857309866213149e-15,
+        "partial_matching_strength": 0.6
+      },
+      "mastering": {
+        "before": {
+          "input_i": "-23.45",
+          "input_tp": "-4.98",
+          "input_lra": "1.10",
+          "input_thresh": "-33.45",
+          "output_i": "-20.40",
+          "output_tp": "-2.15",
+          "output_lra": "0.10",
+          "output_thresh": "-30.40",
+          "normalization_type": "dynamic",
+          "target_offset": "0.40"
+        },
+        "after": {
+          "input_i": "-20.03",
+          "input_tp": "-2.50",
+          "input_lra": "1.00",
+          "input_thresh": "-30.03",
+          "output_i": "-20.37",
+          "output_tp": "-3.05",
+          "output_lra": "0.00",
+          "output_thresh": "-30.37",
+          "normalization_type": "dynamic",
+          "target_offset": "0.37"
+        },
+        "calibration": [
+          {
+            "gain_db": 3.4499999999999993,
+            "lufs": -20.03,
+            "true_peak_dbtp": -2.5
+          }
+        ],
+        "linear_gain_db": 3.4499999999999993,
+        "estimated_peak_reduction_db": 0.9699999999999989
+      },
+      "envelope_correlation": 0.9998795460716441
+    },
+    {
+      "speaker": "Livia",
+      "style": "satisfaction",
+      "text": "Jetzt verstehe ich den Zusammenhang. Die Mathematik macht hörbar, wie ein Instrument klingt.",
+      "index": 6,
+      "seed": 20261216,
+      "pause_after_s": 0.28,
+      "voice_id": "74c4a3a0",
+      "source_profile_version": "Livia_v1",
+      "file": "06_Livia_satisfaction.wav",
+      "reference_used": "voix/Livia_v1/references/satisfaction.wav",
+      "reference_sha256": "3d142004c57dc281ea89305358faf33827b57c826bc96bd7192358cc61c78673",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261216
+      },
+      "matched_generation_overrides": [],
+      "duration_s": 5.12,
+      "sha256": "537a41f7efd3bd676080813cf8d1393f22be718d61554b5e0f43e3df0e51a2c7",
+      "elapsed_s": 5.875,
+      "start_s": 23.56,
+      "end_s": 28.32,
+      "trim_start_s": 0.02,
+      "trim_end_s": 4.78,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.2994123819443795,
+          -0.055538203184690715,
+          -0.4720738734870478,
+          -0.28414584345024363,
+          0.10018279263054168
+        ],
+        "q": 0.7,
+        "max_response_db": 0.5973942572622339,
+        "partial_matching_strength": 0.6
+      },
+      "mastering": {
+        "before": {
+          "input_i": "-21.81",
+          "input_tp": "-0.64",
+          "input_lra": "1.00",
+          "input_thresh": "-32.51",
+          "output_i": "-19.26",
+          "output_tp": "-1.50",
+          "output_lra": "0.60",
+          "output_thresh": "-29.88",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.74"
+        },
+        "after": {
+          "input_i": "-20.00",
+          "input_tp": "-2.49",
+          "input_lra": "0.80",
+          "input_thresh": "-30.69",
+          "output_i": "-19.23",
+          "output_tp": "-1.50",
+          "output_lra": "0.70",
+          "output_thresh": "-29.85",
+          "normalization_type": "dynamic",
+          "target_offset": "-0.77"
+        },
+        "calibration": [
+          {
+            "gain_db": 1.8099999999999987,
+            "lufs": -20.21,
+            "true_peak_dbtp": -2.49
+          },
+          {
+            "gain_db": 2.0199999999999996,
+            "lufs": -20.0,
+            "true_peak_dbtp": -2.49
+          }
+        ],
+        "linear_gain_db": 2.0199999999999996,
+        "estimated_peak_reduction_db": 3.8799999999999994
+      },
+      "envelope_correlation": 0.9981450637464923
+    },
+    {
+      "speaker": "Hans",
+      "style": "curieux",
+      "text": "Wollen wir es mit einer kurzen Aufnahme ausprobieren?",
+      "index": 7,
+      "seed": 20261217,
+      "pause_after_s": 0.24,
+      "voice_id": "b56ff438",
+      "source_profile_version": "Hans_v1",
+      "file": "07_Hans_curieux.wav",
+      "reference_used": "voix/Hans_v1/references/curieux.wav",
+      "reference_sha256": "fb24ac4469fd1b4d44f05d3b0281ffd1418dfa158a8b22555707bf125fa79e4a",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261217
+      },
+      "matched_generation_overrides": [],
+      "duration_s": 2.68,
+      "sha256": "23cf54879f17e81cdb48a2a165e9391475a9f020401f1a2e56679e3c274fc763",
+      "elapsed_s": 3.2030000000086147,
+      "start_s": 28.6,
+      "end_s": 30.98,
+      "trim_start_s": 0.01,
+      "trim_end_s": 2.39,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.25119616896542024,
+          0.11707920453896098,
+          -0.03922041484775972,
+          -0.15986109372173196,
+          -0.1752118896082805
+        ],
+        "q": 0.7,
+        "max_response_db": 0.2990343107479952,
+        "partial_matching_strength": 0.6
+      },
+      "mastering": {
+        "before": {
+          "input_i": "-22.85",
+          "input_tp": "-7.57",
+          "input_lra": "0.00",
+          "input_thresh": "-32.85",
+          "output_i": "-20.03",
+          "output_tp": "-4.72",
+          "output_lra": "0.00",
+          "output_thresh": "-30.03",
+          "normalization_type": "linear",
+          "target_offset": "0.03"
+        },
+        "after": {
+          "input_i": "-20.03",
+          "input_tp": "-4.73",
+          "input_lra": "0.00",
+          "input_thresh": "-30.03",
+          "output_i": "-20.00",
+          "output_tp": "-4.70",
+          "output_lra": "0.00",
+          "output_thresh": "-30.00",
+          "normalization_type": "linear",
+          "target_offset": "-0.00"
+        },
+        "calibration": [
+          {
+            "gain_db": 2.8500000000000014,
+            "lufs": -20.03,
+            "true_peak_dbtp": -4.73
+          }
+        ],
+        "linear_gain_db": 2.8500000000000014,
+        "estimated_peak_reduction_db": 0
+      },
+      "envelope_correlation": 0.9998749231235095
+    },
+    {
+      "speaker": "Livia",
+      "style": "satisfaction",
+      "text": "Sehr gern. Mit einem Beispiel können wir unsere Idee direkt überprüfen.",
+      "index": 8,
+      "seed": 20261218,
+      "pause_after_s": 0,
+      "voice_id": "74c4a3a0",
+      "source_profile_version": "Livia_v1",
+      "file": "08_Livia_satisfaction.wav",
+      "reference_used": "voix/Livia_v1/references/satisfaction.wav",
+      "reference_sha256": "3d142004c57dc281ea89305358faf33827b57c826bc96bd7192358cc61c78673",
+      "generation": {
+        "exaggeration": 0.4,
+        "cfg_weight": 0.35,
+        "temperature": 0.65,
+        "seed": 20261218
+      },
+      "matched_generation_overrides": [],
+      "duration_s": 4.8,
+      "sha256": "030caee4b96fed9a1e32c4e2e870b8d11478b5129cade744312ad9e331ded28c",
+      "elapsed_s": 5.0,
+      "start_s": 31.22,
+      "end_s": 35.64,
+      "trim_start_s": 0.0,
+      "trim_end_s": 4.42,
+      "equalization": {
+        "centers_hz": [
+          315.0,
+          630.0,
+          1250.0,
+          2500.0,
+          5000.0
+        ],
+        "gain_db": [
+          0.2994123819443795,
+          -0.055538203184690715,
+          -0.4720738734870478,
+          -0.28414584345024363,
+          0.10018279263054168
+        ],
+        "q": 0.7,
+        "max_response_db": 0.5973942572622339,
+        "partial_matching_strength": 0.6
+      },
+      "mastering": {
+        "before": {
+          "input_i": "-24.66",
+          "input_tp": "-2.88",
+          "input_lra": "1.60",
+          "input_thresh": "-34.84",
+          "output_i": "-20.26",
+          "output_tp": "-1.50",
+          "output_lra": "0.60",
+          "output_thresh": "-30.58",
+          "normalization_type": "dynamic",
+          "target_offset": "0.26"
+        },
+        "after": {
+          "input_i": "-20.01",
+          "input_tp": "-2.49",
+          "input_lra": "1.30",
+          "input_thresh": "-30.19",
+          "output_i": "-20.00",
+          "output_tp": "-2.71",
+          "output_lra": "0.60",
+          "output_thresh": "-30.33",
+          "normalization_type": "dynamic",
+          "target_offset": "0.00"
+        },
+        "calibration": [
+          {
+            "gain_db": 4.66,
+            "lufs": -20.13,
+            "true_peak_dbtp": -2.49
+          },
+          {
+            "gain_db": 4.789999999999999,
+            "lufs": -20.01,
+            "true_peak_dbtp": -2.49
+          }
+        ],
+        "linear_gain_db": 4.789999999999999,
+        "estimated_peak_reduction_db": 4.409999999999999
+      },
+      "envelope_correlation": 0.9964115330082031
+    }
+  ],
+  "loudness": {
+    "input_i": "-20.48",
+    "input_tp": "-2.91",
+    "input_lra": "2.00",
+    "input_thresh": "-30.85",
+    "output_i": "-20.10",
+    "output_tp": "-2.46",
+    "output_lra": "2.20",
+    "output_thresh": "-30.50",
+    "normalization_type": "dynamic",
+    "target_offset": "0.10"
+  },
+  "decoded_segments": [
+    {
+      "index": 1,
+      "speaker": "Hans",
+      "style": "curieux",
+      "lufs": -20.44,
+      "true_peak_dbtp": -4.55
+    },
+    {
+      "index": 2,
+      "speaker": "Livia",
+      "style": "reflexion",
+      "lufs": -20.4,
+      "true_peak_dbtp": -2.91
+    },
+    {
+      "index": 3,
+      "speaker": "Hans",
+      "style": "reflexion",
+      "lufs": -20.44,
+      "true_peak_dbtp": -2.95
+    },
+    {
+      "index": 4,
+      "speaker": "Livia",
+      "style": "curieux",
+      "lufs": -20.51,
+      "true_peak_dbtp": -2.94
+    },
+    {
+      "index": 5,
+      "speaker": "Hans",
+      "style": "satisfaction",
+      "lufs": -20.47,
+      "true_peak_dbtp": -2.93
+    },
+    {
+      "index": 6,
+      "speaker": "Livia",
+      "style": "satisfaction",
+      "lufs": -20.46,
+      "true_peak_dbtp": -2.93
+    },
+    {
+      "index": 7,
+      "speaker": "Hans",
+      "style": "curieux",
+      "lufs": -20.45,
+      "true_peak_dbtp": -5.16
+    },
+    {
+      "index": 8,
+      "speaker": "Livia",
+      "style": "satisfaction",
+      "lufs": -20.46,
+      "true_peak_dbtp": -2.94
+    }
+  ],
+  "speaker_lufs": {
+    "Hans": -20.47,
+    "Livia": -20.51
+  },
+  "segment_lufs_spread": 0.11000000000000298,
+  "speaker_lufs_difference": 0.0400000000000027,
+  "ambience_added": false,
+  "tempo_change": false,
+  "pitch_shift": false,
+  "denoising": false
+}
